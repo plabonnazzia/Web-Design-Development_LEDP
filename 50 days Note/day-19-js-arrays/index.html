@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- Day 19: arrays, array methods, operators. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 19 - Arrays, methods and operators</title>
+  <meta name="description" content="Day 19 exercise: JavaScript arrays, array methods and operators.">
+  <style>
+    body { font-family: system-ui, "Segoe UI", Arial, sans-serif; line-height: 1.6;
+           max-width: 860px; margin: 0 auto; padding: 16px; color: #1b1b1b; }
+    h2 { color: #0b3d91; border-bottom: 1px solid #e3e8ef; padding-bottom: 4px; }
+    #output { background: #0f172a; color: #d1fae5; padding: 14px; border-radius: 8px;
+              white-space: pre-wrap; font-family: "Cascadia Code", Consolas, monospace;
+              font-size: 0.92rem; min-height: 140px; }
+    #sheet { background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px;
+             padding: 14px; margin-top: 16px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 10px; background: #fff; }
+    th, td { border: 1px solid #cbd5e1; padding: 6px 10px; text-align: left; font-size: 0.95rem; }
+    th { background: #0b3d91; color: #fff; }
+    tr.fail td { background: #fff1f2; }
+    button { padding: 9px 18px; border: 0; border-radius: 6px; background: #2563eb;
+             color: #fff; font-weight: 600; cursor: pointer; font-size: 1rem; }
+    button:hover { background: #1d4ed8; }
+    .muted { color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <h1>Arrays, array methods and operators</h1>
+  <p class="muted">Day 19 — all student data below is dummy demo data.</p>
+
+  <h2>Operator &amp; method logs</h2>
+  <pre id="output">Loading script.js…</pre>
+
+  <div id="sheet">
+    <h2 style="margin-top:0;">Interactive marksheet</h2>
+    <p>Click the button to transform the dummy marks array with <code>map</code>,
+       <code>filter</code> and <code>reduce</code>.</p>
+    <button type="button" id="run-sheet">Run marksheet demo</button>
+    <div id="sheet-result" role="status" aria-live="polite"></div>
+  </div>
+
+  <p class="muted">
+    Open DevTools → Console to see the same logs. Demo page — no real student records.
+  </p>
+
+  <script src="script.js"></script>
+</body>
+</html>

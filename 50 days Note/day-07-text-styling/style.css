@@ -1,0 +1,182 @@
+/* =========================================================
+   Day 07 - typography, backgrounds, links, lists, tables
+   ========================================================= */
+
+/* ---------- Base typography ---------- */
+body {
+  font-family: "Poppins", system-ui, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1b1b1b;
+  background: #ffffff;
+  margin: 0 auto;
+  max-width: 860px;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 0.4em;
+}
+
+h2 {
+  font-size: 1.35rem;
+  color: #0b3d91;
+  margin-top: 1.6em;
+  border-bottom: 1px solid #e3e8ef;
+  padding-bottom: 4px;
+}
+
+/* Article-style measure: about 65 characters per line */
+.specimen,
+.note {
+  max-width: 65ch;
+}
+
+/* ---------- Font stacks ---------- */
+.font-poppins {
+  font-family: "Poppins", system-ui, sans-serif;
+  font-weight: 600;
+}
+
+/* Bangla text: Hind Siliguri covers Bengali glyphs properly */
+.font-bangla {
+  font-family: "Hind Siliguri", "Poppins", system-ui, sans-serif;
+  font-size: 1.15rem;
+  background: #f6fbff;
+  border-left: 4px solid #0b3d91;
+  padding: 8px 12px;
+}
+
+/* ---------- Text properties ---------- */
+.specimen {
+  line-height: 1.8;
+  letter-spacing: 0.02em;
+  text-align: justify;
+}
+
+.specimen-caps {
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #555;
+}
+
+/* ---------- Backgrounds ---------- */
+.gradient-box {
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  color: #fff;
+  padding: 28px 16px;
+  border-radius: 8px;
+  margin: 10px 0;
+  font-weight: 600;
+}
+
+.photo-box {
+  /* picsum placeholder; falls back to the solid color if offline */
+  background-color: #2b3a55;
+  background-image: url("https://picsum.photos/seed/day07/800/300");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  min-height: 160px;
+  display: flex;
+  align-items: flex-end;
+  padding: 12px;
+  border-radius: 8px;
+  margin: 10px 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* ---------- Links: default -> hover -> focus -> active ---------- */
+a {
+  color: #0b5ed7;
+}
+
+a:hover {
+  color: #084298;
+}
+
+a:focus-visible {
+  outline: 3px solid #ffbf47;   /* high-visibility keyboard focus */
+  outline-offset: 2px;
+}
+
+a:active {
+  color: #b30000;
+}
+
+/* External links get a visual marker */
+a.external::after {
+  content: " \2197";            /* north-east arrow */
+}
+
+/* ---------- Lists ---------- */
+.checklist {
+  list-style-type: square;
+  padding-left: 1.4em;
+}
+
+.checklist li {
+  padding: 4px 6px;
+}
+
+.checklist li:hover {
+  background: #eef4ff;
+}
+
+.steps {
+  list-style-type: decimal;
+  padding-left: 1.4em;
+}
+
+.steps li::marker {
+  color: #0b3d91;
+  font-weight: 700;
+}
+
+.plain {
+  list-style: none;
+  padding-left: 1em;
+}
+
+.plain li::before {
+  content: "\2022 ";            /* bullet added back as content */
+  color: #0b5ed7;
+}
+
+/* ---------- Table ---------- */
+.striped {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.striped caption {
+  caption-side: top;
+  text-align: left;
+  color: #555;
+  padding-bottom: 6px;
+}
+
+.striped th,
+.striped td {
+  border: 1px solid #d7dde5;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.striped thead th {
+  background: #0b3d91;
+  color: #fff;
+}
+
+/* zebra striping without extra classes */
+.striped tbody tr:nth-child(even) {
+  background: #f2f5fa;
+}
+
+.striped tbody tr:hover {
+  background: #e6edff;
+}

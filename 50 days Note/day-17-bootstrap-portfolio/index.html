@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<!-- Day 17 project: Bootstrap portfolio page. Fictional person, dummy data. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nusrat Jahan - Junior web designer (demo portfolio)</title>
+  <meta name="description" content="Day 17 capstone: responsive Bootstrap 5 portfolio page. Fictional person, dummy data.">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR (sticky) ============ -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top"
+       aria-label="Portfolio navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">Nusrat<span class="text-primary">.demo</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#pfNav" aria-controls="pfNav"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="pfNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item">
+            <button class="btn btn-outline-primary ms-lg-2 mt-2 mt-lg-0" type="button"
+                    data-bs-toggle="modal" data-bs-target="#contactModal">
+              Hire me (demo)
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero-section text-white text-center">
+      <div class="container py-5">
+        <p class="text-uppercase small fw-bold letter-spaced mb-2">Junior web designer · Chattogram</p>
+        <h1 class="display-4 fw-bold">Nusrat Jahan <span class="opacity-50">(demo)</span></h1>
+        <p class="lead mx-auto" style="max-width: 620px;">
+          I build responsive, accessible pages with HTML, CSS and Bootstrap.
+          Student portfolio for the Digital Bangladesh Web Design Course (2020).
+        </p>
+        <div class="d-flex gap-3 justify-content-center flex-wrap">
+          <a href="#portfolio" class="btn btn-light btn-lg fw-semibold">View my work</a>
+          <a href="#contact" class="btn btn-outline-light btn-lg">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="container py-5">
+      <h2 class="text-center mb-4">What I can do (demo services)</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center service-card">
+            <div class="card-body">
+              <div class="fs-1 mb-2" aria-hidden="true">&#128187;</div>
+              <h3 class="h5 card-title">Landing pages</h3>
+              <p class="card-text text-muted">
+                One-page sites with hero, features and contact — mobile-first and fast.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center service-card">
+            <div class="card-body">
+              <div class="fs-1 mb-2" aria-hidden="true">&#128241;</div>
+              <h3 class="h5 card-title">Responsive fixes</h3>
+              <p class="card-text text-muted">
+                Making existing pages work properly from 320px phones to wide desktops.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center service-card">
+            <div class="card-body">
+              <div class="fs-1 mb-2" aria-hidden="true">&#9881;&#65039;</div>
+              <h3 class="h5 card-title">WordPress tweaks</h3>
+              <p class="card-text text-muted">
+                Child-theme CSS, small template edits and plugin configuration (learning stage).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS (progress bars) ============ -->
+    <section class="bg-body-tertiary py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">Skills (self-assessed demo)</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <span class="form-label">HTML5</span>
+            <div class="progress mb-3" role="progressbar" aria-label="HTML5"
+                 aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+              <div id="s1" class="progress-bar" style="width: 85%">85%</div>
+            </div>
+            <span class="form-label">CSS3 / Bootstrap</span>
+            <div class="progress mb-3" role="progressbar" aria-label="CSS Bootstrap"
+                 aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+              <div id="s2" class="progress-bar bg-success" style="width: 75%">75%</div>
+            </div>
+            <span class="form-label">JavaScript / jQuery</span>
+            <div class="progress mb-3" role="progressbar" aria-label="JavaScript jQuery"
+                 aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+              <div id="s3" class="progress-bar bg-info" style="width: 60%">60%</div>
+            </div>
+            <span class="form-label">PHP / WordPress</span>
+            <div class="progress" role="progressbar" aria-label="PHP WordPress"
+                 aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+              <div id="s4" class="progress-bar bg-warning text-dark" style="width: 45%">45%</div>
+            </div>
+            <p class="text-muted small mt-3 mb-0">
+              Percentages are personal practice goals, not measured performance scores.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO GRID ============ -->
+    <section id="portfolio" class="container py-5">
+      <h2 class="text-center mb-1">Practice projects (demo)</h2>
+      <p class="text-center text-muted mb-4">
+        Each card is a course exercise — placeholder images, no real client work.
+      </p>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-4">
+          <figure class="figure mb-0">
+            <img src="https://picsum.photos/seed/pf1/600/400" width="600" height="400"
+                 class="figure-img img-fluid rounded w-100" alt="Placeholder project 1 image">
+            <figcaption class="figure-caption">
+              <strong>Coaching center layout</strong> — Bootstrap grid practice
+              <span class="badge text-bg-primary ms-1">HTML</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <figure class="figure mb-0">
+            <img src="https://picsum.photos/seed/pf2/600/400" width="600" height="400"
+                 class="figure-img img-fluid rounded w-100" alt="Placeholder project 2 image">
+            <figcaption class="figure-caption">
+              <strong>Restaurant menu</strong> — tables &amp; responsive layout
+              <span class="badge text-bg-success ms-1">CSS</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <figure class="figure mb-0">
+            <img src="https://picsum.photos/seed/pf3/600/400" width="600" height="400"
+                 class="figure-img img-fluid rounded w-100" alt="Placeholder project 3 image">
+            <figcaption class="figure-caption">
+              <strong>Resume builder</strong> — semantic HTML (Day 05)
+              <span class="badge text-bg-primary ms-1">HTML</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <figure class="figure mb-0">
+            <img src="https://picsum.photos/seed/pf4/600/400" width="600" height="400"
+                 class="figure-img img-fluid rounded w-100" alt="Placeholder project 4 image">
+            <figcaption class="figure-caption">
+              <strong>Landing page</strong> — responsive CSS (Day 12)
+              <span class="badge text-bg-success ms-1">CSS</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <figure class="figure mb-0">
+            <img src="https://picsum.photos/seed/pf5/600/400" width="600" height="400"
+                 class="figure-img img-fluid rounded w-100" alt="Placeholder project 5 image">
+            <figcaption class="figure-caption">
+              <strong>Quiz page</strong> — JavaScript basics (Day 25)
+              <span class="badge text-bg-warning ms-1">JS</span>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <figure class="figure mb-0">
+            <img src="https://picsum.photos/seed/pf6/600/400" width="600" height="400"
+                 class="figure-img img-fluid rounded w-100" alt="Placeholder project 6 image">
+            <figcaption class="figure-caption">
+              <strong>Todo app</strong> — localStorage (Day 25)
+              <span class="badge text-bg-warning ms-1">JS</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT + EXPERIENCE ============ -->
+    <section id="about" class="bg-body-tertiary py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">About &amp; experience</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-4 text-center">
+            <img src="https://picsum.photos/seed/portrait17/320/320" width="320" height="320"
+                 class="rounded-circle img-fluid border border-4 border-primary"
+                 alt="Placeholder portrait photo (picsum)">
+          </div>
+          <div class="col-lg-4">
+            <p>
+              I am a fictional student created for this exercise. My real
+              counterpart is working through the 50-day course outline in this
+              repository — HTML first, then CSS, Bootstrap, JavaScript, PHP and
+              WordPress.
+            </p>
+            <p class="mb-0 text-muted">
+              Based in Chattogram · Bangla (native) · English (working) ·
+              Available for junior/entry projects (demo statement).
+            </p>
+          </div>
+          <div class="col-lg-4">
+            <div class="list-group">
+              <div class="list-group-item">
+                <div class="d-flex w-100 justify-content-between">
+                  <h3 class="h6 mb-1">Web Design Course</h3>
+                  <small class="text-muted">2020</small>
+                </div>
+                <p class="mb-1 small">Digital Bangladesh Web Design Course — 50-day outline.</p>
+              </div>
+              <div class="list-group-item">
+                <div class="d-flex w-100 justify-content-between">
+                  <h3 class="h6 mb-1">Practice builds</h3>
+                  <small class="text-muted">ongoing</small>
+                </div>
+                <p class="mb-1 small">Rebuilding each day's exercise into portfolio pieces.</p>
+              </div>
+              <div class="list-group-item">
+                <div class="d-flex w-100 justify-content-between">
+                  <h3 class="h6 mb-1">Goal</h3>
+                  <small class="text-muted">next</small>
+                </div>
+                <p class="mb-1 small">First real junior client project (not yet — demo note).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 class="text-center mb-4">Contact (demo form)</h2>
+          <!-- Visual demo only: no server processing yet -->
+          <form action="#" method="get" class="row g-3">
+            <div class="col-md-6">
+              <label for="c-name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="c-name" name="name"
+                     placeholder="Your name" required>
+            </div>
+            <div class="col-md-6">
+              <label for="c-email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="c-email" name="email"
+                     placeholder="you@example.com" required>
+            </div>
+            <div class="col-12">
+              <label for="c-msg" class="form-label">Message</label>
+              <textarea class="form-control" id="c-msg" name="message" rows="4"
+                        placeholder="Tell me about your project (demo)..." required></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-primary btn-lg px-5">Send (demo)</button>
+            </div>
+          </form>
+          <p class="text-center text-muted small mt-3">
+            Or email <a href="mailto:nusrat.demo@example.com">nusrat.demo@example.com</a> ·
+            call <a href="tel:+8801XXXXXXXXX">01XXXXXXXXX</a> (dummy).
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-dark text-light py-4">
+    <div class="container text-center small">
+      <p class="mb-1">Nusrat Jahan (demo portfolio) — Day 17 capstone project.</p>
+      <p class="mb-0 text-secondary">
+        Built with Bootstrap 5.3.3 (MIT) · placeholder images by picsum.photos · no real client.
+      </p>
+    </div>
+  </footer>
+
+  <!-- ============ CONTACT MODAL (reused from Day 15) ============ -->
+  <div class="modal fade" id="contactModal" tabindex="-1"
+       aria-labelledby="contactModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="contactModalTitle">Quick enquiry (demo)</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p class="small text-muted mb-3">
+            Demo modal — a real project would handle this server-side (Day 34).
+          </p>
+          <label for="q-name" class="form-label">Name</label>
+          <input type="text" class="form-control mb-2" id="q-name" placeholder="Your name">
+          <label for="q-msg" class="form-label">What do you need?</label>
+          <textarea class="form-control" id="q-msg" rows="3" placeholder="e.g. a 5-page website..."></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Send (demo)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+</body>
+</html>

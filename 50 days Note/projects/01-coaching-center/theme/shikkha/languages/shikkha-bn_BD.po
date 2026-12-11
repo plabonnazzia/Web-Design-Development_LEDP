@@ -1,0 +1,384 @@
+# Bengali (bn_BD) translation for Shikkha.
+# This file is distributed under the MIT license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Shikkha 1.0.0\n"
+"POT-Creation-Date: 2026-12-10 09:38+0000\n"
+"PO-Revision-Date: 2026-12-10 09:38+0000\n"
+"Last-Translator: Course student (demo) <demo@example.com>\n"
+"Language-Team: Bengali (Bangladesh)\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: shikkha\n"
+
+msgid "%s comment"
+msgstr ""
+
+msgid "%s days"
+msgstr "%s দিন"
+
+msgid "%s result found."
+msgstr ""
+
+msgid "(posted within the last 7 days)"
+msgstr "(গত ৭ দিনের মধ্যে প্রকাশিত)"
+
+msgid "Accent amber"
+msgstr ""
+
+msgid "Activate the Shikkha Core plugin to see the notices, courses, teachers and the admission form on this page."
+msgstr ""
+
+msgid "Add the [shikkha_notices count=\"4\"] shortcode here — it prints the latest notices with a NEW badge for anything posted in the last seven days."
+msgstr ""
+
+msgid "Add widgets in Appearance → Widgets"
+msgstr ""
+
+msgid "Admission open (demo)"
+msgstr "ভর্তি চলছে (ডেমো)"
+
+msgid "Admission open for the 2026 batch"
+msgstr ""
+
+msgid "All details are fictional demo data."
+msgstr "সব তথ্য কাল্পনিক ডেমো ডেটা।"
+
+msgid "All notices"
+msgstr "সব নোটিশ"
+
+msgid "Apply for this course (demo)"
+msgstr ""
+
+msgid "Apply now"
+msgstr "এখনই আবেদন করুন"
+
+msgid "Apply online"
+msgstr "অনলাইনে আবেদন করুন"
+
+msgid "Apply online (demo)"
+msgstr "অনলাইনে আবেদন (ডেমো)"
+
+msgid "Archive pages"
+msgstr ""
+
+msgid "Back to the homepage"
+msgstr "হোমপেজে ফিরে যান"
+
+msgid "Basic HTML allowed."
+msgstr ""
+
+msgid "Black"
+msgstr ""
+
+msgid "Call 01XXXXXXXXX or use the admission form. All contact details in this demo are fictional."
+msgstr ""
+
+msgid "Call-to-action URL"
+msgstr ""
+
+msgid "Call-to-action label"
+msgstr ""
+
+msgid "Check your application"
+msgstr "আপনার আবেদন দেখুন"
+
+msgid "Classroom illustration (demo)"
+msgstr ""
+
+msgid "Comments are closed."
+msgstr "মন্তব্য বন্ধ রয়েছে।"
+
+msgid "Contact"
+msgstr "যোগাযোগ"
+
+msgid "Contact (dummy)"
+msgstr "যোগাযোগ (ডেমো)"
+
+msgid "Contact us"
+msgstr "যোগাযোগ করুন"
+
+msgid "Courses"
+msgstr "কোর্সসমূহ"
+
+msgid "DEMO COACHING CENTRE"
+msgstr ""
+
+msgid "Demo Plaza, Agrabad, Chattogram"
+msgstr "ডেমো প্লাজা, আগ্রাবাদ, চট্টগ্রাম"
+
+msgid "Demo coaching centre · Chattogram"
+msgstr "ডেমো কোচিং সেন্টার · চট্টগ্রাম"
+
+msgid "Demo coaching-centre site."
+msgstr ""
+
+msgid "Demo fee: BDT %s"
+msgstr "ডেমো ফি: %s টাকা"
+
+msgid "Demo site — no real institution is represented."
+msgstr "ডেমো সাইট — কোনো প্রকৃত প্রতিষ্ঠান এখানে নেই।"
+
+msgid "Empty = site tagline."
+msgstr ""
+
+msgid "Empty = site title."
+msgstr ""
+
+msgid "Empty = the contact page."
+msgstr ""
+
+msgid "Fifty days of hands-on web design. This is a demo site: no real institution, no real fees."
+msgstr ""
+
+msgid "Footer column 1"
+msgstr ""
+
+msgid "Footer column 2"
+msgstr ""
+
+msgid "Footer column 3"
+msgstr ""
+
+msgid "Footer menu"
+msgstr ""
+
+msgid "Footer navigation"
+msgstr ""
+
+msgid "Footer note"
+msgstr ""
+
+msgid "Graphic Design Basics"
+msgstr ""
+
+msgid "HTML, CSS, Bootstrap, JavaScript and WordPress. 50 days (demo)."
+msgstr ""
+
+msgid "Headline, one sentence of copy and two buttons. Use it at the top of a page."
+msgstr ""
+
+msgid "Hero copy, the admission call-to-action, and dark-mode behaviour."
+msgstr ""
+
+msgid "Hero text"
+msgstr ""
+
+msgid "Hero title"
+msgstr ""
+
+msgid "Hero with call to action"
+msgstr ""
+
+msgid "Home"
+msgstr "হোম"
+
+msgid "Hybrid"
+msgstr "হাইব্রিড"
+
+msgid "Ink"
+msgstr ""
+
+msgid "Latest notices"
+msgstr "সাম্প্রতিক নোটিশ"
+
+msgid "Layout, colour and typography fundamentals. 30 days (demo)."
+msgstr ""
+
+msgid "Leave a comment (demo site)"
+msgstr "মন্তব্য লিখুন (ডেমো সাইট)"
+
+msgid "Legal"
+msgstr ""
+
+msgid "Legal links"
+msgstr ""
+
+msgid "Line"
+msgstr ""
+
+msgid "Muted text"
+msgstr ""
+
+msgid "NEW"
+msgstr "নতুন"
+
+msgid "Newer comments"
+msgstr ""
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "No courses published yet — import the demo content to see the layout."
+msgstr "এখনো কোনো কোর্স প্রকাশিত হয়নি — ডেমো কনটেন্ট আমদানি করুন।"
+
+msgid "No results for “%s”. Try a shorter or different phrase."
+msgstr ""
+
+msgid "No widgets in this sidebar yet."
+msgstr ""
+
+msgid "Nothing found"
+msgstr "কিছু পাওয়া যায়নি"
+
+msgid "Nothing matched here. Try a search instead."
+msgstr ""
+
+msgid "Notice board"
+msgstr "নোটিশ বোর্ড"
+
+msgid "Notice board with a callout"
+msgstr ""
+
+msgid "Notices"
+msgstr "নোটিশ"
+
+msgid "Offline"
+msgstr "অফলাইন"
+
+msgid "Older comments"
+msgstr ""
+
+msgid "Online"
+msgstr "অনলাইন"
+
+msgid "Page"
+msgstr ""
+
+msgid "Pinned notice"
+msgstr "পিন করা নোটিশ"
+
+msgid "Posts navigation"
+msgstr ""
+
+msgid "Previous"
+msgstr "পূর্ববর্তী"
+
+msgid "Primary blue"
+msgstr ""
+
+msgid "Primary menu"
+msgstr ""
+
+msgid "Primary navigation"
+msgstr "প্রধান নেভিগেশন"
+
+msgid "Quick info (demo)"
+msgstr "সংক্ষিপ্ত তথ্য (ডেমো)"
+
+msgid "Quick information"
+msgstr ""
+
+msgid "Quick links"
+msgstr "দ্রুত লিংক"
+
+msgid "Read more"
+msgstr "আরও পড়ুন"
+
+msgid "Sat–Thu, 10:00–20:00"
+msgstr "শনি–বৃহস্পতি, ১০:০০–২০:০০"
+
+msgid "Search"
+msgstr "খুঁজুন"
+
+msgid "Search courses, notices…"
+msgstr "কোর্স বা নোটিশ খুঁজুন…"
+
+msgid "Search pages"
+msgstr ""
+
+msgid "Search results for “%s”"
+msgstr "“%s” এর ফলাফল"
+
+msgid "Search this site"
+msgstr "এই সাইটে খুঁজুন"
+
+msgid "Seats are limited in this fictional scenario. Submit the form below and you will get a demo reference number."
+msgstr ""
+
+msgid "Shikkha"
+msgstr ""
+
+msgid "Shikkha options"
+msgstr ""
+
+msgid "Sidebar"
+msgstr ""
+
+msgid "Skip to main content"
+msgstr "মূল কনটেন্টে যান"
+
+msgid "Start in dark mode"
+msgstr ""
+
+msgid "Surface"
+msgstr ""
+
+msgid "Surface alt"
+msgstr ""
+
+msgid "Switch theme"
+msgstr "থিম পরিবর্তন করুন"
+
+msgid "Teachers"
+msgstr "শিক্ষকমণ্ডলী"
+
+msgid "That page is not here"
+msgstr "পৃষ্ঠাটি পাওয়া যায়নি"
+
+msgid "The Shikkha Core plugin is not active, so courses, teachers, notices and the admission form are unavailable. Install and activate it to complete this demo site."
+msgstr ""
+
+msgid "The link may be old, or the page may have been renamed. Try a search, or use the menu above."
+msgstr ""
+
+msgid "Theme"
+msgstr "থিম"
+
+msgid "Themes, plugins and custom post types. 40 days (demo)."
+msgstr ""
+
+msgid "There are no posts yet."
+msgstr ""
+
+msgid "Three course cards"
+msgstr ""
+
+msgid "Three equal columns with a heading, a short description and a link. Good for a page that is not using the course archive."
+msgstr ""
+
+msgid "Toggle primary navigation"
+msgstr "প্রধান নেভিগেশন খোলা বা বন্ধ করুন"
+
+msgid "Two columns: announcements on the left, an admission callout on the right."
+msgstr ""
+
+msgid "View courses"
+msgstr "কোর্স দেখুন"
+
+msgid "Visitors can still toggle; this sets the first impression."
+msgstr ""
+
+msgid "Web Design Professional"
+msgstr ""
+
+msgid "White"
+msgstr ""
+
+msgid "WordPress Development"
+msgstr ""
+
+msgid "Your email is never published."
+msgstr ""
+
+msgid "about %s"
+msgstr ""
+
+msgid "© %1$s %2$s. Built for a course portfolio; demo content only."
+msgstr ""
+
+msgid "৫০ দিনের ওয়েব ডিজাইন কোর্স — এটি একটি ডেমো ওয়েবসাইট, কোনো প্রকৃত প্রতিষ্ঠান নয়।"
+msgstr ""

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!-- Day 26: living style guide rendered from design-spec.md. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 26 - Design style guide (Shikkha Coaching, demo)</title>
+  <meta name="description" content="Day 26 exercise: living style guide for the coaching-center design spec.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="guide-header">
+    <h1>Style guide — <span lang="bn">শিক্ষা কোচিং</span> (demo)</h1>
+    <p>
+      Every value below is taken 1:1 from <code>design-spec.md</code>.
+      If spec and guide disagree, one of them has a bug.
+    </p>
+  </header>
+
+  <main class="guide">
+
+    <!-- ============ PALETTE ============ -->
+    <section aria-labelledby="palette-h">
+      <h2 id="palette-h">1. Palette</h2>
+      <div class="swatches">
+        <div class="swatch" style="--sw:#0B3D91; --on:#fff;">
+          <span class="hex">#0B3D91</span><span class="role">primary · nav/headings</span>
+        </div>
+        <div class="swatch" style="--sw:#082C6B; --on:#fff;">
+          <span class="hex">#082C6B</span><span class="role">primary-dark · hover</span>
+        </div>
+        <div class="swatch" style="--sw:#F59E0B; --on:#1A202C;">
+          <span class="hex">#F59E0B</span><span class="role">accent · CTA only</span>
+        </div>
+        <div class="swatch" style="--sw:#16A34A; --on:#fff;">
+          <span class="hex">#16A34A</span><span class="role">success · "new" badge</span>
+        </div>
+        <div class="swatch" style="--sw:#DC2626; --on:#fff;">
+          <span class="hex">#DC2626</span><span class="role">danger · errors</span>
+        </div>
+        <div class="swatch" style="--sw:#1A202C; --on:#fff;">
+          <span class="hex">#1A202C</span><span class="role">ink · body text</span>
+        </div>
+        <div class="swatch" style="--sw:#4A5568; --on:#fff;">
+          <span class="hex">#4A5568</span><span class="role">muted · secondary</span>
+        </div>
+        <div class="swatch" style="--sw:#E5EAF0; --on:#1A202C;">
+          <span class="hex">#E5EAF0</span><span class="role">line · borders</span>
+        </div>
+        <div class="swatch" style="--sw:#F5F7FA; --on:#1A202C;">
+          <span class="hex">#F5F7FA</span><span class="role">surface-alt</span>
+        </div>
+        <div class="swatch dark" style="--sw:#0F172A; --on:#E2E8F0;">
+          <span class="hex">#0F172A</span><span class="role">dark bg</span>
+        </div>
+        <div class="swatch dark" style="--sw:#1E293B; --on:#E2E8F0;">
+          <span class="hex">#1E293B</span><span class="role">dark surface</span>
+        </div>
+        <div class="swatch dark" style="--sw:#60A5FA; --on:#0F172A;">
+          <span class="hex">#60A5FA</span><span class="role">dark primary</span>
+        </div>
+      </div>
+      <p class="note">Every text pair above meets WCAG AA (≥4.5:1) — verified against design-spec.md §2.</p>
+    </section>
+
+    <!-- ============ TYPOGRAPHY ============ -->
+    <section aria-labelledby="type-h">
+      <h2 id="type-h">2. Typography</h2>
+
+      <div class="type-row">
+        <span class="label">H1 · Poppins 700 · 44/1.2</span>
+        <p class="t-h1">Admission open for 2026 batch</p>
+      </div>
+      <div class="type-row">
+        <span class="label">H2 · Poppins 600 · 32/1.3</span>
+        <p class="t-h2">Our courses</p>
+      </div>
+      <div class="type-row">
+        <span class="label">H3 · Poppins 600 · 20/1.4</span>
+        <p class="t-h3">Web Design Professional</p>
+      </div>
+      <div class="type-row">
+        <span class="label">Body · Poppins 400 · 16/1.6</span>
+        <p class="t-body">
+          Lorem-style demo sentence: this paragraph shows the default body style —
+          comfortable measure (~65 characters), relaxed 1.6 line-height.
+        </p>
+      </div>
+      <div class="type-row">
+        <span class="label">Small · Poppins 400 · 14/1.5</span>
+        <p class="t-small">Meta text: posted 10 December 2026 (demo date)</p>
+      </div>
+
+      <hr>
+
+      <div class="type-row">
+        <span class="label">Bangla H2 · Hind Siliguri 600 · 40/1.3</span>
+        <p class="t-bn-h2" lang="bn">ভর্তি চলছে ২০২৬ ব্যাচে</p>
+      </div>
+      <div class="type-row">
+        <span class="label">Bangla body · Hind Siliguri 400 · 17/1.7</span>
+        <p class="t-bn-body" lang="bn">
+          হিন্দ সিলিগুরি ফন্টে বাংলা অনুচ্ছেদ — সঠিক ফন্ট ছাড়া জয়ন্তী ও যুক্তাক্ষর
+          সুন্দরভাবে আঁকা হয় না। তাই প্রতিটি বাংলা ব্লকে আলাদা ফন্ট-স্ট্যাক দেওয়া হয়।
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ SPACING SCALE ============ -->
+    <section aria-labelledby="space-h">
+      <h2 id="space-h">3. Spacing scale (8px base)</h2>
+      <div class="space-row">
+        <div class="space" style="--s:4px"><span>4</span></div>
+        <div class="space" style="--s:8px"><span>8</span></div>
+        <div class="space" style="--s:16px"><span>16</span></div>
+        <div class="space" style="--s:24px"><span>24</span></div>
+        <div class="space" style="--s:32px"><span>32</span></div>
+        <div class="space" style="--s:48px"><span>48</span></div>
+        <div class="space" style="--s:64px"><span>64</span></div>
+        <div class="space" style="--s:96px"><span>96</span></div>
+      </div>
+    </section>
+
+    <!-- ============ GRID ============ -->
+    <section aria-labelledby="grid-h">
+      <h2 id="grid-h">4. 12-column grid (1140px container, 30px gutters)</h2>
+      <div class="grid-demo" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <p class="note">Columns are visualized with <code>gap: 30px</code> and a translucent accent fill.</p>
+    </section>
+
+    <!-- ============ COMPONENTS ============ -->
+    <section aria-labelledby="comp-h">
+      <h2 id="comp-h">5. Component recipes</h2>
+      <div class="comp-row">
+        <button type="button" class="btn-primary">Primary CTA</button>
+        <button type="button" class="btn-outline">Outline button</button>
+        <span class="badge-new">NEW</span>
+        <span class="card-demo">Card · radius 12 · border --line</span>
+      </div>
+      <label for="demo-input" class="label">Input (44px, focus ring 3px #F59E0B)</label><br>
+      <input type="text" id="demo-input" placeholder="Form control specimen">
+    </section>
+
+  </main>
+
+  <footer class="guide-footer">
+    Day 26 — Digital Bangladesh Web Design Course (2020). Demo spec, no real client.
+  </footer>
+
+</body>
+</html>

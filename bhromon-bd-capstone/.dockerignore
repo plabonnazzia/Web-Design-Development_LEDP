@@ -1,0 +1,41 @@
+# What never goes into the image.
+#
+# The build context is the whole repository. Everything listed here is either
+# machine-specific, generated, or git history — the container gets a clean copy and
+# docker/entrypoint.sh regenerates what it needs at start.
+
+.git
+.gitignore
+.github
+*.zip
+*.log
+
+# The machine's own config. The image writes its own from config.example.php.
+config.php
+
+# Data and uploads: these live in named volumes, not in the image.
+database/*.sqlite
+database/*.sqlite-journal
+database/*.sqlite-wal
+database/*.sqlite-shm
+public/uploads/*
+# …except the two files the folder must keep. The Dockerfile copies them to
+# /usr/share/bhromon/uploads-default/ and the entrypoint restores them.
+!public/uploads/.htaccess
+!public/uploads/.gitkeep
+
+# Generated per-domain file.
+public/sitemap.xml
+
+# Nothing here needs a package manager, but do not drag in local installs.
+node_modules
+vendor
+
+# Editor and OS noise.
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea
+.vscode
+*.code-workspace

@@ -1,0 +1,551 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: swad-core\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 11:11+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: swad-core\n"
+
+#: includes/admin.php:255
+msgid "%1$d of %2$d covers"
+msgstr ""
+
+#: includes/hours.php:165
+msgid "%1$s – %2$s"
+msgstr ""
+
+#: includes/shortcodes.php:374
+msgid "%d guest"
+msgstr ""
+
+#: includes/shortcodes.php:269
+msgid "(today)"
+msgstr ""
+
+#: includes/shortcodes.php:354
+msgid "11 digits, starting 01."
+msgstr ""
+
+#: includes/admin.php:277
+msgid "Actions"
+msgstr ""
+
+#: includes/cpt.php:30
+msgid "Add dish"
+msgstr ""
+
+#: includes/cpt.php:31
+msgid "Add new dish"
+msgstr ""
+
+#: includes/taxonomies.php:35
+msgid "Add section"
+msgstr ""
+
+#: includes/taxonomies.php:64
+msgid "Add tag"
+msgstr ""
+
+#: includes/admin.php:171
+msgid "All"
+msgstr ""
+
+#: includes/cpt.php:39
+msgid "All dishes"
+msgstr ""
+
+#: includes/taxonomies.php:30
+msgid "All sections"
+msgstr ""
+
+#: includes/taxonomies.php:61
+msgid "All tags"
+msgstr ""
+
+#: includes/shortcodes.php:407
+msgid "Allergies, a birthday, a high chair — anything helps."
+msgstr ""
+
+#: includes/shortcodes.php:404
+msgid "Anything we should know? (optional)"
+msgstr ""
+
+#: includes/meta-boxes.php:80
+msgid "Available today"
+msgstr ""
+
+#: includes/shortcodes.php:290
+msgid "Book a table"
+msgstr ""
+
+#: includes/admin.php:152
+msgid "Booking cancelled."
+msgstr ""
+
+#: includes/admin.php:151
+msgid "Booking confirmed."
+msgstr ""
+
+#: includes/admin.php:154
+msgid "Booking deleted."
+msgstr ""
+
+#: includes/admin.php:316
+msgid "Cancel"
+msgstr ""
+
+#: includes/db.php:40
+msgid "Cancelled"
+msgstr ""
+
+#: includes/db.php:299
+msgid "Choose one of the available times."
+msgstr ""
+
+#: includes/admin.php:232
+msgid "Clear"
+msgstr ""
+
+#: includes/hours.php:160
+msgid "Closed"
+msgstr ""
+
+#: includes/hours.php:124
+msgid "Closed right now"
+msgstr ""
+
+#: includes/hours.php:136
+msgid "Closing soon"
+msgstr ""
+
+#: includes/admin.php:271
+msgid "Code"
+msgstr ""
+
+#: includes/admin.php:308
+msgid "Confirm"
+msgstr ""
+
+#: includes/db.php:39
+msgid "Confirmed"
+msgstr ""
+
+#: includes/admin.php:239
+msgid "Covers on %s"
+msgstr ""
+
+#: includes/shortcodes.php:384
+msgid "Date"
+msgstr ""
+
+#: includes/admin.php:322
+msgid "Delete"
+msgstr ""
+
+#: includes/admin.php:321
+msgid "Delete this booking permanently?"
+msgstr ""
+
+#: includes/taxonomies.php:59
+msgctxt "taxonomy singular name"
+msgid "Dietary tag"
+msgstr ""
+
+#: includes/taxonomies.php:66
+msgid "Dietary tags"
+msgstr ""
+
+#: includes/taxonomies.php:58
+msgctxt "taxonomy general name"
+msgid "Dietary tags"
+msgstr ""
+
+#: includes/cpt.php:28
+msgctxt "post type singular name"
+msgid "Dish"
+msgstr ""
+
+#: includes/meta-boxes.php:35
+msgid "Dish details"
+msgstr ""
+
+#: includes/cpt.php:41
+msgid "Dish photo"
+msgstr ""
+
+#: includes/cpt.php:27
+msgctxt "post type general name"
+msgid "Dishes"
+msgstr ""
+
+#: includes/cpt.php:32
+msgid "Edit dish"
+msgstr ""
+
+#: includes/taxonomies.php:33
+msgid "Edit section"
+msgstr ""
+
+#: includes/taxonomies.php:62
+msgid "Edit tag"
+msgstr ""
+
+#: includes/shortcodes.php:358
+msgid "Email (optional)"
+msgstr ""
+
+#: includes/db.php:253
+msgid "Enter an 11-digit mobile number, for example 01712345678."
+msgstr ""
+
+#: includes/admin.php:61
+msgid "Expired link"
+msgstr ""
+
+#: includes/admin.php:216
+msgid "Filter"
+msgstr ""
+
+#: includes/admin.php:214
+msgid "Filter by date"
+msgstr ""
+
+#: includes/admin.php:272
+msgid "Guest"
+msgstr ""
+
+#: includes/meta-boxes.php:26
+msgid "Hot"
+msgstr ""
+
+#: includes/shortcodes.php:363
+msgid "How many guests?"
+msgstr ""
+
+#: includes/meta-boxes.php:64
+msgid "Leave empty for "market price"."
+msgstr ""
+
+#: includes/shortcodes.php:399
+msgid "Lunch 12:00–15:00, dinner 18:00–22:00."
+msgstr ""
+
+#: includes/admin.php:153
+msgid "Marked as seated."
+msgstr ""
+
+#: includes/shortcodes.php:120
+#: includes/shortcodes.php:223
+msgid "Market price"
+msgstr ""
+
+#: includes/meta-boxes.php:25
+msgid "Medium"
+msgstr ""
+
+#: includes/cpt.php:40
+msgid "Menu"
+msgstr ""
+
+#: includes/cpt.php:29
+msgctxt "admin menu"
+msgid "Menu"
+msgstr ""
+
+#: includes/taxonomies.php:28
+msgctxt "taxonomy singular name"
+msgid "Menu section"
+msgstr ""
+
+#: includes/taxonomies.php:27
+msgctxt "taxonomy general name"
+msgid "Menu sections"
+msgstr ""
+
+#: includes/meta-boxes.php:24
+msgid "Mild"
+msgstr ""
+
+#: includes/shortcodes.php:350
+msgid "Mobile number"
+msgstr ""
+
+#: includes/shortcodes.php:73
+msgid "More"
+msgstr ""
+
+#: includes/cpt.php:33
+msgid "New dish"
+msgstr ""
+
+#: includes/taxonomies.php:36
+msgid "New section name"
+msgstr ""
+
+#: includes/taxonomies.php:65
+msgid "New tag name"
+msgstr ""
+
+#: includes/admin.php:283
+msgid "No bookings found."
+msgstr ""
+
+#: includes/admin.php:244
+msgid "No bookings on this date yet."
+msgstr ""
+
+#: includes/cpt.php:38
+msgid "No dishes in the bin."
+msgstr ""
+
+#: includes/cpt.php:37
+msgid "No dishes yet."
+msgstr ""
+
+#: includes/taxonomies.php:38
+msgid "No sections yet."
+msgstr ""
+
+#: includes/taxonomies.php:67
+msgid "No tags yet."
+msgstr ""
+
+#: includes/admin.php:155
+msgid "Nothing changed — the booking may already be gone."
+msgstr ""
+
+#: includes/db.php:339
+msgid "Only %d covers left at that time — reduce the party size or pick another slot."
+msgstr ""
+
+#: includes/hours.php:142
+msgid "Open now"
+msgstr ""
+
+#: includes/taxonomies.php:31
+msgid "Parent section"
+msgstr ""
+
+#: includes/taxonomies.php:32
+msgid "Parent section:"
+msgstr ""
+
+#: includes/admin.php:275
+msgid "Party"
+msgstr ""
+
+#: includes/db.php:310
+msgid "Party size must be between 1 and %d. For larger groups please call us."
+msgstr ""
+
+#: includes/db.php:38
+msgid "Pending"
+msgstr ""
+
+#: includes/admin.php:273
+msgid "Phone"
+msgstr ""
+
+#: includes/cpt.php:79
+msgid "Photo"
+msgstr ""
+
+#: includes/db.php:281
+msgid "Pick a date from the calendar."
+msgstr ""
+
+#: includes/shortcodes.php:301
+msgid "Please check the highlighted fields and try again."
+msgstr ""
+
+#: includes/db.php:321
+msgid "Please keep notes under 500 characters."
+msgstr ""
+
+#: includes/db.php:242
+msgid "Please tell us your name (at least 2 characters)."
+msgstr ""
+
+#: includes/cpt.php:85
+msgid "Price"
+msgstr ""
+
+#: includes/meta-boxes.php:60
+msgid "Price (BDT)"
+msgstr ""
+
+#: includes/cpt.php:43
+msgid "Remove dish photo"
+msgstr ""
+
+#: includes/shortcodes.php:412
+msgid "Request table"
+msgstr ""
+
+#: includes/admin.php:25
+#: includes/admin.php:26
+#: includes/admin.php:159
+msgid "Reservations"
+msgstr ""
+
+#: includes/cpt.php:36
+msgid "Search dishes"
+msgstr ""
+
+#: includes/taxonomies.php:29
+msgid "Search sections"
+msgstr ""
+
+#: includes/taxonomies.php:60
+msgid "Search tags"
+msgstr ""
+
+#: includes/admin.php:312
+#: includes/db.php:41
+msgid "Seated"
+msgstr ""
+
+#: includes/cpt.php:89
+msgid "Section"
+msgstr ""
+
+#: includes/taxonomies.php:37
+msgid "Sections"
+msgstr ""
+
+#: includes/cpt.php:42
+msgid "Set dish photo"
+msgstr ""
+
+#: includes/meta-boxes.php:85
+msgid "Show in Today's specials"
+msgstr ""
+
+#: includes/shortcodes.php:151
+msgid "Sold out today"
+msgstr ""
+
+#: includes/shortcodes.php:304
+msgid "Something went wrong saving your booking. Please call us instead."
+msgstr ""
+
+#: includes/meta-boxes.php:68
+msgid "Spice level"
+msgstr ""
+
+#: includes/shortcodes.php:142
+msgid "Spice level: %s"
+msgstr ""
+
+#: includes/admin.php:276
+msgid "Status"
+msgstr ""
+
+#: includes/shortcodes.php:315
+msgid "Table requested"
+msgstr ""
+
+#: includes/db.php:283
+msgid "That date has passed. Pick today or later."
+msgstr ""
+
+#: includes/db.php:267
+msgid "That email address looks wrong — leave it empty if you prefer."
+msgstr ""
+
+#: includes/shortcodes.php:302
+msgid "That form had expired. Please try again."
+msgstr ""
+
+#: includes/admin.php:60
+msgid "That link has expired. Please go back and try again."
+msgstr ""
+
+#: includes/db.php:244
+msgid "That name is too long."
+msgstr ""
+
+#: includes/shortcodes.php:303
+msgid "That slot filled up while you were filling the form. Please pick another time."
+msgstr ""
+
+#: includes/db.php:336
+msgid "That time is fully booked. Please try another slot."
+msgstr ""
+
+#: includes/shortcodes.php:64
+msgid "The menu is being updated. Please check back soon."
+msgstr ""
+
+#: includes/shortcodes.php:391
+msgid "Time"
+msgstr ""
+
+#: includes/taxonomies.php:34
+msgid "Update section"
+msgstr ""
+
+#: includes/taxonomies.php:63
+msgid "Update tag"
+msgstr ""
+
+#: includes/shortcodes.php:132
+msgid "Vegetarian"
+msgstr ""
+
+#: includes/meta-boxes.php:27
+msgid "Very hot"
+msgstr ""
+
+#: includes/cpt.php:34
+msgid "View dish"
+msgstr ""
+
+#: includes/cpt.php:35
+msgid "View menu"
+msgstr ""
+
+#: includes/db.php:351
+msgid "We are closed that day. Please pick another date."
+msgstr ""
+
+#: includes/shortcodes.php:415
+msgid "We confirm every booking by phone. This is a demo site — no real table is booked."
+msgstr ""
+
+#: includes/shortcodes.php:321
+msgid "We phone every guest to confirm. Please keep the code handy in case you need to change anything."
+msgstr ""
+
+#: includes/db.php:287
+msgid "We take bookings up to %d days ahead."
+msgstr ""
+
+#: includes/shortcodes.php:338
+msgid "Website"
+msgstr ""
+
+#: includes/admin.php:274
+msgid "When"
+msgstr ""
+
+#: includes/admin.php:125
+msgid "You do not have permission to view bookings."
+msgstr ""
+
+#: includes/shortcodes.php:317
+msgid "Your confirmation code is"
+msgstr ""
+
+#: includes/shortcodes.php:344
+msgid "Your name"
+msgstr ""
+
+#: includes/taxonomies.php:39
+msgid "← Back to sections"
+msgstr ""

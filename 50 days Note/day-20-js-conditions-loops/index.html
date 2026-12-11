@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!-- Day 20: conditions and loops. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 20 - Conditions and loops</title>
+  <meta name="description" content="Day 20 exercise: JavaScript conditions (if, switch, ternary) and loops (for, while, for...of).">
+  <style>
+    body { font-family: system-ui, "Segoe UI", Arial, sans-serif; line-height: 1.6;
+           max-width: 860px; margin: 0 auto; padding: 16px; color: #1b1b1b; }
+    h2 { color: #0b3d91; border-bottom: 1px solid #e3e8ef; padding-bottom: 4px; }
+    #output { background: #0f172a; color: #d1fae5; padding: 14px; border-radius: 8px;
+              white-space: pre-wrap; font-family: "Cascadia Code", Consolas, monospace;
+              font-size: 0.92rem; min-height: 140px; }
+    .widget { background: #eef4ff; border: 1px solid #c7d7f5; padding: 14px;
+              border-radius: 8px; margin-top: 16px; }
+    input[type="number"] { padding: 8px 10px; width: 140px; border: 1px solid #94a3b8;
+                          border-radius: 6px; font-size: 1rem; }
+    button { padding: 9px 16px; border: 0; border-radius: 6px; background: #2563eb;
+             color: #fff; font-weight: 600; cursor: pointer; font-size: 1rem; }
+    button:hover { background: #1d4ed8; }
+    #grade-out, #table-out { margin-top: 10px; font-weight: 600; }
+    table { border-collapse: collapse; margin-top: 10px; background: #fff; }
+    th, td { border: 1px solid #cbd5e1; padding: 4px 10px; text-align: center;
+             font-size: 0.92rem; }
+    th { background: #0b3d91; color: #fff; }
+    .muted { color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <h1>Conditions and loops</h1>
+  <p class="muted">Day 20 — decision branches, repetition, and two widgets to prove they work.</p>
+
+  <h2>Logs</h2>
+  <pre id="output">Loading script.js…</pre>
+
+  <!-- ============ WIDGET 1: GRADE CALCULATOR ============ -->
+  <div class="widget">
+    <h2 style="margin-top:0;">Widget 1 — grade calculator (if / else if)</h2>
+    <form id="grade-form">
+      <label for="mark-input">Marks (0–100): </label>
+      <input type="number" id="mark-input" name="mark" min="0" max="100" step="1" value="75" required>
+      <button type="submit">Calculate grade</button>
+    </form>
+    <p id="grade-out" role="status" aria-live="polite">—</p>
+  </div>
+
+  <!-- ============ WIDGET 2: MULTIPLICATION TABLE ============ -->
+  <div class="widget">
+    <h2 style="margin-top:0;">Widget 2 — multiplication table (nested for loops)</h2>
+    <form id="table-form">
+      <label for="size-input">Table size N (1–12): </label>
+      <input type="number" id="size-input" name="size" min="1" max="12" value="5" required>
+      <button type="submit">Generate N × N table</button>
+    </form>
+    <div id="table-out" role="status" aria-live="polite"></div>
+  </div>
+
+  <p class="muted">Same logs appear in DevTools → Console.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

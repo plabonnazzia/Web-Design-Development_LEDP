@@ -1,0 +1,10 @@
+{
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "no-inline-style": "off",
+    "tel-non-breaking": "off",
+    "require-sri": "off",
+    "prefer-native-element": "off",
+    "hidden-focusable": "off"
+  }
+}

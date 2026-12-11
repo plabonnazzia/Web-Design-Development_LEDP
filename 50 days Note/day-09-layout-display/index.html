@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<!-- Day 09: display, positioning, float, width/height, opacity. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 09 - Layout: display and position</title>
+  <meta name="description" content="Day 09 exercise: display, position, float, sizing, opacity.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Display, position, float, sizing, opacity</h1>
+
+  <!-- ============ DISPLAY ============ -->
+  <h2>display</h2>
+  <div class="cell block">display: block (takes full width)</div>
+  <div class="cell block">Another block — stacks below.</div>
+
+  <p>
+    <span class="cell inline">display: inline</span>
+    <span class="cell inline">inline ignores width/height</span>
+    <span class="cell inline-block">inline-block keeps dimensions</span>
+    <span class="cell inline-block">and sits in the text flow</span>
+  </p>
+
+  <p class="cell none-demo">
+    Toggle: this paragraph has <code>display: none</code> — nothing renders,
+    not even its space.
+  </p>
+  <p class="cell visibility-demo">
+    This one has <code>visibility: hidden</code> — you can't see it, but its
+    empty space is still reserved below this text.
+  </p>
+
+  <!-- ============ POSITIONING ============ -->
+  <h2>position</h2>
+
+  <!-- relative parent = containing block for the absolute badge -->
+  <div class="position-parent">
+    <p>
+      <strong>position: relative</strong> parent. The orange badge inside is
+      <code>position: absolute; top: 0; right: 0;</code> — it anchors to
+      <em>this</em> box, not the page.
+    </p>
+    <span class="badge-abs">absolute</span>
+  </div>
+
+  <p class="relative-demo">
+    <strong>position: relative</strong> paragraph with an offset child:
+    <span class="badge-rel">relative +10px/10px</span>
+    — the small badge is shifted from its normal spot without leaving the flow.
+  </p>
+
+  <div class="fixed-demo" aria-hidden="true">
+    fixed badge (always on screen, bottom-right)
+  </div>
+
+  <div class="sticky-demo">
+    <div class="sticky-head">I am position: sticky — scroll past me</div>
+    <p>Content line 1</p>
+    <p>Content line 2</p>
+    <p>Content line 3</p>
+    <p>Content line 4</p>
+    <p>Content line 5 — the header above stays pinned while you read these.</p>
+  </div>
+
+  <!-- ============ FLOAT ============ -->
+  <h2>float and clear</h2>
+  <div class="float-box">float: left</div>
+  <div class="float-box second">float: right</div>
+  <p class="float-text">
+    Text wraps around floated boxes. This is the pre-flexbox way to build
+    columns — modern projects use flexbox/grid (Day 10), but wrapping text
+    around an image is still a perfect use for floats. Clear the floats with
+    <code>clear: both</code> before the next section starts.
+  </p>
+  <div class="clear-both"></div>
+
+  <!-- ============ WIDTH / HEIGHT ============ -->
+  <h2>width, height and max-width</h2>
+  <div class="size-pct">width: 60% of parent</div>
+  <div class="size-vw">width: 90vw (90% of the viewport)</div>
+  <div class="size-max">
+    <code>width: 100%; max-width: 420px;</code> — fills small screens but
+    never grows past 420px. Resize the window to see it work.
+  </div>
+
+  <!-- ============ OPACITY ============ -->
+  <h2>opacity</h2>
+  <div class="row">
+    <div class="op op1">opacity: 1 (solid)</div>
+    <div class="op op2">opacity: 0.5</div>
+    <div class="op op3">opacity: 0.15</div>
+  </div>
+  <p class="note">
+    Note: an <code>opacity: 0</code> element is invisible but still
+    clickable — don't use opacity to hide interactive content.
+  </p>
+
+</body>
+</html>

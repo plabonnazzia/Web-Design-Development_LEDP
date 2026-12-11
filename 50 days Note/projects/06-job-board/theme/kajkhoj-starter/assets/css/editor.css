@@ -1,0 +1,17 @@
+/* Block editor should look like the front end, roughly. */
+.editor-styles-wrapper {
+	background: #fcfcfd;
+	color: #10131a;
+	font-family: "Inter", system-ui, sans-serif;
+	line-height: 1.65;
+}
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3 {
+	font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+	line-height: 1.2;
+	letter-spacing: -.01em;
+}
+.editor-styles-wrapper a { color: #3730a3; }
+.editor-styles-wrapper blockquote { border-left: 3px solid #84cc16; padding-left: 1rem; color: #3f4652; }
+.editor-styles-wrapper .wp-block { max-width: 720px; }

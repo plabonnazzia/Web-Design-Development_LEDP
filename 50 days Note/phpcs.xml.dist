@@ -1,0 +1,94 @@
+<?xml version="1.0"?>
+<ruleset name="WordPress Web Design 50 Days">
+	<description>
+		Coding standard for the seven course projects: WordPress-Extra, which is
+		WordPress-Core plus the documentation and security sniffs, with a minimum
+		supported PHP of 8.0 and a WordPress version of 6.5.
+
+		The day folders (classes 01-50) are teaching material, not shipped code:
+		they are plain HTML/CSS/JS plus small PHP exercises written to be read by a
+		beginner, so they are excluded here rather than reformatted.
+	</description>
+
+	<file>./projects</file>
+
+	<exclude-pattern>*/tests/helpers/*</exclude-pattern>
+	<exclude-pattern>*/demo-content/*</exclude-pattern>
+	<exclude-pattern>*/languages/*</exclude-pattern>
+	<exclude-pattern>*/node_modules/*</exclude-pattern>
+	<exclude-pattern>*/vendor/*</exclude-pattern>
+	<exclude-pattern>*/dist/*</exclude-pattern>
+
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+	<arg value="ps"/>
+	<arg name="parallel" value="8"/>
+	<arg name="cache" value=".phpcs-cache"/>
+
+	<config name="minimum_supported_wp_version" value="6.5"/>
+	<config name="testVersion" value="8.0-"/>
+
+	<rule ref="WordPress-Extra"/>
+
+	<!-- The projects use short array syntax and modern PHP throughout. -->
+	<rule ref="Universal.Arrays.DisallowShortArraySyntax">
+		<severity>0</severity>
+	</rule>
+	<rule ref="Generic.Arrays.DisallowShortArraySyntax">
+		<severity>0</severity>
+	</rule>
+
+	<!--
+		Prefixes: everything is prefixed with the project's own slug, which WPCS
+		cannot know about, so the blanket prefix sniffs are switched off. The
+		slug is enforced by review and by the fact that every function is either
+		studly_caps with the slug in front or a method.
+	-->
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<severity>0</severity>
+	</rule>
+
+	<!--
+		Deliberately allowed: the theme templates print escaped values through
+		small helpers, and phpcs's taint analysis cannot see through them, so the
+		escaping sniffs are relaxed to warnings for template files only.
+	-->
+	<rule ref="WordPress.Security.EscapeOutput">
+		<properties>
+			<property name="customAutoEscapedFunctions" type="array">
+				<element value="ghuraghuri_money"/>
+				<element value="kajkhoj_money"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- WordPress.PHP.YodaConditions reads badly in the arithmetic-heavy price engine. -->
+	<rule ref="WordPress.PHP.YodaConditions">
+		<severity>0</severity>
+	</rule>
+
+	<!-- File and class docs are written, but not every small template file needs them. -->
+	<rule ref="Squiz.Commenting.FileComment.Missing">
+		<severity>0</severity>
+	</rule>
+	<rule ref="Squiz.Commenting.InlineComment.DocBlock">
+		<severity>0</severity>
+	</rule>
+	<rule ref="Generic.Commenting.DocComment.MissingShort">
+		<severity>0</severity>
+	</rule>
+
+	<!--
+		WordPress's template hierarchy names files after the post type, and post
+		types in these projects have underscores (single-basha_property.php,
+		taxonomy-kajkhoj_category.php). The sniff wants hyphenated lowercase file
+		names, which would stop WordPress from ever loading the template.
+	-->
+	<rule ref="WordPress.Files.FileName">
+		<exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+	</rule>
+
+	<!-- PHPCompatibility: the floor is PHP 8.0, declared above. -->
+	<rule ref="PHPCompatibilityWP"/>
+</ruleset>

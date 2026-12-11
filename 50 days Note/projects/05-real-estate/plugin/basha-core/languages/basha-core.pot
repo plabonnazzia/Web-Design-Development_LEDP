@@ -1,0 +1,484 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: Basha Core 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 10:17+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: basha-core\n"
+
+#: includes/viewings.php:221
+msgid "%1$s — %2$s"
+msgstr ""
+
+#: includes/shortcodes.php:108
+msgid "%d+ bedroom"
+msgstr ""
+
+#: includes/cpt.php:52
+msgid "Add area"
+msgstr ""
+
+#: includes/cpt.php:20
+msgid "Add property"
+msgstr ""
+
+#: includes/admin.php:93
+msgid "Afternoon"
+msgstr ""
+
+#: includes/viewings.php:103
+msgid "Afternoon (2 pm – 5 pm)"
+msgstr ""
+
+#: includes/cpt.php:111
+msgid "Agrabad"
+msgstr ""
+
+#: includes/shortcodes.php:105
+msgid "Any"
+msgstr ""
+
+#: includes/shortcodes.php:52
+msgid "Any area"
+msgstr ""
+
+#: includes/shortcodes.php:66
+msgid "Any type"
+msgstr ""
+
+#: includes/viewings.php:110
+msgid "Anything we should know? (optional)"
+msgstr ""
+
+#: includes/cpt.php:125
+msgid "Apartment"
+msgstr ""
+
+#: includes/cpt.php:51
+#: includes/shortcodes.php:50
+msgid "Area"
+msgstr ""
+
+#: includes/cpt.php:50
+#: includes/cpt.php:53
+msgid "Areas"
+msgstr ""
+
+#: includes/viewings.php:63
+msgid "Ask to see %s. Pick a weekday; the office confirms by phone."
+msgstr ""
+
+#: includes/meta.php:82
+msgid "Bathrooms"
+msgstr ""
+
+#: includes/meta.php:79
+#: includes/shortcodes.php:103
+msgid "Bedrooms"
+msgstr ""
+
+#: includes/admin.php:21
+msgid "Beds / baths / size"
+msgstr ""
+
+#: includes/viewings.php:20
+msgid "Book a viewing"
+msgstr ""
+
+#: includes/shortcodes.php:238
+msgid "Budget check"
+msgstr ""
+
+#: includes/meta.php:95
+msgid "Built (year)"
+msgstr ""
+
+#: includes/shortcodes.php:80
+msgid "Buy or rent"
+msgstr ""
+
+#: includes/shortcodes.php:301
+msgid "Calculate"
+msgstr ""
+
+#: includes/cpt.php:114
+msgid "Chandgaon"
+msgstr ""
+
+#: includes/shortcodes.php:130
+msgid "Clear filters"
+msgstr ""
+
+#: includes/viewings.php:117
+msgid "Demo site — no real viewing is arranged."
+msgstr ""
+
+#: includes/shortcodes.php:309
+msgid "Down payment"
+msgstr ""
+
+#: includes/shortcodes.php:285
+msgid "Down payment (%)"
+msgstr ""
+
+#: includes/cpt.php:21
+msgid "Edit property"
+msgstr ""
+
+#: includes/shortcodes.php:337
+msgid "Enter a price to calculate."
+msgstr ""
+
+#: includes/admin.php:94
+msgid "Evening"
+msgstr ""
+
+#: includes/viewings.php:104
+msgid "Evening (5 pm – 7 pm)"
+msgstr ""
+
+#: includes/viewings.php:75
+msgid "Fax"
+msgstr ""
+
+#: includes/meta.php:85
+msgid "Floor"
+msgstr ""
+
+#: includes/meta.php:70
+msgid "For a rental, the monthly rent."
+msgstr ""
+
+#: includes/meta.php:63
+#: includes/shortcodes.php:82
+msgid "For rent"
+msgstr ""
+
+#: includes/meta.php:62
+#: includes/shortcodes.php:81
+msgid "For sale"
+msgstr ""
+
+#: includes/cpt.php:113
+msgid "Gulshan (Chattogram)"
+msgstr ""
+
+#: includes/admin.php:84
+msgid "Handled"
+msgstr ""
+
+#: includes/cpt.php:126
+msgid "House"
+msgstr ""
+
+#: includes/shortcodes.php:295
+msgid "Interest rate (%)"
+msgstr ""
+
+#: includes/cpt.php:110
+msgid "Khulshi"
+msgstr ""
+
+#: includes/shortcodes.php:313
+msgid "Loan amount"
+msgstr ""
+
+#: includes/admin.php:129
+msgid "Mark handled"
+msgstr ""
+
+#: includes/admin.php:129
+msgid "Mark unhandled"
+msgstr ""
+
+#: includes/shortcodes.php:96
+msgid "Max price (৳)"
+msgstr ""
+
+#: includes/shortcodes.php:89
+msgid "Min price (৳)"
+msgstr ""
+
+#: includes/viewings.php:86
+msgid "Mobile number"
+msgstr ""
+
+#: includes/shortcodes.php:317
+msgid "Monthly instalment"
+msgstr ""
+
+#: includes/admin.php:92
+msgid "Morning"
+msgstr ""
+
+#: includes/viewings.php:102
+msgid "Morning (10 am – 12 pm)"
+msgstr ""
+
+#: includes/admin.php:81
+msgid "Name"
+msgstr ""
+
+#: includes/query.php:18
+msgid "Newest first"
+msgstr ""
+
+#: includes/admin.php:102
+msgid "No"
+msgstr ""
+
+#: includes/shortcodes.php:202
+msgid "No properties match those filters. Try widening the price range or clearing the area."
+msgstr ""
+
+#: includes/cpt.php:23
+msgid "No properties yet."
+msgstr ""
+
+#: includes/admin.php:193
+msgid "No viewing requests yet."
+msgstr ""
+
+#: includes/cpt.php:128
+msgid "Office space"
+msgstr ""
+
+#: includes/admin.php:217
+msgid "Open the inbox"
+msgstr ""
+
+#: includes/cpt.php:115
+msgid "Pahartali"
+msgstr ""
+
+#: includes/cpt.php:112
+msgid "Panchlaish"
+msgstr ""
+
+#: includes/admin.php:82
+msgid "Phone"
+msgstr ""
+
+#: includes/viewings.php:156
+msgid "Pick a date in the next three weeks."
+msgstr ""
+
+#: includes/viewings.php:150
+msgid "Pick a date."
+msgstr ""
+
+#: includes/viewings.php:38
+msgid "Please check the name, number and date."
+msgstr ""
+
+#: includes/viewings.php:112
+msgid "Please do not send ID numbers or documents through this form."
+msgstr ""
+
+#: includes/viewings.php:139
+msgid "Please give a name."
+msgstr ""
+
+#: includes/cpt.php:127
+msgid "Plot"
+msgstr ""
+
+#: includes/admin.php:83
+msgid "Preferred"
+msgstr ""
+
+#: includes/viewings.php:93
+msgid "Preferred date"
+msgstr ""
+
+#: includes/admin.php:20
+msgid "Price"
+msgstr ""
+
+#: includes/meta.php:68
+msgid "Price (BDT)"
+msgstr ""
+
+#: includes/meta.php:209
+msgid "Price on request"
+msgstr ""
+
+#: includes/shortcodes.php:326
+msgid "Price per sq ft"
+msgstr ""
+
+#: includes/query.php:20
+msgid "Price: high to low"
+msgstr ""
+
+#: includes/query.php:19
+msgid "Price: low to high"
+msgstr ""
+
+#: includes/cpt.php:18
+#: includes/cpt.php:24
+msgid "Properties"
+msgstr ""
+
+#: includes/cpt.php:19
+#: includes/cpt.php:25
+msgid "Property"
+msgstr ""
+
+#: includes/meta.php:33
+msgid "Property facts"
+msgstr ""
+
+#: includes/shortcodes.php:271
+msgid "Property price (৳)"
+msgstr ""
+
+#: includes/cpt.php:69
+msgid "Property type"
+msgstr ""
+
+#: includes/cpt.php:68
+msgid "Property types"
+msgstr ""
+
+#: includes/meta.php:60
+#: includes/shortcodes.php:78
+msgid "Purpose"
+msgstr ""
+
+#: includes/admin.php:22
+#: includes/meta.php:101
+msgid "Reference"
+msgstr ""
+
+#: includes/admin.php:80
+msgid "Request"
+msgstr ""
+
+#: includes/viewings.php:116
+msgid "Request a viewing"
+msgstr ""
+
+#: includes/admin.php:232
+msgid "Request marked handled."
+msgstr ""
+
+#: includes/admin.php:233
+msgid "Request marked unhandled."
+msgstr ""
+
+#: includes/meta.php:91
+msgid "Road 2, Khulshi — do not use a real address"
+msgstr ""
+
+#: includes/shortcodes.php:332
+msgid "Rough arithmetic only — no bank, no fees, no insurance, no tax. Do not make a decision on it."
+msgstr ""
+
+#: includes/cpt.php:22
+#: includes/shortcodes.php:127
+msgid "Search properties"
+msgstr ""
+
+#: includes/meta.php:98
+msgid "Service charge / month"
+msgstr ""
+
+#: includes/meta.php:108
+msgid "Show in the featured row on the home page"
+msgstr ""
+
+#: includes/meta.php:74
+#: includes/shortcodes.php:277
+msgid "Size (sq ft)"
+msgstr ""
+
+#: includes/query.php:21
+msgid "Size: small to large"
+msgstr ""
+
+#: includes/shortcodes.php:115
+msgid "Sort"
+msgstr ""
+
+#: includes/meta.php:90
+msgid "Street address (demo only)"
+msgstr ""
+
+#: includes/viewings.php:146
+msgid "That does not look like a mobile number."
+msgstr ""
+
+#: includes/viewings.php:39
+msgid "That form had expired. Please try again."
+msgstr ""
+
+#: includes/viewings.php:171
+msgid "That property is no longer listed."
+msgstr ""
+
+#: includes/viewings.php:160
+msgid "The demo office is closed on Fridays."
+msgstr ""
+
+#: includes/viewings.php:50
+msgid "The demo office would call you to fix a time. Nothing has been emailed — this is a course project."
+msgstr ""
+
+#: includes/viewings.php:100
+msgid "Time of day"
+msgstr ""
+
+#: includes/shortcodes.php:321
+msgid "Total paid over the term"
+msgstr ""
+
+#: includes/shortcodes.php:64
+msgid "Type"
+msgstr ""
+
+#: includes/cpt.php:88
+msgid "Viewing request"
+msgstr ""
+
+#: includes/viewings.php:49
+msgid "Viewing requested"
+msgstr ""
+
+#: includes/admin.php:174
+#: includes/cpt.php:87
+msgid "Viewing requests"
+msgstr ""
+
+#: includes/viewings.php:40
+msgid "Viewing requests are switched off for this property."
+msgstr ""
+
+#: includes/cpt.php:89
+msgid "Viewings"
+msgstr ""
+
+#: includes/viewings.php:41
+msgid "We could not save that. Please phone the demo office."
+msgstr ""
+
+#: includes/shortcodes.php:263
+msgid "Written for a demo listing: enter a price and size, and the page tells you the price per square foot and a rough monthly instalment. Nothing is saved and no bank is involved."
+msgstr ""
+
+#: includes/shortcodes.php:290
+msgid "Years"
+msgstr ""
+
+#: includes/admin.php:102
+msgid "Yes"
+msgstr ""
+
+#: includes/viewings.php:81
+msgid "Your name"
+msgstr ""

@@ -1,0 +1,137 @@
+/*
+Theme Name:        Shikkha Skeleton (course day 43)
+Theme URI:         https://github.com/plabonnazzia/Web-design-Course
+Author:            Course student (demo)
+Author URI:        https://github.com/plabonnazzia
+Description:       Minimal classic theme built in day 43 of the WordPress module: theme supports, menubar registration, image sizes, CDN enqueueing and a valid loop. Demo/teaching code, no premium assets.
+Version:           1.0.0
+Requires at least: 6.0
+Tested up to:      7.2
+Requires PHP:      8.0
+License:           MIT
+License URI:       https://opensource.org/licenses/MIT
+Text Domain:       shikkha-skeleton
+Domain Path:       /languages
+Tags:              blog, one-column, custom-menu, featured-images, translation-ready
+*/
+
+/* =====================================================================
+   Design tokens — copied from day 26's design-spec.md so the theme and the
+   static template (day 31) share one palette.
+   ===================================================================== */
+:root {
+	--primary: #0b3d91;
+	--primary-dark: #082c6b;
+	--accent: #f59e0b;
+	--success: #16a34a;
+	--ink: #1a202c;
+	--muted: #4a5568;
+	--line: #e5eaf0;
+	--surface: #ffffff;
+	--surface-alt: #f5f7fa;
+	--radius: 12px;
+	--container: 1140px;
+	--font-en: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+	--font-bn: "Hind Siliguri", "Poppins", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-en);
+	color: var(--ink);
+	line-height: 1.7;
+	background: var(--surface);
+}
+
+/* Bengali text gets its own font stack so the dashboard-entered Bangla reads well */
+:lang(bn) {
+	font-family: var(--font-bn);
+	line-height: 1.8;
+}
+
+a {
+	color: var(--primary);
+}
+
+a:hover,
+a:focus {
+	color: var(--primary-dark);
+}
+
+/* Visible focus for keyboard users on every interactive element */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+	outline: 3px solid var(--accent);
+	outline-offset: 2px;
+}
+
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: 0;
+	z-index: 100;
+	background: var(--accent);
+	color: var(--ink);
+	padding: 0.6rem 1rem;
+	font-weight: 700;
+}
+
+.skip-link:focus {
+	left: 1rem;
+	top: 1rem;
+}
+
+.container {
+	width: 100%;
+	max-width: var(--container);
+	margin-inline: auto;
+	padding-inline: 20px;
+}
+
+/* Minimal layout for the skeleton's loop (real templates arrive day 45) */
+.site-content {
+	padding-block: 48px;
+}
+
+.entry-title {
+	color: var(--primary);
+	font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+	margin: 0 0 0.35rem;
+	line-height: 1.3;
+}
+
+.entry-meta {
+	color: var(--muted);
+	font-size: 0.875rem;
+	margin: 0 0 0.75rem;
+}
+
+.entry-summary {
+	margin-bottom: 2rem;
+}
+
+.entry-thumbnail img {
+	max-width: 100%;
+	height: auto;
+	border-radius: var(--radius);
+}
+
+/* Screen-reader-only utility (used by the skip link target and icons) */
+.screen-reader-text {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	white-space: nowrap;
+}

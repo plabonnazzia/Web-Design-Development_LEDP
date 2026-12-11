@@ -1,0 +1,13 @@
+# Uploaded tour images live here. Nothing in this folder may ever be executed:
+# even though PHP checks the file type before saving, a host that lets a .php
+# file in this directory be run would turn an upload bug into a shell.
+<FilesMatch "\.(php|phtml|phar|cgi|pl|py|sh)$">
+	Require all denied
+</FilesMatch>
+
+# Belt and braces for older Apache.
+<IfModule mod_php.c>
+	php_flag engine off
+</IfModule>
+
+Options -Indexes

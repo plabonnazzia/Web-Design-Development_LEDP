@@ -1,0 +1,146 @@
+/* =========================================================
+   Day 29 - header + hero styles.
+   Tokens copied 1:1 from design-spec.md (day 26) §2/§3.
+   ========================================================= */
+
+:root {
+  --primary: #0B3D91;
+  --primary-dark: #082C6B;
+  --accent: #F59E0B;
+  --ink: #1A202C;
+  --muted: #4A5568;
+  --line: #E5EAF0;
+  --surface: #FFFFFF;
+  --font-en: "Poppins", system-ui, sans-serif;
+  --font-bn: "Hind Siliguri", "Poppins", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-en);
+  color: var(--ink);
+}
+
+/* ---------- Sticky header (spec §4: 72px, primary bg) ---------- */
+.site-header {
+  background: var(--primary);
+  min-height: 72px;
+}
+
+.site-header .brand-name {
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
+/* Nav links: white, underline on hover, gold focus ring (spec §7) */
+.site-header .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link:focus {
+  color: #fff;
+}
+
+.site-header .nav-link.active {
+  color: var(--accent);
+}
+
+.site-header .nav-link:focus-visible,
+.site-header .navbar-brand:focus-visible,
+.site-header .btn:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Anchor targets must clear the sticky 72px header */
+[id] {
+  scroll-margin-top: 84px;
+}
+
+/* ---------- Hero (spec §4: min 480px, gradient §2) ---------- */
+.hero {
+  background: linear-gradient(135deg, #0B3D91 0%, #1D4ED8 100%);
+  color: #fff;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 64px 0; /* spec §4 inner padding */
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em; /* spec §3 */
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-weight: 700;
+  line-height: 1.2;          /* spec §3 */
+  letter-spacing: -0.01em;  /* spec §3 */
+  font-size: clamp(1.875rem, 4vw, 2.75rem); /* 30px → 44px per breakpoints */
+  margin-bottom: 1rem;
+}
+
+.hero .lead {
+  color: #dbe7f5;
+  max-width: 65ch;          /* readable measure */
+  font-size: 1.05rem;
+}
+
+.hero-bn {
+  font-family: var(--font-bn); /* Bangla needs its own stack (spec §3) */
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: #eaf2ff;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+/* Gold CTA: accent = CTA only (spec §2 role discipline) */
+.hero .btn-warning {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.hero .btn-warning:hover {
+  background: #d97706;
+  border-color: #d97706;
+  color: var(--ink);
+}
+
+/* Image keeps aspect ratio and reserves space */
+.hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Small footer bar ---------- */
+.slice-footer {
+  background: var(--primary-dark);
+  color: #dbe7f5;
+  padding: 14px 0;
+}
+
+/* ---------- Mobile adjustments (spec §5) ---------- */
+@media (max-width: 575.98px) {
+  .hero {
+    min-height: 0;
+    padding: 48px 0; /* spec: hero halves padding on phones */
+  }
+
+  .hero-actions .btn {
+    width: 100%;           /* stacked CTAs, no side-scroll */
+  }
+}

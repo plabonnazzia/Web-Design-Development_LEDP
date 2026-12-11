@@ -1,0 +1,557 @@
+[
+ [
+  "A1 /jobs/ returns 200",
+  "PASS",
+  "200"
+ ],
+ [
+  "A2 /jobs/ page 1 holds 10 cards",
+  "PASS",
+  "10 cards"
+ ],
+ [
+  "A3 /jobs/page/2/ holds 3 cards (13 live jobs)",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A4 the board says how many jobs are open",
+  "PASS",
+  ""
+ ],
+ [
+  "A5 a job past its closing date is off the board, not just out of status",
+  "PASS",
+  "deadline 6 days ago"
+ ],
+ [
+  "A6 a pending job is invisible to visitors",
+  "PASS",
+  "post_status=pending"
+ ],
+ [
+  "A7 the expired job's own URL still answers",
+  "PASS",
+  ""
+ ],
+ [
+  "A8 the closed job page says so",
+  "PASS",
+  ""
+ ],
+ [
+  "A9 ?category=it = 6",
+  "PASS",
+  "6 cards"
+ ],
+ [
+  "A10 ?category=it&location=chattogram = 3",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A11 ?location=remote = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A12 ?type=internship = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A13 ?min_salary=50000 = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A14 ?category=it&min_salary=30000 = 4",
+  "PASS",
+  "4 cards"
+ ],
+ [
+  "A15 ?q=nurse = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A16 a job with no salary is not dragged in by a salary filter",
+  "PASS",
+  "salary_min/max both empty"
+ ],
+ [
+  "A17 unknown category is ignored, not fatal",
+  "PASS",
+  "10 cards"
+ ],
+ [
+  "A18 unknown sort falls back to newest",
+  "PASS",
+  ""
+ ],
+ [
+  "A19 sort=closing puts the job closing today first",
+  "PASS",
+  ""
+ ],
+ [
+  "A20 sort=salary puts the 95,000 job first",
+  "PASS",
+  ""
+ ],
+ [
+  "A21 filters and sort combine",
+  "PASS",
+  "6 cards"
+ ],
+ [
+  "A22 the filter form keeps what you chose",
+  "PASS",
+  "category dropdown"
+ ],
+ [
+  "A23 /job-category/it/ = 6",
+  "PASS",
+  "6 cards"
+ ],
+ [
+  "A24 /location/remote/ = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A25 /employment/internship/ = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A26 pagination offers page 2",
+  "PASS",
+  ""
+ ],
+ [
+  "A27 filter form is on the archive",
+  "PASS",
+  ""
+ ],
+ [
+  "A28 keyword is escaped on the way back out",
+  "PASS",
+  ""
+ ],
+ [
+  "A29 no PHP notices on the board",
+  "PASS",
+  ""
+ ],
+ [
+  "B1 /post-a-job/ serves the form with a nonce",
+  "PASS",
+  ""
+ ],
+ [
+  "B2 the form has a honeypot field",
+  "PASS",
+  ""
+ ],
+ [
+  "B3 a valid submission redirects with ?kajkhoj_submitted=1",
+  "PASS",
+  "/?kajkhoj_submitted=1&kajkhoj_ref=KJ-3VJ9#post-job"
+ ],
+ [
+  "B4 the redirect is a 302",
+  "PASS",
+  "302"
+ ],
+ [
+  "B5 the confirmation panel renders",
+  "PASS",
+  ""
+ ],
+ [
+  "B6 the fourth submission in an hour is rate limited",
+  "PASS",
+  "0.1:8899/post-a-job/?kajkhoj_errors=limit#post-job"
+ ],
+ [
+  "B7 submitted jobs do not appear on the board before review",
+  "PASS",
+  "board still 10 cards"
+ ],
+ [
+  "B8 a submission after the limit is still refused (limit is per hour)",
+  "PASS",
+  ""
+ ],
+ [
+  "B9 a missing title is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B10 a closing date in the past is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B11 a closing date 200 days out is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B12 a junk email is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B13 a 9-character description is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B14 an invented category is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B15 a bad nonce is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B16 the honeypot gets a success-looking redirect",
+  "PASS",
+  "post-a-job/?kajkhoj_submitted=1#post-job"
+ ],
+ [
+  "B17 ...but nothing is stored",
+  "PASS",
+  ""
+ ],
+ [
+  "B18 min > max is swapped, not rejected",
+  "PASS",
+  ""
+ ],
+ [
+  "B19 the stored salary range is 25000..30000 after the swap",
+  "PASS",
+  "min=25000 max=30000"
+ ],
+ [
+  "B20 a submitted job is stored as pending",
+  "PASS",
+  "pending"
+ ],
+ [
+  "B21 it keeps a reference number",
+  "PASS",
+  "KJ-9ENQ"
+ ],
+ [
+  "B22 it records where it came from",
+  "PASS",
+  "front-end"
+ ],
+ [
+  "C1 the job page carries an application form",
+  "PASS",
+  ""
+ ],
+ [
+  "C2 the form carries the job id",
+  "PASS",
+  "232"
+ ],
+ [
+  "C3 a valid application redirects with ?kajkhoj_applied=sent",
+  "PASS",
+  "b/junior-php-developer/?kajkhoj_applied=sent#apply"
+ ],
+ [
+  "C4 the thank-you panel renders",
+  "PASS",
+  ""
+ ],
+ [
+  "C5 a 9-character message is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C6 a junk email is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C7 a 2-digit phone is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C8 a javascript: CV link is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C9 a bad nonce is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C10 the application honeypot looks like success",
+  "PASS",
+  ""
+ ],
+ [
+  "C11 ...and stores nothing for a bot",
+  "PASS",
+  ""
+ ],
+ [
+  "C12 a closed job has no application form",
+  "PASS",
+  ""
+ ],
+ [
+  "C13 a closed job explains itself",
+  "PASS",
+  ""
+ ],
+ [
+  "C14 applying to a closed job is refused",
+  "PASS",
+  "ed=error&kajkhoj_app_errors=closed#apply"
+ ],
+ [
+  "D1 admin login works",
+  "PASS",
+  "wordpress_81c70765b00b17e78cb201516ff8d355, wordpress_logged_in_81c70765b00b17e78cb201516ff8d355, wordpress_test_cookie"
+ ],
+ [
+  "D2 the moderation screen loads",
+  "PASS",
+  "200"
+ ],
+ [
+  "D3 it lists the pending job",
+  "PASS",
+  ""
+ ],
+ [
+  "D4 it lists the new applications",
+  "PASS",
+  ""
+ ],
+ [
+  "D5 it does not list shortlisted ones as new",
+  "PASS",
+  ""
+ ],
+ [
+  "D6 it shows the next expiry run",
+  "PASS",
+  ""
+ ],
+ [
+  "D7 approve links carry a nonce",
+  "PASS",
+  "n=approve_job&id=246&_wpnonce=6188e9e19a"
+ ],
+ [
+  "D8 approve redirects back with a notice",
+  "PASS",
+  "kajkhoj-moderation&kajkhoj_done=approved"
+ ],
+ [
+  "D9 the approved job is now published",
+  "PASS",
+  "publish"
+ ],
+ [
+  "D10 after approval nothing is left to review",
+  "PASS",
+  ""
+ ],
+ [
+  "D11 a moderation action with a bad nonce is rejected",
+  "PASS",
+  "n=shortlist_app&id=247&_wpnonce=deadbeef"
+ ],
+ [
+  "D12 the applications list has a State column",
+  "PASS",
+  ""
+ ],
+ [
+  "D13 ...and a Contact column",
+  "PASS",
+  ""
+ ],
+ [
+  "D14 the jobs list has a Salary column",
+  "PASS",
+  ""
+ ],
+ [
+  "D15 ...and a Closes column",
+  "PASS",
+  ""
+ ],
+ [
+  "E1 the sweep flips a past-deadline job to kajkhoj_expired",
+  "PASS",
+  "{\"slug\": \"warehouse-supervisor\", \"deadline\": \"2026-12-09\", \"before\": \"publish\", \"after\": \""
+ ],
+ [
+  "E2 the daily cron is scheduled",
+  "PASS",
+  "scheduled"
+ ],
+ [
+  "E3 the expired job leaves the board on the next request",
+  "PASS",
+  "10 cards left"
+ ],
+ [
+  "E4 its URL still returns 200",
+  "PASS",
+  "200"
+ ],
+ [
+  "E5 ...and shows the closed badge",
+  "PASS",
+  ""
+ ],
+ [
+  "E6 the closed page's facts still render",
+  "PASS",
+  ""
+ ],
+ [
+  "F1 a live job prints one JSON-LD block",
+  "PASS",
+  "1 blocks"
+ ],
+ [
+  "F2 it is valid JSON and typed JobPosting",
+  "PASS",
+  "JobPosting"
+ ],
+ [
+  "F3 it carries validThrough",
+  "PASS",
+  "2027-02-23T23:59:59+06:00"
+ ],
+ [
+  "F4 salary is BDT",
+  "PASS",
+  ""
+ ],
+ [
+  "F5 min and max salary are both present",
+  "PASS",
+  ""
+ ],
+ [
+  "F6 employmentType is mapped to schema.org",
+  "PASS",
+  "FULL_TIME"
+ ],
+ [
+  "F7 the hiring organisation is named",
+  "PASS",
+  ""
+ ],
+ [
+  "F8 a job with no salary omits baseSalary rather than inventing one",
+  "PASS",
+  ""
+ ],
+ [
+  "F9 an expired job prints no JobPosting at all",
+  "PASS",
+  ""
+ ],
+ [
+  "F10 the schema is not printed on the archive",
+  "PASS",
+  ""
+ ],
+ [
+  "G1 the home page renders",
+  "PASS",
+  "200"
+ ],
+ [
+  "G2 home shows the six newest jobs",
+  "PASS",
+  "6 cards"
+ ],
+ [
+  "G3 home repeats the filter bar",
+  "PASS",
+  ""
+ ],
+ [
+  "G4 exactly one h1 per page",
+  "PASS",
+  ""
+ ],
+ [
+  "G5 the skip link is the first thing in the body",
+  "PASS",
+  ""
+ ],
+ [
+  "G6 the nav toggle declares aria-expanded",
+  "PASS",
+  ""
+ ],
+ [
+  "G7 the sidebar widget renders on a single post",
+  "PASS",
+  "200"
+ ],
+ [
+  "G8 a 404 returns 404",
+  "PASS",
+  ""
+ ],
+ [
+  "G9 search works",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "G10 the stylesheet is enqueued",
+  "PASS",
+  ""
+ ],
+ [
+  "G11 uninstall.php refuses to run outside WordPress",
+  "PASS",
+  ""
+ ],
+ [
+  "H1 no superglobal is ever echoed raw",
+  "PASS",
+  "11 plugin + 17 theme files, 0 raw echoes"
+ ],
+ [
+  "H2 every template escapes with esc_html/esc_attr/esc_url",
+  "PASS",
+  ""
+ ],
+ [
+  "H3 no debug leftovers",
+  "PASS",
+  ""
+ ],
+ [
+  "H4 the theme degrades when the plugin is off",
+  "PASS",
+  ""
+ ]
+]

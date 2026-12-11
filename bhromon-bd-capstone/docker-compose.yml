@@ -1,0 +1,80 @@
+# Bhromon BD — one command, nothing installed on your machine.
+#
+#   docker compose up -d --build     build the image and start the site
+#   open http://localhost:8080       the home page
+#   docker compose logs -f web       the PHP/Apache log
+#
+#   docker compose --profile tools run --rm cli php tests/run.php
+#   docker compose --profile tools run --rm cli sh tests/smoke.sh
+#   docker compose --profile tools run --rm cli php bin/create-admin.php
+#
+#   docker compose down              stop (the database and the uploads survive)
+#   docker compose down -v           stop and delete the database and the uploads
+#
+# Data lives in two named volumes, not in the image, so `--build` again after a
+# code change keeps the tours you added:
+#
+#   bhromon_db       /var/lib/bhromon            the SQLite file
+#   bhromon_uploads  /var/www/html/public/uploads
+#
+# NOT runtime-tested: there is no Docker in the environment where this file was
+# written. It is written, reviewed and syntax-checked; see docs/docker.md.
+
+services:
+  web:
+    build:
+      context: .
+    image: bhromon-bd:local
+    ports:
+      - "8080:80"
+    environment:
+      # The database is outside the checkout on purpose: a volume mounted on
+      # database/ would hide schema.sql and seed.sql, which are committed files.
+      BHROMON_DB: /var/lib/bhromon/bhromon.sqlite
+      # Empty base URL: the site is served from the root of the container.
+      BHROMON_BASE_URL: ""
+      BHROMON_APP_NAME: Bhromon BD
+      BHROMON_DEBUG: "false"
+      BHROMON_SESSION_SECURE: "false"
+      # Leave these empty for no administrator. Set both to create one on start;
+      # it is created once and the entrypoint promotes rather than duplicates.
+      ADMIN_NAME: Admin
+      ADMIN_EMAIL: ""
+      ADMIN_PASSWORD: ""
+    volumes:
+      - bhromon_db:/var/lib/bhromon
+      - bhromon_uploads:/var/www/html/public/uploads
+    healthcheck:
+      # Apache answering, and PHP executing: index.php renders the home page.
+      test:
+        - "CMD"
+        - "php"
+        - "-r"
+        - "exit(false === @file_get_contents('http://127.0.0.1/index.php') ? 1 : 0);"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    restart: unless-stopped
+
+  # Command-line companion: the same image, no Apache. `docker compose up` does
+  # not start it, because it is behind the "tools" profile.
+  cli:
+    image: bhromon-bd:local
+    build:
+      context: .
+    profiles:
+      - tools
+    environment:
+      BHROMON_DB: /var/lib/bhromon/bhromon.sqlite
+      ADMIN_NAME: Admin
+      ADMIN_EMAIL: ""
+      ADMIN_PASSWORD: ""
+    volumes:
+      - bhromon_db:/var/lib/bhromon
+      - bhromon_uploads:/var/www/html/public/uploads
+    command: ["php", "tests/run.php"]
+
+volumes:
+  bhromon_db:
+  bhromon_uploads:

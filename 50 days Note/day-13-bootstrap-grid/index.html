@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<!-- Day 13: Bootstrap 5 grid, typography, utilities. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 13 - Bootstrap grid and utilities</title>
+  <meta name="description" content="Day 13 exercise: Bootstrap 5 grid, typography and utility classes.">
+
+  <!-- Bootstrap 5.3.3 CSS from cdnjs with a real, computed SRI hash -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+
+  <!-- Bangla-capable font used by the .font-bangla sample -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <main class="container my-4">
+
+    <!-- ============ HEADINGS ============ -->
+    <h1 class="mb-3">Day 13 — Bootstrap grid, typography, utilities</h1>
+    <p class="lead">
+      Bootstrap 5.3.3 via CDN (with <code>integrity</code> hashes). Every block
+      below uses classes only — zero custom CSS in this day's page.
+    </p>
+
+    <!-- ============ CONTAINER + GRID ============ -->
+    <h2 class="mt-4">1. container · row · col</h2>
+    <p>
+      <code>container</code> = centered max-width box ·
+      <code>row</code> = -gutters wrapper ·
+      <code>col-*</code> = 12-column units. Resize the window: these four cards
+      are <code>col-12 col-sm-6 col-lg-3</code> (1 per phone line, 2 per sm, 4 per lg).
+    </p>
+    <div class="row g-3">
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="bg-body-tertiary border rounded p-3 h-100">col-12 col-sm-6 col-lg-3</div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="bg-body-tertiary border rounded p-3 h-100">col-12 col-sm-6 col-lg-3</div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="bg-body-tertiary border rounded p-3 h-100">col-12 col-sm-6 col-lg-3</div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="bg-body-tertiary border rounded p-3 h-100">col-12 col-sm-6 col-lg-3</div>
+      </div>
+    </div>
+
+    <!-- Nested grid demo: columns inside columns -->
+    <div class="row g-3 mt-1">
+      <div class="col-12 col-md-8">
+        <div class="bg-primary-subtle border border-primary rounded p-3">
+          <code>col-md-8</code> — main content (66%)
+        </div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="bg-success-subtle border border-success rounded p-3">
+          <code>col-md-4</code> — sidebar (33%)
+        </div>
+      </div>
+    </div>
+
+    <p class="text-muted small mt-2">
+      <code>container-fluid</code> would span the full viewport width; the
+      <code>container</code> above is capped per breakpoint (540 / 720 / 960 /
+      1140 / 1320 px).
+    </p>
+
+    <!-- ============ TYPOGRAPHY ============ -->
+    <h2 class="mt-5">2. Typography</h2>
+
+    <p class="display-5">display-5 heading</p>
+    <p class="display-6">display-6 heading</p>
+
+    <p class="lead">
+      <code>lead</code> paragraph — larger, lighter, for introductions.
+    </p>
+
+    <h3>Normal heading scale</h3>
+    <p class="fs-4">fs-4 text</p>
+    <p class="fs-5">fs-5 text</p>
+    <p class="fst-italic text-muted">fst-italic + text-muted</p>
+    <p class="lh-lg">
+      <code>lh-lg</code> increases line-height for long reading passages —
+      comfortable on both desktop and mobile screens.
+    </p>
+    <p class="text-truncate" style="max-width: 320px;">
+      This long paragraph will be truncated with an ellipsis because of
+      <code>text-truncate</code> and its fixed max-width.
+    </p>
+
+    <blockquote class="blockquote mt-3">
+      <p>A grid you can resize beats a fixed canvas every time.</p>
+      <footer class="blockquote-footer mt-2">
+        Course note, <cite title="Day 13">Day 13</cite>
+      </footer>
+    </blockquote>
+
+    <!-- Bangla typography with a Bangla-capable font -->
+    <div class="p-3 bg-body-tertiary rounded">
+      <p class="mb-1"><strong>Bangla sample:</strong></p>
+      <p class="mb-0" lang="bn" style="font-family: 'Hind Siliguri', sans-serif; font-size: 1.15rem;">
+        বুটস্ট্র্যাপের গ্রিড ব্যবহার করে মোবাইল ও ডেস্কটপ — দুই যন্ত্রেই সুন্দর ওয়েবসাইট তৈরি করা যায়।
+      </p>
+    </div>
+
+    <!-- ============ UTILITIES ============ -->
+    <h2 class="mt-5">3. Utilities</h2>
+
+    <h3>Spacing — margin / padding scale 0–5</h3>
+    <div class="bg-warning-subtle border border-warning rounded p-4 mb-2">
+      <code>p-4</code> (padding all sides, level 4) + <code>mb-2</code>
+    </div>
+    <div class="bg-info-subtle border border-info rounded ps-4 pe-4 pt-2 pb-2">
+      <code>ps-4 pe-4 pt-2 pb-2</code> — logical sides (start/end) for RTL safety
+    </div>
+
+    <h3 class="mt-4">Flex helpers</h3>
+    <div class="d-flex justify-content-between align-items-center gap-3 bg-body-tertiary border rounded p-3">
+      <span><code>d-flex justify-content-between align-items-center gap-3</code></span>
+      <span class="badge bg-primary">right side</span>
+    </div>
+
+    <h3 class="mt-4">Colors, borders, radius, shadow</h3>
+    <div class="d-flex flex-wrap gap-2">
+      <span class="badge text-bg-primary">text-bg-primary</span>
+      <span class="badge text-bg-success">text-bg-success</span>
+      <span class="badge text-bg-danger">text-bg-danger</span>
+      <span class="badge text-bg-warning">text-bg-warning</span>
+      <span class="badge text-bg-info">text-bg-info</span>
+      <span class="badge text-bg-secondary">text-bg-secondary</span>
+    </div>
+    <div class="d-flex flex-wrap gap-3 mt-3">
+      <div class="p-3 border border-2 rounded-circle bg-body-tertiary">rounded-circle</div>
+      <div class="p-3 border rounded-0 bg-body-tertiary">rounded-0</div>
+      <div class="p-3 border rounded bg-body-tertiary shadow-sm">shadow-sm</div>
+      <div class="p-3 border rounded bg-body-tertiary shadow">shadow</div>
+    </div>
+
+    <h3 class="mt-4">Responsive display</h3>
+    <p class="d-none d-md-block bg-success-subtle border rounded p-2">
+      Visible from <code>md</code> up only — <code>d-none d-md-block</code>.
+    </p>
+    <p class="d-md-none bg-warning-subtle border rounded p-2">
+      Visible below <code>md</code> only — <code>d-md-none</code>.
+    </p>
+
+    <h3 class="mt-4">Stacking helpers</h3>
+    <div class="vstack gap-2 col-6 mx-auto">
+      <button type="button" class="btn btn-outline-primary">vstack item 1</button>
+      <button type="button" class="btn btn-outline-primary">vstack item 2</button>
+    </div>
+    <div class="hstack gap-2 justify-content-center mt-3">
+      <div class="badge bg-dark">hstack</div>
+      <div class="vr"></div>
+      <div class="badge bg-dark">gap-2</div>
+    </div>
+
+    <hr class="my-5">
+    <p class="text-center text-muted small">
+      Day 13 demo — Digital Bangladesh Web Design Course (2020). No custom CSS on this page.
+    </p>
+
+  </main>
+
+  <!-- Bootstrap JS bundle (popper included) — needed by dropdowns/modals later -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+</body>
+</html>

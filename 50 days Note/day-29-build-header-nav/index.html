@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<!-- Day 29: slice 1 - header + navigation + hero (coaching-center template). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shikkha Coaching (demo) - header &amp; hero slice</title>
+  <meta name="description" content="Day 29 build: sticky responsive header and hero, sliced from the day-27 plan. Demo site, no real client.">
+
+  <!-- Open Graph (spec asset #7 substitutes for the demo) -->
+  <meta property="og:title" content="Shikkha Coaching (demo)">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://picsum.photos/seed/shikkha-og/1200/630">
+
+  <!-- Inline SVG favicon (asset #8) - no external file needed -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230B3D91'/%3E%3Cpath d='M8 9h7v14H8zM17 9h7v14h-7z' fill='%23F59E0B'/%3E%3C/svg%3E">
+
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- ================= HEADER (slice 1, H1-H1d) ================= -->
+  <header class="site-header navbar navbar-expand-lg sticky-top">
+    <div class="container">
+
+      <!-- Brand: inline SVG mark + wordmark (assets #1, logo-mark) -->
+      <a class="navbar-brand d-flex align-items-center gap-2 text-white" href="#top">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="6" fill="#F59E0B"/>
+          <path d="M8 9h7v14H8zM17 9h7v14h-7z" fill="#0B3D91"/>
+        </svg>
+        <span class="fw-bold brand-name">Shikkha Coaching</span>
+      </a>
+
+      <!-- Toggler: a real <button>, wired by Bootstrap data attributes -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#primaryNav"
+              aria-controls="primaryNav" aria-expanded="false"
+              aria-label="Toggle primary navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="primaryNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#top">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hero">Hero</a></li>
+          <li class="nav-item"><a class="nav-link" href="#slice-notes">Slice notes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-warning fw-semibold" href="#contact">Admission (demo)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO (slice 1, R1-R4) ================= -->
+    <section class="hero" id="hero" aria-labelledby="hero-h">
+      <div class="container">
+        <div class="row align-items-center g-5">
+
+          <!-- copy: 7 of 12 columns -->
+          <div class="col-lg-7">
+            <p class="eyebrow">Demo coaching centre · Chattogram</p>
+            <h1 id="hero-h">Admission open for the 2026 batch</h1>
+            <p class="lead">
+              A hand-built header and hero — sliced from the day-27 plan and
+              styled strictly with day-26 design tokens. Bangla and English
+              typography both supported.
+            </p>
+            <p class="hero-bn" lang="bn">
+              ভর্তি চলছে ২০২৬ ব্যাচে — ডেমো ওয়েবসাইট, কোনো প্রকৃত প্রতিষ্ঠান নয়।
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-warning btn-lg fw-semibold" href="#slice-notes">View courses</a>
+              <a class="btn btn-outline-light btn-lg" href="#contact">Contact us</a>
+            </div>
+          </div>
+
+          <!-- media: 5 of 12 columns -->
+          <div class="col-lg-5">
+            <img class="hero-img img-fluid rounded shadow"
+                 src="https://picsum.photos/seed/shikkha-hero/720/540"
+                 width="720" height="540"
+                 alt="Placeholder hero illustration (picsum) for the demo coaching site">
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SLICE NOTES (honest content, not a stub) ================= -->
+    <section class="container py-5" id="slice-notes" aria-labelledby="notes-h">
+      <h2 id="notes-h">What this slice contains</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5">Built today</h3>
+              <p class="mb-0">
+                Sticky responsive header, inline-SVG brand, collapse nav with
+                ARIA wiring, accent CTA, gradient hero with 7/5 grid, Bangla line.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5">Next slices</h3>
+              <p class="mb-0">
+                Day 30 adds the notice board, course/teacher grids, CTA band and
+                footer (slice 2 + 3). Day 31 assembles the complete template.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5">Acceptance</h3>
+              <p class="mb-0">
+                Day-27 criteria: one <code>h1</code>, tab-able nav, visible focus,
+                no scroll at 320px, sticky offsets handled — test each one.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4" id="contact">
+        <h2>Contact (dummy)</h2>
+        <p class="mb-0">
+          <a href="mailto:demo@example.com">demo@example.com</a> ·
+          <a href="tel:+8801XXXXXXXXX">01XXXXXXXXX</a> ·
+          Demo Plaza, Agrabad, Chattogram (fictional).
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal footer bar (full footer arrives on day 30) -->
+  <footer class="slice-footer">
+    <div class="container small">
+      Day 29 slice — header + hero only · Shikkha Coaching is a demo, no real client.
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+</body>
+</html>

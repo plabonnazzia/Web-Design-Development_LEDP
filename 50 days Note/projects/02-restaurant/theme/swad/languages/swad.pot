@@ -1,0 +1,498 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: swad\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 11:11+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: swad\n"
+
+#: search.php:31
+msgid "%d result"
+msgstr ""
+
+#: comments.php:25
+msgid "%s comment"
+msgstr ""
+
+#: inc/customizer.php:122
+msgid "A line under the footer columns — opening days, parking, anything."
+msgstr ""
+
+#: inc/block-patterns.php:78
+msgid "A short callout with the reservation form inside it."
+msgstr ""
+
+#: inc/block-patterns.php:83
+msgid "A table for tonight?"
+msgstr ""
+
+#: inc/block-patterns.php:47
+msgid "A two-column introduction with a heading, a paragraph and a photo placeholder."
+msgstr ""
+
+#: footer.php:70
+msgid "About us"
+msgstr ""
+
+#: front-page.php:90
+msgid "Activate the Swad Core plugin to show the menu here."
+msgstr ""
+
+#: inc/customizer.php:102
+msgid "Address"
+msgstr ""
+
+#: functions.php:88
+msgid "Almond"
+msgstr ""
+
+#: single-swad_dish.php:116
+msgid "Also in this section"
+msgstr ""
+
+#: single-swad_dish.php:69
+msgid "Available"
+msgstr ""
+
+#: inc/template-tags.php:30
+msgid "BDT %s"
+msgstr ""
+
+#: 404.php:26
+msgid "Back to the home page"
+msgstr ""
+
+#: functions.php:172
+msgid "Blog sidebar"
+msgstr ""
+
+#: 404.php:25
+#: front-page.php:37
+#: front-page.php:100
+#: header.php:53
+#: sidebar.php:28
+#: inc/template-tags.php:104
+msgid "Book a table"
+msgstr ""
+
+#: single-swad_dish.php:83
+msgid "Book a table for this"
+msgstr ""
+
+#: inc/block-patterns.php:77
+msgid "Booking callout"
+msgstr ""
+
+#: single-swad_dish.php:26
+msgid "Breadcrumb"
+msgstr ""
+
+#: search.php:62
+#: template-parts/content-none.php:29
+msgid "Browse the menu"
+msgstr ""
+
+#: single-swad_dish.php:86
+msgid "Call the restaurant"
+msgstr ""
+
+#: search.php:65
+msgid "Call us"
+msgstr ""
+
+#: front-page.php:16
+msgid "Chattogram · since 2019 (demo)"
+msgstr ""
+
+#: inc/block-patterns.php:53
+msgid "Cooked the way home cooks do it"
+msgstr ""
+
+#: footer.php:24
+#: sidebar.php:35
+msgid "Demo Plaza, Agrabad, Chattogram (demo address)"
+msgstr ""
+
+#: inc/block-patterns.php:121
+msgid "Demo Plaza, Agrabad, Chattogram (demo address). Free parking after 18:00."
+msgstr ""
+
+#: single-swad_dish.php:57
+msgid "Diet"
+msgstr ""
+
+#: inc/customizer.php:82
+msgid "Digits, spaces and a leading + are allowed. Used in tel: links."
+msgstr ""
+
+#: search.php:58
+msgid "Dish names, sections and news posts are all searchable. You could try “kacchi”, “biryani” or “borhani”."
+msgstr ""
+
+#: footer.php:22
+#: sidebar.php:34
+#: inc/block-patterns.php:117
+msgid "Find us"
+msgstr ""
+
+#: footer.php:54
+msgid "Follow"
+msgstr ""
+
+#: functions.php:186
+msgid "Footer column %d"
+msgstr ""
+
+#: functions.php:57
+msgid "Footer menu"
+msgstr ""
+
+#: inc/customizer.php:121
+msgid "Footer note"
+msgstr ""
+
+#: front-page.php:136
+msgid "From the dining room"
+msgstr ""
+
+#: front-page.php:56
+msgid "From the kitchen"
+msgstr ""
+
+#: template-parts/content-none.php:34
+msgid "Go home"
+msgstr ""
+
+#: inc/customizer.php:42
+msgid "Hero heading"
+msgstr ""
+
+#: inc/customizer.php:62
+msgid "Hero paragraph"
+msgstr ""
+
+#: single-swad_dish.php:27
+msgid "Home"
+msgstr ""
+
+#: inc/block-patterns.php:100
+msgid "Hours and finding us"
+msgstr ""
+
+#: functions.php:78
+msgid "Ink"
+msgstr ""
+
+#: inc/block-patterns.php:46
+msgid "Intro: text and photo"
+msgstr ""
+
+#: front-page.php:27
+msgid "Kacchi from the wood oven, bhorta from the morning market, and a table kept for you. This is a demo restaurant built for a course project — every dish, price and booking here is fictional."
+msgstr ""
+
+#: index.php:28
+msgid "Latest"
+msgstr ""
+
+#: comments.php:56
+msgid "Leave a comment"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Leave empty to use the site title."
+msgstr ""
+
+#: functions.php:58
+msgid "Legal links (footer bottom)"
+msgstr ""
+
+#: front-page.php:102
+msgid "Lunch from noon to three, dinner from six to ten. We hold tables for fifteen minutes — call us if you are running late."
+msgstr ""
+
+#: inc/template-tags.php:25
+msgid "Market price"
+msgstr ""
+
+#: functions.php:68
+msgid "Maroon"
+msgstr ""
+
+#: archive-swad_dish.php:24
+#: header.php:38
+#: single-swad_dish.php:31
+#: inc/template-tags.php:97
+msgid "Menu"
+msgstr ""
+
+#: inc/template-tags.php:137
+msgid "Newer"
+msgstr ""
+
+#: comments.php:47
+msgid "Newer comments"
+msgstr ""
+
+#: front-page.php:137
+msgid "News and notes"
+msgstr ""
+
+#: single.php:68
+msgid "Next"
+msgstr ""
+
+#: single-swad_dish.php:43
+msgid "No photo yet"
+msgstr ""
+
+#: template-parts/content-none.php:18
+msgid "No posts yet."
+msgstr ""
+
+#: template-parts/content-none.php:16
+msgid "Nothing here yet."
+msgstr ""
+
+#: template-parts/content-none.php:14
+msgid "Nothing matched that search."
+msgstr ""
+
+#: search.php:56
+msgid "Nothing matched that."
+msgstr ""
+
+#: inc/template-tags.php:138
+msgid "Older"
+msgstr ""
+
+#: comments.php:46
+msgid "Older comments"
+msgstr ""
+
+#: functions.php:188
+msgid "One of the three footer columns."
+msgstr ""
+
+#: front-page.php:76
+msgid "Open the menu"
+msgstr ""
+
+#: footer.php:38
+#: sidebar.php:19
+#: inc/block-patterns.php:107
+msgid "Opening hours"
+msgstr ""
+
+#: inc/template-tags.php:48
+msgid "Opening status:"
+msgstr ""
+
+#: 404.php:30
+msgid "Or search"
+msgstr ""
+
+#: archive-swad_dish.php:17
+msgid "Our kitchen"
+msgstr ""
+
+#: footer.php:69
+msgid "Our menu"
+msgstr ""
+
+#: page.php:32
+#: single.php:48
+msgid "Page navigation"
+msgstr ""
+
+#: functions.php:83
+msgid "Paper"
+msgstr ""
+
+#: inc/customizer.php:81
+msgid "Phone number"
+msgstr ""
+
+#: inc/block-patterns.php:67
+msgid "Placeholder for a kitchen photo"
+msgstr ""
+
+#: inc/template-tags.php:139
+msgid "Posts navigation"
+msgstr ""
+
+#: single.php:67
+msgid "Previous"
+msgstr ""
+
+#: archive-swad_dish.php:28
+msgid "Prices in taka, VAT included. Dishes marked sold out were finished in today’s service — ask the waiter, we sometimes have one more."
+msgstr ""
+
+#: functions.php:56
+msgid "Primary menu (header)"
+msgstr ""
+
+#: header.php:41
+msgid "Primary navigation"
+msgstr ""
+
+#: template-parts/content-card.php:32
+msgid "Read more%s"
+msgstr ""
+
+#: inc/block-patterns.php:61
+msgid "Read our story"
+msgstr ""
+
+#: 404.php:24
+msgid "Read the full menu"
+msgstr ""
+
+#: front-page.php:99
+#: sidebar.php:24
+msgid "Reservations"
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Restaurant details"
+msgstr ""
+
+#: index.php:20
+#: search.php:22
+msgid "Results for “%s”"
+msgstr ""
+
+#: functions.php:73
+msgid "Saffron"
+msgstr ""
+
+#: search.php:17
+#: searchform.php:26
+msgid "Search"
+msgstr ""
+
+#: searchform.php:22
+msgid "Search dishes, news…"
+msgstr ""
+
+#: searchform.php:14
+msgid "Search this site"
+msgstr ""
+
+#: front-page.php:35
+msgid "See the menu"
+msgstr ""
+
+#: functions.php:174
+msgid "Shown beside blog posts and archives."
+msgstr ""
+
+#: inc/customizer.php:24
+msgid "Shown in the header, footer and sidebar. These are demo defaults — replace them with your own."
+msgstr ""
+
+#: sidebar.php:14
+msgid "Sidebar"
+msgstr ""
+
+#: front-page.php:70
+msgid "Six sections, one kitchen"
+msgstr ""
+
+#: header.php:25
+msgid "Skip to content"
+msgstr ""
+
+#: single-swad_dish.php:69
+msgid "Sold out"
+msgstr ""
+
+#: single-swad_dish.php:62
+msgid "Spice"
+msgstr ""
+
+#: front-page.php:72
+msgid "Starters, rice and biryani, curries, breads from the tandoor, mishti and drinks. Prices are in taka and include VAT (demo prices)."
+msgstr ""
+
+#: functions.php:252
+msgid "Swad Core is not active."
+msgstr ""
+
+#: inc/block-patterns.php:30
+msgid "Swad sections"
+msgstr ""
+
+#: sidebar.php:25
+msgid "Tables are held for 15 minutes. For groups over twelve, please phone us."
+msgstr ""
+
+#: 404.php:17
+msgid "That dish is not on the menu"
+msgstr ""
+
+#: front-page.php:114
+msgid "The booking form appears once the Swad Core plugin is active."
+msgstr ""
+
+#: front-page.php:69
+msgid "The full menu"
+msgstr ""
+
+#: 404.php:20
+msgid "The page you were looking for has moved or never existed. Nothing has been charged and nothing is booked — here are three better ways to go."
+msgstr ""
+
+#: footer.php:74
+msgid "This is a demo site built as a course project. No real restaurant, no real bookings."
+msgstr ""
+
+#: functions.php:253
+msgid "This theme renders the menu, opening hours and booking form from the Swad Core plugin. Activate it, or those sections will stay empty."
+msgstr ""
+
+#: front-page.php:58
+msgid "Three dishes the chef is proud of today."
+msgstr ""
+
+#: single-swad_dish.php:68
+msgid "Today"
+msgstr ""
+
+#: front-page.php:57
+msgid "Today's specials"
+msgstr ""
+
+#: template-parts/content-none.php:24
+msgid "Try the menu instead — it is where most visitors want to go."
+msgstr ""
+
+#: inc/block-patterns.php:101
+msgid "Two columns: the week\u2019s opening hours and the address with a phone link."
+msgstr ""
+
+#: inc/block-patterns.php:57
+msgid "Two sentences about the kitchen, the market run at dawn, and the one thing you do differently. Replace this text with your own."
+msgstr ""
+
+#: 404.php:36
+msgid "We are open"
+msgstr ""
+
+#: inc/block-patterns.php:87
+msgid "We confirm every booking by phone. Bookings are for the demo site — no real table is held."
+msgstr ""
+
+#: comments.php:60
+msgid "Your email address is never published."
+msgstr ""
+
+#: footer.php:85
+msgid "© %1$s %2$s. All rights reserved (demo)."
+msgstr ""

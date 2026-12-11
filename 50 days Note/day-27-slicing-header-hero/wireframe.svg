@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460"
+     role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Wireframe: header and hero regions</title>
+  <desc id="wf-desc">Annotated wireframe showing the sticky header with brand, nav and CTA, and the hero section split into 7 columns of text and 5 columns of image.</desc>
+
+  <rect width="960" height="460" fill="#f8fafc"/>
+  <text x="16" y="24" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0B3D91">
+    Slice 1 — header + hero (per design-spec.md)
+  </text>
+
+  <!-- ===== HEADER (72px equivalent) ===== -->
+  <rect x="40" y="44" width="880" height="64" rx="6" fill="#0B3D91"/>
+  <text x="56" y="70" font-family="system-ui, sans-serif" font-size="12" fill="#ffffff">brand (3 cols)</text>
+  <rect x="56" y="76" width="90" height="14" rx="3" fill="#F59E0B" opacity="0.85"/>
+
+  <!-- nav area -->
+  <text x="330" y="70" font-family="system-ui, sans-serif" font-size="12" fill="#ffffff">nav links (6 cols)</text>
+  <g fill="#ffffff" opacity="0.75">
+    <rect x="330" y="78" width="52" height="12" rx="3"/>
+    <rect x="396" y="78" width="60" height="12" rx="3"/>
+    <rect x="470" y="78" width="64" height="12" rx="3"/>
+    <rect x="548" y="78" width="56" height="12" rx="3"/>
+    <rect x="618" y="78" width="60" height="12" rx="3"/>
+  </g>
+
+  <!-- CTA -->
+  <rect x="800" y="70" width="104" height="26" rx="6" fill="#F59E0B"/>
+  <text x="818" y="87" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#1A202C">Admission</text>
+  <text x="800" y="64" font-family="system-ui, sans-serif" font-size="11" fill="#ffffff">CTA (3 cols)</text>
+
+  <!-- ===== HERO ===== -->
+  <rect x="40" y="124" width="880" height="300" rx="6" fill="#eef4ff" stroke="#0B3D91" stroke-dasharray="6 4"/>
+  <text x="56" y="146" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0B3D91">
+    hero — gradient #0B3D91 → #1D4ED8 (rendered light here)
+  </text>
+
+  <!-- copy column: 7 of 12 -->
+  <g font-family="system-ui, sans-serif" fill="#334155">
+    <text x="56" y="176" font-size="11">eyebrow (uppercase, 0.08em)</text>
+    <rect x="56" y="184" width="380" height="18" rx="3" fill="#94a3b8"/>
+    <text x="56" y="224" font-size="11">h1 — Poppins 700 44/1.2</text>
+    <rect x="56" y="232" width="470" height="26" rx="3" fill="#64748b"/>
+    <rect x="56" y="264" width="360" height="26" rx="3" fill="#64748b"/>
+    <text x="56" y="316" font-size="11">lead — 16/1.6, max 65ch</text>
+    <rect x="56" y="324" width="430" height="12" rx="3" fill="#94a3b8"/>
+    <rect x="56" y="342" width="400" height="12" rx="3" fill="#94a3b8"/>
+    <text x="56" y="384" font-size="11">actions</text>
+    <rect x="56" y="392" width="130" height="30" rx="6" fill="#F59E0B"/>
+    <text x="76" y="412" font-size="12" font-weight="700" fill="#1A202C">View courses</text>
+    <rect x="198" y="392" width="130" height="30" rx="6" fill="none" stroke="#0B3D91" stroke-width="2"/>
+    <text x="226" y="412" font-size="12" font-weight="700" fill="#0B3D91">Contact</text>
+  </g>
+
+  <!-- media column: 5 of 12 -->
+  <rect x="570" y="168" width="330" height="230" rx="8" fill="#cbd5e1"/>
+  <text x="640" y="278" font-family="system-ui, sans-serif" font-size="13" fill="#334155">hero image (5 cols)</text>
+  <text x="624" y="300" font-family="system-ui, sans-serif" font-size="11" fill="#64748b">720×540 · picsum substitute</text>
+  <text x="570" y="418" font-family="system-ui, sans-serif" font-size="11" fill="#64748b">col-lg-5 · stacks below copy &lt;768px</text>
+
+  <!-- column ruler -->
+  <g font-family="system-ui, sans-serif" font-size="10" fill="#94a3b8">
+    <text x="56" y="450">7 cols (copy)</text>
+    <text x="570" y="450">5 cols (media)</text>
+    <text x="840" y="450">container 1140</text>
+  </g>
+</svg>

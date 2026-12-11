@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- Day 25 projects: todo app (localStorage) + quiz. Demo content only. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 25 - Todo app + quiz</title>
+  <meta name="description" content="Day 25 capstone: localStorage todo app and a small JavaScript quiz.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>Todo app <span class="sep">+</span> Quiz</h1>
+    <p class="muted">Day 25 capstone — vanilla JS, localStorage, no server.</p>
+  </header>
+
+  <main class="grid-2">
+
+    <!-- ============ TODO APP ============ -->
+    <section class="panel" aria-labelledby="todo-h">
+      <h2 id="todo-h">My tasks</h2>
+
+      <form id="todo-form">
+        <label class="visually-hidden" for="todo-input">New task</label>
+        <div class="row">
+          <input type="text" id="todo-input" placeholder="What needs doing?"
+                 maxlength="80" autocomplete="off" required>
+          <button type="submit" class="btn">Add</button>
+        </div>
+      </form>
+
+      <!-- Filters: one radio-style button group -->
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button type="button" class="filter active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="active" aria-pressed="false">Active</button>
+        <button type="button" class="filter" data-filter="done" aria-pressed="false">Done</button>
+      </div>
+
+      <!-- Rendered by todo.js — one delegated listener lives on this list -->
+      <ul id="todo-list" class="todo-list"></ul>
+
+      <div class="row space-between">
+        <span class="muted" id="todo-count">0 left</span>
+        <button type="button" class="link-btn" id="clear-done">Clear completed</button>
+      </div>
+
+      <p class="muted small">Saved to <code>localStorage["day25.todos"]</code> — reload to prove it.</p>
+    </section>
+
+    <!-- ============ QUIZ ============ -->
+    <section class="panel" aria-labelledby="quiz-h">
+      <h2 id="quiz-h">Quick quiz (5 demo questions)</h2>
+      <p class="muted">Best score: <strong id="best-score">—</strong></p>
+
+      <form id="quiz-form">
+        <!-- Questions are rendered by quiz.js from a JS array -->
+        <div id="quiz-questions"></div>
+
+        <div class="row space-between">
+          <button type="submit" class="btn">Submit answers</button>
+          <button type="button" class="link-btn" id="quiz-restart">Restart</button>
+        </div>
+      </form>
+
+      <div id="quiz-result" class="quiz-result" role="status" aria-live="polite"></div>
+
+      <p class="muted small">Demo questions about this course — no real exam data.</p>
+    </section>
+
+  </main>
+
+  <footer class="muted small">
+    Day 25 — Digital Bangladesh Web Design Course (2020). Demo content, no real client.
+  </footer>
+
+  <!-- Both apps are independent scripts sharing one page -->
+  <script src="todo.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

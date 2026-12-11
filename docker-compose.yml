@@ -1,0 +1,151 @@
+# Everything in this archive, with one command.
+#
+#   docker compose up -d --build
+#     Bhromon BD          → http://localhost:8080
+#     The course in WordPress → http://localhost:8081  (admin / demo1234, after `wp-cli setup`)
+#
+#   docker compose --profile tools run --rm bhromon-cli php tests/run.php
+#   docker compose --profile tools run --rm bhromon-cli bash tests/smoke.sh
+#   docker compose --profile tools run --rm wp-cli setup
+#   docker compose --profile tools run --rm wp-cli seed 07
+#
+#   docker compose down        # stop, keep the databases
+#   docker compose down -v     # stop, delete both databases and the uploads
+#
+# The two projects also have their own compose files and run fine on their own:
+#
+#   cd bhromon-bd-capstone && docker compose up -d --build
+#   cd wordpress-web-design-50-days && docker compose up -d --build
+#
+# This root file is a convenience: Bhromon on 8080 (its usual port), WordPress
+# moved to 8081 so the two can run side by side, and MySQL unpublished because
+# nothing outside the stack needs it.
+#
+# NOT runtime-tested: there is no Docker in the environment where this archive was
+# built. The files were written, reviewed and syntax-checked. DOCKER.md says
+# exactly what was and was not run.
+
+name: bhromon-bd-50-days
+
+services:
+
+  # ---------------------------------------------------------------- Bhromon BD
+  bhromon:
+    build:
+      context: ./bhromon-bd-capstone
+    image: bhromon-bd:local
+    ports:
+      - "8080:80"
+    environment:
+      # Outside the checkout, so the volume cannot hide schema.sql / seed.sql.
+      BHROMON_DB: /var/lib/bhromon/bhromon.sqlite
+      BHROMON_APP_NAME: Bhromon BD
+      BHROMON_DEBUG: "false"
+      ADMIN_NAME: Admin
+      ADMIN_EMAIL: ""
+      ADMIN_PASSWORD: ""
+    volumes:
+      - bhromon_db:/var/lib/bhromon
+      - bhromon_uploads:/var/www/html/public/uploads
+    healthcheck:
+      test:
+        - "CMD"
+        - "php"
+        - "-r"
+        - "exit(false === @file_get_contents('http://127.0.0.1/index.php') ? 1 : 0);"
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    restart: unless-stopped
+
+  bhromon-cli:
+    image: bhromon-bd:local
+    build:
+      context: ./bhromon-bd-capstone
+    profiles:
+      - tools
+    environment:
+      BHROMON_DB: /var/lib/bhromon/bhromon.sqlite
+      ADMIN_NAME: Admin
+      ADMIN_EMAIL: ""
+      ADMIN_PASSWORD: ""
+    volumes:
+      - bhromon_db:/var/lib/bhromon
+      - bhromon_uploads:/var/www/html/public/uploads
+    command: ["php", "tests/run.php"]
+
+  # ------------------------------------------------- WordPress for the course
+  db:
+    image: mysql:8.0
+    command:
+      - --default-authentication-plugin=mysql_native_password
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+      MYSQL_ROOT_PASSWORD: root
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  wordpress:
+    image: wordpress:6.7-php8.3-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8081:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DEBUG: "1"
+      WORDPRESS_CONFIG_EXTRA: |
+        define( 'WP_ENVIRONMENT_TYPE', 'local' );
+        define( 'DISALLOW_FILE_EDIT', true );
+        define( 'WP_DEBUG_LOG', true );
+        define( 'WP_DEBUG_DISPLAY', true );
+        define( 'WP_HOME', 'http://localhost:8081' );
+        define( 'WP_SITEURL', 'http://localhost:8081' );
+    volumes:
+      - wp_data:/var/www/html
+      # The course repository, read only. `wp-cli setup` symlinks the seven themes
+      # and seven plugins from here into wp-content, so edits show up immediately.
+      - ./wordpress-web-design-50-days:/course:ro
+    restart: unless-stopped
+
+  wp-cli:
+    image: wordpress:cli-php8.3
+    profiles:
+      - tools
+    depends_on:
+      db:
+        condition: service_healthy
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      # The course entrypoint writes this into the install.
+      WP_URL: http://localhost:8081
+    volumes:
+      - wp_data:/var/www/html
+      - ./wordpress-web-design-50-days:/course:ro
+    entrypoint: ["/course/scripts/docker-entrypoint.sh"]
+    command: ["setup"]
+
+volumes:
+  bhromon_db:
+  bhromon_uploads:
+  db_data:
+  wp_data:

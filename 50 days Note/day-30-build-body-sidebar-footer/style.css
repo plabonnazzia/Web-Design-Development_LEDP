@@ -1,0 +1,266 @@
+/* =========================================================
+   Day 30 - full page styles: header/hero (day 29 tokens)
+   + notice board, cards, CTA band, footer.
+   ========================================================= */
+
+:root {
+  --primary: #0B3D91;
+  --primary-dark: #082C6B;
+  --accent: #F59E0B;
+  --success: #16A34A;
+  --ink: #1A202C;
+  --muted: #4A5568;
+  --line: #E5EAF0;
+  --surface: #FFFFFF;
+  --surface-alt: #F5F7FA;
+  --font-en: "Poppins", system-ui, sans-serif;
+  --font-bn: "Hind Siliguri", "Poppins", system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-en);
+  color: var(--ink);
+}
+
+[id] {
+  scroll-margin-top: 84px;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--primary);
+  min-height: 72px;
+}
+
+.site-header .brand-name { font-size: 1.1rem; }
+
+.site-header .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link:focus { color: #fff; }
+
+.site-header .nav-link.active { color: var(--accent); }
+
+.site-header .nav-link:focus-visible,
+.site-header .navbar-brand:focus-visible,
+.site-header .btn:focus-visible,
+.site-footer a:focus-visible,
+.hero a:focus-visible,
+.cta-band a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, #0B3D91 0%, #1D4ED8 100%);
+  color: #fff;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 64px 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-size: clamp(1.875rem, 4vw, 2.75rem);
+  margin-bottom: 1rem;
+}
+
+.hero .lead { color: #dbe7f5; max-width: 65ch; }
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.hero .btn-warning,
+.cta-band .btn-warning {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.hero .btn-warning:hover,
+.cta-band .btn-warning:hover {
+  background: #d97706;
+  border-color: #d97706;
+  color: var(--ink);
+}
+
+.hero-img { display: block; width: 100%; height: auto; }
+
+/* ---------- Sections ---------- */
+.section { padding: 64px 0; }        /* spec §4 */
+.section-alt { background: var(--surface-alt); }
+
+.section h2 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.meta { color: var(--muted); font-size: 0.875rem; margin-bottom: 0.5rem; }
+.muted { color: var(--muted); }
+
+/* ---------- Notice board ---------- */
+.notice-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.notice-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.notice-item:last-child { border-bottom: 0; }
+
+.notice-item:hover { background: var(--surface-alt); }
+
+/* 56×56 date badge per spec component recipes */
+.notice-date {
+  flex: 0 0 56px;
+  height: 56px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.notice-date b { font-size: 1.1rem; }
+.notice-date span { font-size: 0.7rem; text-transform: uppercase; }
+
+.notice-body a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.notice-body a:hover { text-decoration: underline; }
+
+/* NEW badge — text carries the meaning, green is only reinforcement */
+.badge-new {
+  display: inline-block;
+  background: var(--success);
+  color: #fff;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+/* ---------- Sidebar ---------- */
+.sidebar-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(16, 35, 63, 0.08);
+}
+
+.sidebar-card h2 { margin-top: 0; color: var(--primary); }
+
+.info-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+
+.info-list li {
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 0.95rem;
+}
+
+.info-list li:last-child { border-bottom: 0; }
+
+.info-list a { color: var(--primary); }
+
+/* ---------- Cards ---------- */
+.course-card,
+.teacher-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(16, 35, 63, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover,
+.teacher-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(16, 35, 63, 0.12);
+}
+
+.course-card .card-img-top { border-radius: 12px 12px 0 0; object-fit: cover; }
+
+/* ---------- CTA band ---------- */
+.cta-band { background: var(--primary); }
+
+.cta-band h2 { color: #fff; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--primary-dark);
+  color: #E2E8F0;            /* contrast ≥7:1 per spec §4 */
+  padding: 48px 0 24px;
+}
+
+.site-footer h2 { color: #fff; }
+
+.footer-links li { margin-bottom: 8px; }
+
+.footer-links a,
+.footer-contact a {
+  color: #E2E8F0;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.footer-contact { font-style: normal; }
+
+/* ---------- Mobile (spec §5) ---------- */
+@media (max-width: 575.98px) {
+  .hero { min-height: 0; padding: 48px 0; }
+  .hero-actions .btn { width: 100%; }
+  .section { padding: 32px 0; }   /* halve section padding below 768 (here: smallest) */
+}
+
+@media (max-width: 767.98px) {
+  .section { padding: 40px 0; }
+}

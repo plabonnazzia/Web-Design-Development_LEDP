@@ -1,0 +1,1094 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Demo content for project 05 (Basha). Everything here is fictional: no real
+  address, agency, owner or price. Import with Tools → Import → WordPress.
+  The areas and types below are also seeded by basha-core on activation, so
+  importing as well may create duplicates — the importer matches by slug first.
+-->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Basha — demo content</title>
+	<link>http://example.test</link>
+	<description>Fictional property listings for the Basha theme demo.</description>
+	<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+	<language>en-GB</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://example.test</wp:base_site_url>
+	<wp:base_blog_url>http://example.test</wp:base_blog_url>
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[admin]]></wp:author_login>
+		<wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Demo Admin]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[Demo]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[Admin]]></wp:author_last_name>
+	</wp:author>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_area]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[khulshi]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Khulshi]]></wp:term_name>
+		<wp:term_description><![CDATA[Quiet streets behind the hill, mostly family flats and a few big houses.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_area]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[agrabad]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Agrabad]]></wp:term_name>
+		<wp:term_description><![CDATA[The business district: offices, banks and flats that never sleep.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_area]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[panchlaish]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Panchlaish]]></wp:term_name>
+		<wp:term_description><![CDATA[Older houses, wider roads, schools within walking distance.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_area]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[gulshan]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Gulshan (Chattogram)]]></wp:term_name>
+		<wp:term_description><![CDATA[Newer buildings and duplexes on the city edge. Not the Dhaka Gulshan.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_area]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[chandgaon]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Chandgaon]]></wp:term_name>
+		<wp:term_description><![CDATA[Plots and low-rise offices near the industrial belt.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_area]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[pahartali]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Pahartali]]></wp:term_name>
+		<wp:term_description><![CDATA[Mid-priced flats, close to the railway line and the airport road.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_type]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[apartment]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Apartment]]></wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_type]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[house]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[House]]></wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_type]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[plot]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Plot]]></wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[basha_type]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[office]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Office space]]></wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+
+	<item>
+		<title>3-bedroom apartment in Khulshi</title>
+		<link>http://example.test/?p=201</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=201</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>201</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[3-bedroom-apartment-in-khulshi]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="khulshi"><![CDATA[Khulshi]]></category>
+		<category domain="basha_type" nicename="apartment"><![CDATA[Apartment]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[12000000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1450]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4th]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2018]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3500]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 1, Khulshi (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO01]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Sea-facing flat in Agrabad</title>
+		<link>http://example.test/?p=202</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=202</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>202</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[sea-facing-flat-in-agrabad]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="agrabad"><![CDATA[Agrabad]]></category>
+		<category domain="basha_type" nicename="apartment"><![CDATA[Apartment]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[9500000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1200]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[7th]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2015]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 2, Agrabad (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO02]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Family house in Panchlaish</title>
+		<link>http://example.test/?p=203</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=203</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>203</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[family-house-in-panchlaish]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="panchlaish"><![CDATA[Panchlaish]]></category>
+		<category domain="basha_type" nicename="house"><![CDATA[House]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[22000000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2400]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2 storey]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2012]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 3, Panchlaish (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO03]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Two-bed flat for rent in Khulshi</title>
+		<link>http://example.test/?p=204</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=204</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>204</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[two-bed-flat-for-rent-in-khulshi]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="khulshi"><![CDATA[Khulshi]]></category>
+		<category domain="basha_type" nicename="apartment"><![CDATA[Apartment]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[rent]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[28000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[950]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3rd]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2019]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 4, Khulshi (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO04]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Office floor in Agrabad</title>
+		<link>http://example.test/?p=205</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=205</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>205</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[office-floor-in-agrabad]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="agrabad"><![CDATA[Agrabad]]></category>
+		<category domain="basha_type" nicename="office"><![CDATA[Office space]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[rent]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[85000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[9th]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2010]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[12000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 5, Agrabad (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO05]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Plot in Chandgaon</title>
+		<link>http://example.test/?p=206</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=206</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>206</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[plot-in-chandgaon]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="chandgaon"><![CDATA[Chandgaon]]></category>
+		<category domain="basha_type" nicename="plot"><![CDATA[Plot]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4500000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3600]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ground]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 6, Chandgaon (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO06]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Duplex in Gulshan</title>
+		<link>http://example.test/?p=207</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=207</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>207</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[duplex-in-gulshan]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="gulshan"><![CDATA[Gulshan (Chattogram)]]></category>
+		<category domain="basha_type" nicename="house"><![CDATA[House]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[38000000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3200]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[5]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3 storey]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2021]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[6000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 7, Gulshan (Chattogram) (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO07]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Studio flat in Panchlaish</title>
+		<link>http://example.test/?p=208</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=208</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>208</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[studio-flat-in-panchlaish]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>7</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="panchlaish"><![CDATA[Panchlaish]]></category>
+		<category domain="basha_type" nicename="apartment"><![CDATA[Apartment]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[rent]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[18000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[520]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1st]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2016]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1200]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 8, Panchlaish (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO08]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Apartment in Pahartali</title>
+		<link>http://example.test/?p=209</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=209</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>209</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[apartment-in-pahartali]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>8</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="pahartali"><![CDATA[Pahartali]]></category>
+		<category domain="basha_type" nicename="apartment"><![CDATA[Apartment]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[6200000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1050]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[5th]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2014]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2500]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 9, Pahartali (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO09]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Warehouse-style office in Chandgaon</title>
+		<link>http://example.test/?p=210</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=210</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>210</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[warehouse-style-office-in-chandgaon]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>9</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="chandgaon"><![CDATA[Chandgaon]]></category>
+		<category domain="basha_type" nicename="office"><![CDATA[Office space]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[rent]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[40000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1500]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ground]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2008]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[5000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 10, Chandgaon (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO10]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Small plot in Pahartali</title>
+		<link>http://example.test/?p=211</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=211</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>211</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[small-plot-in-pahartali]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>10</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="pahartali"><![CDATA[Pahartali]]></category>
+		<category domain="basha_type" nicename="plot"><![CDATA[Plot]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2800000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2400]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[ground]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 11, Pahartali (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO11]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Four-bed house in Khulshi</title>
+		<link>http://example.test/?p=212</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=212</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo listing text. This is a fictional property written for a course project: the address, the price, the owner and the photos do not exist.</p><p>Use the viewing form to see how a request is stored in the WordPress admin.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo listing — invented property in a fictional agency.]]></excerpt:encoded>
+		<wp:post_id>212</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[four-bed-house-in-khulshi]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>11</wp:menu_order>
+		<wp:post_type><![CDATA[basha_property]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="basha_area" nicename="khulshi"><![CDATA[Khulshi]]></category>
+		<category domain="basha_type" nicename="house"><![CDATA[House]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_purpose]]></wp:meta_key>
+			<wp:meta_value><![CDATA[sale]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[26500000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_size]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2800]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_beds]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_baths]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_floor]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2 storey]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2017]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_service]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4500]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_address]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Demo Road 12, Khulshi (fictional address)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_basha_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[BSH-DEMO12]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>What a service charge actually covers</title>
+		<link>http://example.test/?p=213</link>
+		<pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=213</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Lifts, guards, water pumps and the corridor lights. A short, unglamorous guide to the line item buyers skip.</p>
+<p>Demo text for a course project.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Lifts, guards, water pumps and the corridor lights. A short, unglamorous guide to the line item buyers skip.]]></excerpt:encoded>
+		<wp:post_id>213</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-08 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-08 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-08 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-08 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[what-a-service-charge-actually-covers]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<item>
+		<title>Price per square foot, and when it lies</title>
+		<link>http://example.test/?p=214</link>
+		<pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=214</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A useful number until it is not: corner plots, old lifts and a bad floor can swing it by a third.</p>
+<p>Demo text for a course project.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[A useful number until it is not: corner plots, old lifts and a bad floor can swing it by a third.]]></excerpt:encoded>
+		<wp:post_id>214</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-04 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-04 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-04 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-04 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[price-per-square-foot-and-when-it-lies]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<item>
+		<title>Three questions before a viewing</title>
+		<link>http://example.test/?p=215</link>
+		<pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=215</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Which floor, which water source, and who else has a key. Ask them on the phone and save a trip.</p>
+<p>Demo text for a course project.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Which floor, which water source, and who else has a key. Ask them on the phone and save a trip.]]></excerpt:encoded>
+		<wp:post_id>215</wp:post_id>
+		<wp:post_date><![CDATA[2026-11-28 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-11-28 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-11-28 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-11-28 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[three-questions-before-a-viewing]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<item>
+		<title>Budget check</title>
+		<link>http://example.test/?p=216</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=216</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>A rough instalment check. The arithmetic happens in PHP, so it works with JavaScript switched off.</p><!-- /wp:paragraph -->
+<!-- wp:shortcode -->[basha_calculator]<!-- /wp:shortcode -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A rough instalment calculator.]]></excerpt:encoded>
+		<wp:post_id>216</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[calculator]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<item>
+		<title>About the agency</title>
+		<link>http://example.test/?p=217</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=217</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Basha is a fictional agency built for a course project. Nothing here is for sale, nobody here is an agent, and the phone number is a placeholder.</p><!-- /wp:paragraph -->
+<!-- wp:shortcode -->[basha_search title="Try the filters"]<!-- /wp:shortcode -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A demo agency for a course project.]]></excerpt:encoded>
+		<wp:post_id>217</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+</channel>
+</rss>

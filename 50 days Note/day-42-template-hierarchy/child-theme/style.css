@@ -1,0 +1,54 @@
+/*
+Theme Name:   Twenty Twenty-Five Demo Child (course day 42)
+Theme URI:    https://github.com/plabonnazzia/Web-design-Course
+Description:  A child theme of Twenty Twenty-Five used to practise template overrides without editing the parent. Demo/teaching only.
+Author:       Course student (demo)
+Author URI:   https://github.com/plabonnazzia
+Template:     twentytwentyfive
+Version:      1.0.0
+Requires at least: 6.5
+Tested up to: 7.2
+Requires PHP: 8.0
+License:      GNU General Public License v2 or later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  tt5-demo-child
+Tags:         blog, custom-colors
+*/
+
+/*
+ * This file's ONLY job in life is:
+ *   1. the header comment above (theme metadata shown in Appearance → Themes)
+ *   2. the `Template: twentytwentyfive` line — that is what makes this a CHILD
+ *
+ * Rules of the road:
+ *   - Never edit files in the parent theme; overrides live here, with the SAME
+ *     filename and the same folder structure as the parent.
+ *   - Do not use @import to load the parent stylesheet. The parent's
+ *     functions.php already enqueues it (see this theme's functions.php, which
+ *     enqueues the parent style explicitly).
+ *   - Child theme functions are additive: the parent's functions.php still runs.
+ */
+
+/* Child-only tweaks below. Kept tiny on purpose — the lesson is the mechanism. */
+
+body {
+	/* Demonstration override: the demo site's ink colour from the design spec */
+	--tt5-demo-child-ink: #1a202c;
+}
+
+.site-title a {
+	color: var(--tt5-demo-child-ink, #1a202c);
+}
+
+/* A visible marker so it is obvious which theme is active during the exercise */
+.demo-child-marker {
+	display: inline-block;
+	padding: 0.15rem 0.6rem;
+	border-radius: 999px;
+	background: #f59e0b;
+	color: #1a202c;
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}

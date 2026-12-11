@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- Day 05 mini project: a semantic, HTML-only resume. Demo person, dummy data. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rahim Uddin - Web Designer (demo resume)</title>
+  <meta name="description" content="Demo resume built on Day 05 of the web design course. Fictional person, dummy contact details.">
+  <meta property="og:title" content="Rahim Uddin - Web Designer (demo)">
+  <meta property="og:type" content="profile">
+</head>
+<body>
+
+  <!-- ============ HEADER: name + contact ============ -->
+  <header>
+    <h1>Rahim Uddin</h1>
+    <p>Junior web designer &mdash; HTML, CSS, Bootstrap (student portfolio demo)</p>
+    <address>
+      Chattogram, Bangladesh &middot;
+      <!-- Dummy contact details - never publish real personal data in exercises -->
+      <a href="tel:+8801XXXXXXXXX">01XXXXXXXXX</a> &middot;
+      <a href="mailto:rahim.demo@example.com">rahim.demo@example.com</a> &middot;
+      <a href="https://example.com/" target="_blank" rel="noopener noreferrer">Online profile (demo link)</a>
+    </address>
+  </header>
+
+  <main>
+
+    <!-- ============ PHOTO + SUMMARY ============ -->
+    <section aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Profile</h2>
+      <img src="https://picsum.photos/seed/resume/160/160"
+           alt="Placeholder profile photo for the demo resume"
+           width="160" height="160">
+      <p>
+        Student of the Digital Bangladesh Web Design Course (2020). I build
+        responsive, accessible pages with semantic HTML and CSS, and I am
+        practising WordPress theme development. Looking for junior frontend
+        projects and internships where I can keep learning.
+      </p>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul>
+        <li><strong>Frontend:</strong> HTML5, CSS3 (flexbox, grid), Bootstrap 5</li>
+        <li><strong>Languages:</strong> Bangla (native), English (working), basic PHP</li>
+        <li><strong>Tools:</strong> VS Code, Chrome DevTools, Git basics, Figma (viewing)</li>
+        <li><strong>Soft skills:</strong> documentation reading, deadline discipline, client-friendly writing</li>
+      </ul>
+    </section>
+
+    <!-- ============ EDUCATION (table) ============ -->
+    <section aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <table border="1">
+        <caption>Academic history (demo institutions)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Year</th>
+            <th scope="col">Qualification</th>
+            <th scope="col">Institution</th>
+            <th scope="col">Result</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2024</td>
+            <td>Diploma in Computer Science &amp; Technology</td>
+            <td>Demo Polytechnic Institute, Chattogram</td>
+            <td>3.50 / 4.00</td>
+          </tr>
+          <tr>
+            <td>2021</td>
+            <td>Secondary School Certificate (Science)</td>
+            <td>Demo High School, Chattogram</td>
+            <td>5.00 / 5.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============ TRAINING ============ -->
+    <section aria-labelledby="training-heading">
+      <h2 id="training-heading">Training</h2>
+      <ul>
+        <li>
+          <strong>Digital Bangladesh Web Design Course (2020)</strong>
+          &mdash; Professional Outsourcing Training, ICT Division, Bangladesh.
+          50-day outline: HTML, CSS, Bootstrap, JavaScript/jQuery, PHP/MySQL, WordPress.
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ LANGUAGES ============ -->
+    <section aria-labelledby="languages-heading">
+      <h2 id="languages-heading">Languages</h2>
+      <ul>
+        <li>Bangla &mdash; native</li>
+        <li>English &mdash; reading and written communication (working)</li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>
+        Email <a href="mailto:rahim.demo@example.com?subject=Project%20enquiry">rahim.demo@example.com</a>
+        or call <a href="tel:+8801XXXXXXXXX">01XXXXXXXXX</a> (dummy number for the exercise).
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built with hand-written HTML on Day 05 of the course &mdash; demo resume, no real client.</p>
+  </footer>
+
+</body>
+</html>

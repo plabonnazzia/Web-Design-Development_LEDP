@@ -1,0 +1,487 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: folio-core\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 11:11+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: folio-core\n"
+
+#: includes/settings.php:247
+msgid "%d unread enquiry is waiting."
+msgstr ""
+
+#: includes/db.php:193
+msgid "A little more detail please — at least %d characters."
+msgstr ""
+
+#: includes/settings.php:67
+msgid "Accept enquiries"
+msgstr ""
+
+#: includes/settings.php:185
+msgid "Accept new enquiries from the contact form"
+msgstr ""
+
+#: includes/admin.php:253
+msgid "Actions"
+msgstr ""
+
+#: includes/cpt.php:26
+msgid "Add new project"
+msgstr ""
+
+#: includes/cpt.php:25
+msgid "Add project"
+msgstr ""
+
+#: includes/taxonomies.php:29
+msgid "Add skill"
+msgstr ""
+
+#: includes/admin.php:174
+msgid "All"
+msgstr ""
+
+#: includes/cpt.php:33
+msgid "All projects"
+msgstr ""
+
+#: includes/taxonomies.php:26
+msgid "All skills"
+msgstr ""
+
+#: includes/shortcodes.php:307
+msgid "At least %d characters — the problem, the deadline, and anything already built."
+msgstr ""
+
+#: includes/settings.php:91
+msgid "Availability badge"
+msgstr ""
+
+#: includes/settings.php:108
+msgid "Badge text"
+msgstr ""
+
+#: includes/admin.php:250
+#: includes/shortcodes.php:289
+msgid "Budget"
+msgstr ""
+
+#: includes/settings.php:196
+msgid "Characters. Short enquiries are usually "hi" — a floor of 30–50 filters them out."
+msgstr ""
+
+#: includes/cpt.php:67
+#: includes/meta-boxes.php:45
+msgid "Client"
+msgstr ""
+
+#: includes/shortcodes.php:284
+msgid "Company (optional)"
+msgstr ""
+
+#: includes/settings.php:52
+msgid "Controls the contact form and where replies go."
+msgstr ""
+
+#: includes/cpt.php:61
+msgid "Cover"
+msgstr ""
+
+#: includes/admin.php:239
+#: includes/admin.php:297
+msgid "Delete"
+msgstr ""
+
+#: includes/admin.php:296
+msgid "Delete this enquiry permanently?"
+msgstr ""
+
+#: includes/meta-boxes.php:47
+msgid "Demo Client Ltd."
+msgstr ""
+
+#: includes/meta-boxes.php:60
+msgid "Design and build"
+msgstr ""
+
+#: includes/cpt.php:27
+msgid "Edit project"
+msgstr ""
+
+#: includes/taxonomies.php:27
+msgid "Edit skill"
+msgstr ""
+
+#: includes/admin.php:249
+#: includes/shortcodes.php:277
+msgid "Email"
+msgstr ""
+
+#: includes/admin.php:22
+#: includes/admin.php:159
+#: includes/dashboard.php:24
+#: includes/settings.php:50
+msgid "Enquiries"
+msgstr ""
+
+#: includes/admin.php:24
+msgid "Enquiries %s"
+msgstr ""
+
+#: includes/db.php:144
+msgid "Enquiries are closed at the moment."
+msgstr ""
+
+#: includes/shortcodes.php:236
+msgid "Enquiries are closed right now — please email me directly."
+msgstr ""
+
+#: includes/admin.php:151
+msgid "Enquiry deleted."
+msgstr ""
+
+#: includes/settings.php:174
+msgid "Every enquiry is stored in the database regardless. This address is used if you wire up an email notification."
+msgstr ""
+
+#: includes/shortcodes.php:104
+msgid "Everything"
+msgstr ""
+
+#: includes/admin.php:67
+msgid "Expired link"
+msgstr ""
+
+#: includes/meta-boxes.php:72
+msgid "Feature on the front page"
+msgstr ""
+
+#: includes/shortcodes.php:96
+msgid "Filter projects by skill"
+msgstr ""
+
+#: includes/settings.php:26
+#: includes/settings.php:237
+msgid "Folio settings"
+msgstr ""
+
+#: includes/admin.php:248
+msgid "From"
+msgstr ""
+
+#: includes/admin.php:212
+msgid "From %s"
+msgstr ""
+
+#: includes/shortcodes.php:258
+msgid "I am not taking new work at the moment. The form is closed, but email still reaches me."
+msgstr ""
+
+#: includes/db.php:168
+msgid "I need a working email address to reply to."
+msgstr ""
+
+#: includes/meta-boxes.php:67
+msgid "Leave empty for a demo project with no live site."
+msgstr ""
+
+#: includes/meta-boxes.php:64
+msgid "Live URL"
+msgstr ""
+
+#: includes/admin.php:233
+msgid "Mark replied"
+msgstr ""
+
+#: includes/admin.php:148
+msgid "Marked as read."
+msgstr ""
+
+#: includes/admin.php:149
+msgid "Marked as replied."
+msgstr ""
+
+#: includes/shortcodes.php:245
+msgid "Message received"
+msgstr ""
+
+#: includes/settings.php:75
+msgid "Minimum message length"
+msgstr ""
+
+#: includes/admin.php:150
+msgid "Moved to spam."
+msgstr ""
+
+#: includes/meta-boxes.php:58
+msgid "My role"
+msgstr ""
+
+#: includes/shortcodes.php:272
+msgid "Name"
+msgstr ""
+
+#: includes/db.php:20
+msgid "New"
+msgstr ""
+
+#: includes/cpt.php:28
+msgid "New project"
+msgstr ""
+
+#: includes/taxonomies.php:30
+msgid "New skill name"
+msgstr ""
+
+#: includes/admin.php:258
+msgid "No enquiries yet."
+msgstr ""
+
+#: includes/cpt.php:32
+msgid "No projects in the bin."
+msgstr ""
+
+#: includes/shortcodes.php:121
+msgid "No projects with that skill yet."
+msgstr ""
+
+#: includes/cpt.php:31
+msgid "No projects yet."
+msgstr ""
+
+#: includes/taxonomies.php:32
+msgid "No skills yet."
+msgstr ""
+
+#: includes/dashboard.php:51
+msgid "No unread enquiries."
+msgstr ""
+
+#: includes/db.php:36
+msgid "Not sure yet"
+msgstr ""
+
+#: includes/admin.php:152
+msgid "Nothing changed — it may already be gone."
+msgstr ""
+
+#: includes/dashboard.php:75
+#: includes/settings.php:252
+msgid "Open the inbox"
+msgstr ""
+
+#: includes/db.php:35
+msgid "Over ৳100,000"
+msgstr ""
+
+#: includes/shortcodes.php:234
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: includes/db.php:157
+msgid "Please tell me your name."
+msgstr ""
+
+#: includes/cpt.php:24
+msgctxt "admin menu"
+msgid "Portfolio"
+msgstr ""
+
+#: includes/shortcodes.php:291
+msgid "Prefer not to say"
+msgstr ""
+
+#: includes/cpt.php:23
+msgctxt "post type singular name"
+msgid "Project"
+msgstr ""
+
+#: includes/cpt.php:35
+msgid "Project cover"
+msgstr ""
+
+#: includes/meta-boxes.php:23
+msgid "Project facts"
+msgstr ""
+
+#: includes/cpt.php:22
+msgctxt "post type general name"
+msgid "Projects"
+msgstr ""
+
+#: includes/db.php:21
+msgid "Read"
+msgstr ""
+
+#: includes/admin.php:251
+msgid "Received"
+msgstr ""
+
+#: includes/admin.php:293
+#: includes/db.php:22
+msgid "Replied"
+msgstr ""
+
+#: includes/settings.php:262
+msgid "Save settings"
+msgstr ""
+
+#: includes/cpt.php:30
+msgid "Search projects"
+msgstr ""
+
+#: includes/taxonomies.php:25
+msgid "Search skills"
+msgstr ""
+
+#: includes/shortcodes.php:315
+msgid "Send enquiry"
+msgstr ""
+
+#: includes/settings.php:59
+msgid "Send replies to"
+msgstr ""
+
+#: includes/admin.php:161
+#: includes/settings.php:27
+msgid "Settings"
+msgstr ""
+
+#: includes/settings.php:214
+msgid "Show "available for work" in the header"
+msgstr ""
+
+#: includes/settings.php:100
+msgid "Show the badge"
+msgstr ""
+
+#: includes/taxonomies.php:24
+msgctxt "taxonomy singular name"
+msgid "Skill"
+msgstr ""
+
+#: includes/taxonomies.php:31
+msgid "Skills"
+msgstr ""
+
+#: includes/taxonomies.php:23
+msgctxt "taxonomy general name"
+msgid "Skills"
+msgstr ""
+
+#: includes/shortcodes.php:237
+msgid "Something went wrong saving that. Please email me instead."
+msgstr ""
+
+#: includes/admin.php:236
+#: includes/admin.php:294
+#: includes/db.php:23
+msgid "Spam"
+msgstr ""
+
+#: includes/shortcodes.php:221
+msgid "Start a project"
+msgstr ""
+
+#: includes/admin.php:252
+msgid "Status"
+msgstr ""
+
+#: includes/db.php:61
+msgid "Taking new projects from January"
+msgstr ""
+
+#: includes/settings.php:83
+msgid "Thank-you message"
+msgstr ""
+
+#: includes/db.php:59
+msgid "Thanks — your message is in. I reply to every enquiry within two working days."
+msgstr ""
+
+#: includes/settings.php:141
+msgid "That email address was not valid, so the previous one was kept."
+msgstr ""
+
+#: includes/shortcodes.php:235
+msgid "That form had expired. Please send it again."
+msgstr ""
+
+#: includes/db.php:197
+msgid "That is longer than the form accepts — email me directly and I will read it all."
+msgstr ""
+
+#: includes/admin.php:66
+msgid "That link has expired. Go back and try again."
+msgstr ""
+
+#: includes/db.php:159
+msgid "That name is too long."
+msgstr ""
+
+#: includes/settings.php:93
+msgid "The badge in the site header. Turn it off when you stop taking work."
+msgstr ""
+
+#: includes/shortcodes.php:316
+msgid "This is a demo site — nothing is emailed and no real client is involved."
+msgstr ""
+
+#: includes/db.php:32
+msgid "Under ৳25,000"
+msgstr ""
+
+#: includes/taxonomies.php:28
+msgid "Update skill"
+msgstr ""
+
+#: includes/cpt.php:29
+msgid "View project"
+msgstr ""
+
+#: includes/shortcodes.php:266
+msgid "Website"
+msgstr ""
+
+#: includes/shortcodes.php:300
+msgid "What are you building?"
+msgstr ""
+
+#: includes/cpt.php:34
+msgid "Work"
+msgstr ""
+
+#: includes/cpt.php:68
+#: includes/meta-boxes.php:51
+msgid "Year"
+msgstr ""
+
+#: includes/settings.php:231
+msgid "You do not have permission to change these settings."
+msgstr ""
+
+#: includes/admin.php:123
+msgid "You do not have permission to read enquiries."
+msgstr ""
+
+#: includes/dashboard.php:48
+msgid "unread enquiry"
+msgstr ""
+
+#: includes/db.php:33
+msgid "৳25,000 – ৳50,000"
+msgstr ""
+
+#: includes/db.php:34
+msgid "৳50,000 – ৳100,000"
+msgstr ""
+
+#: includes/taxonomies.php:33
+msgid "← Back to skills"
+msgstr ""

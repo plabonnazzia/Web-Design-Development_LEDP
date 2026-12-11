@@ -1,0 +1,501 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: Basha 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 10:17+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: basha\n"
+
+#: inc/template-tags.php:89
+msgid "%d bath"
+msgstr ""
+
+#: inc/template-tags.php:82
+msgid "%d bed"
+msgstr ""
+
+#: front-page.php:71
+msgid "%d listing"
+msgstr ""
+
+#: taxonomy-basha_area.php:32
+msgid "%d property in this area."
+msgstr ""
+
+#: archive-basha_property.php:28
+#: taxonomy-basha_type.php:19
+msgid "%d property matches."
+msgstr ""
+
+#: front-page.php:26
+msgid "%d property on the books"
+msgstr ""
+
+#: search.php:21
+msgid "%d result"
+msgstr ""
+
+#: comments.php:19
+msgid "%s comment"
+msgstr ""
+
+#: inc/template-tags.php:96
+msgid "%s sq ft"
+msgstr ""
+
+#: footer.php:45
+msgid "A course project: no real agency, no real property, no real phone line. Prices and addresses are invented."
+msgstr ""
+
+#: inc/block-patterns.php:53
+msgid "A rough check before you talk to a bank. The maths is done on the server, so it works without JavaScript."
+msgstr ""
+
+#: inc/template-tags.php:49
+msgid "About"
+msgstr ""
+
+#: template-parts/cta.php:18
+msgid "About the agency"
+msgstr ""
+
+#: single-basha_property.php:103
+msgid "Address"
+msgstr ""
+
+#: single-basha_property.php:133
+msgid "Affordability check"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "Agency details"
+msgstr ""
+
+#: 404.php:20
+#: footer.php:30
+#: front-page.php:92
+msgid "All properties"
+msgstr ""
+
+#: single-basha_property.php:161
+msgid "Also in this area"
+msgstr ""
+
+#: taxonomy-basha_area.php:21
+msgid "Area"
+msgstr ""
+
+#: footer.php:18
+msgid "Basha (demo)"
+msgstr ""
+
+#: inc/block-patterns.php:15
+msgid "Basha sections"
+msgstr ""
+
+#: functions.php:134
+msgid "Basha:"
+msgstr ""
+
+#: single-basha_property.php:96
+msgid "Bathrooms"
+msgstr ""
+
+#: single-basha_property.php:95
+msgid "Bedrooms"
+msgstr ""
+
+#: front-page.php:104
+msgid "Before you fall in love with a listing"
+msgstr ""
+
+#: single-basha_property.php:127
+msgid "Book a viewing"
+msgstr ""
+
+#: archive-basha_property.php:16
+#: single-basha_property.php:24
+#: taxonomy-basha_area.php:15
+msgid "Breadcrumb"
+msgstr ""
+
+#: footer.php:28
+msgid "Browse"
+msgstr ""
+
+#: inc/block-patterns.php:33
+msgid "Browse properties"
+msgstr ""
+
+#: footer.php:33
+#: single-basha_property.php:128
+#: inc/template-tags.php:48
+msgid "Budget check"
+msgstr ""
+
+#: inc/block-patterns.php:49
+msgid "Budget check page"
+msgstr ""
+
+#: single-basha_property.php:99
+msgid "Built"
+msgstr ""
+
+#: front-page.php:57
+msgid "By area"
+msgstr ""
+
+#: front-page.php:14
+msgid "Chattogram · demo agency"
+msgstr ""
+
+#: inc/customizer.php:38
+msgid "Contact and hero"
+msgstr ""
+
+#: footer.php:19
+msgid "Demo Tower, Agrabad, Chattogram"
+msgstr ""
+
+#: header.php:26
+#: inc/customizer.php:63
+msgid "Demo Tower, Agrabad, Chattogram (demo address)"
+msgstr ""
+
+#: inc/customizer.php:73
+msgid "Demo data: the agency, the properties and the prices are invented for a course project."
+msgstr ""
+
+#: template-parts/card-property.php:22
+msgid "Demo listing"
+msgstr ""
+
+#: comments.php:45
+msgid "Demo site — comments are not moderated by anyone real."
+msgstr ""
+
+#: front-page.php:59
+msgid "Each link is a real filtered URL — you can bookmark it or send it to someone."
+msgstr ""
+
+#: inc/customizer.php:51
+msgid "Every listing below is fictional and every price is invented, but the filters work: pick an area, a type and a price, and the results change without a page reload script."
+msgstr ""
+
+#: front-page.php:16
+msgid "Every listing below is fictional, but the filters work."
+msgstr ""
+
+#: front-page.php:40
+msgid "Featured listings"
+msgstr ""
+
+#: archive-basha_property.php:75
+msgid "Filter"
+msgstr ""
+
+#: archive-basha_property.php:73
+msgid "Filter properties"
+msgstr ""
+
+#: archive-basha_property.php:34
+msgid "Filters are active — clear them to see everything."
+msgstr ""
+
+#: front-page.php:15
+#: inc/customizer.php:46
+msgid "Find a place in Chattogram that fits the budget you actually have"
+msgstr ""
+
+#: single-basha_property.php:98
+msgid "Floor"
+msgstr ""
+
+#: functions.php:63
+msgid "Footer column %d"
+msgstr ""
+
+#: functions.php:32
+msgid "Footer menu"
+msgstr ""
+
+#: footer.php:32
+#: single-basha_property.php:94
+#: inc/template-tags.php:107
+msgid "For rent"
+msgstr ""
+
+#: footer.php:31
+#: single-basha_property.php:94
+#: inc/template-tags.php:108
+msgid "For sale"
+msgstr ""
+
+#: front-page.php:41
+msgid "Four properties an agent would show first — in this fictional agency, at least."
+msgstr ""
+
+#: front-page.php:129
+msgid "From the desk"
+msgstr ""
+
+#: front-page.php:39
+msgid "Hand-picked"
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Hero heading"
+msgstr ""
+
+#: inc/customizer.php:50
+msgid "Hero paragraph"
+msgstr ""
+
+#: 404.php:22
+#: archive-basha_property.php:17
+#: single-basha_property.php:25
+#: taxonomy-basha_area.php:16
+msgid "Home"
+msgstr ""
+
+#: front-page.php:90
+msgid "Just listed"
+msgstr ""
+
+#: functions.php:33
+msgid "Legal menu"
+msgstr ""
+
+#: search.php:47
+msgid "Looking for a property rather than a note? Use the property filters instead — they search price and size, which the normal search does not."
+msgstr ""
+
+#: header.php:37
+msgid "Menu"
+msgstr ""
+
+#: front-page.php:103
+msgid "Money"
+msgstr ""
+
+#: front-page.php:89
+msgid "Newest"
+msgstr ""
+
+#: inc/template-tags.php:117
+msgid "Next"
+msgstr ""
+
+#: single-basha_property.php:74
+msgid "No photo supplied for this demo listing"
+msgstr ""
+
+#: single-basha_property.php:75
+msgid "No photo — demo listing"
+msgstr ""
+
+#: template-parts/content-none.php:12
+msgid "No properties match. Try clearing the price range, or pick a different area — the filters are strict on purpose."
+msgstr ""
+
+#: front-page.php:128
+#: index.php:27
+msgid "Notes"
+msgstr ""
+
+#: template-parts/content-none.php:10
+msgid "Nothing here"
+msgstr ""
+
+#: inc/customizer.php:72
+msgid "Notice above the listings"
+msgstr ""
+
+#: inc/customizer.php:62
+msgid "Office address"
+msgstr ""
+
+#: inc/customizer.php:56
+msgid "Office phone"
+msgstr ""
+
+#: front-page.php:108
+msgid "Open the calculator"
+msgstr ""
+
+#: search.php:48
+msgid "Open the listings"
+msgstr ""
+
+#: inc/customizer.php:67
+msgid "Opening hours"
+msgstr ""
+
+#: inc/template-tags.php:116
+msgid "Previous"
+msgstr ""
+
+#: functions.php:31
+msgid "Primary menu"
+msgstr ""
+
+#: header.php:40
+msgid "Primary navigation"
+msgstr ""
+
+#: archive-basha_property.php:19
+#: archive-basha_property.php:22
+#: single-basha_property.php:27
+#: taxonomy-basha_area.php:18
+#: inc/template-tags.php:47
+msgid "Properties"
+msgstr ""
+
+#: 404.php:16
+msgid "Properties get sold and links get old. The archive is current, and the filters will get you back to something real."
+msgstr ""
+
+#: inc/template-tags.php:24
+msgid "Properties in Chattogram (demo)"
+msgstr ""
+
+#: inc/template-tags.php:118
+msgid "Properties navigation"
+msgstr ""
+
+#: taxonomy-basha_type.php:13
+msgid "Property type"
+msgstr ""
+
+#: single-basha_property.php:94
+msgid "Purpose"
+msgstr ""
+
+#: front-page.php:105
+msgid "Put the price into the rough instalment calculator and see what the next fifteen years looks like. It is arithmetic, not financial advice."
+msgstr ""
+
+#: template-parts/content-card.php:14
+msgid "Read"
+msgstr ""
+
+#: single-basha_property.php:93
+msgid "Reference"
+msgstr ""
+
+#: 404.php:21
+msgid "Rentals"
+msgstr ""
+
+#: index.php:19
+msgid "Results for “%s”"
+msgstr ""
+
+#: footer.php:20
+#: header.php:25
+#: inc/customizer.php:68
+msgid "Sat–Thu, 10:00 am – 7:00 pm"
+msgstr ""
+
+#: comments.php:41
+msgid "Say something"
+msgstr ""
+
+#: search.php:15
+#: searchform.php:15
+msgid "Search"
+msgstr ""
+
+#: inc/block-patterns.php:29
+msgid "Search and filtered grid"
+msgstr ""
+
+#: searchform.php:11
+msgid "Search notes"
+msgstr ""
+
+#: searchform.php:14
+msgid "Search notes…"
+msgstr ""
+
+#: header.php:46
+msgid "See all properties"
+msgstr ""
+
+#: template-parts/content-none.php:15
+msgid "See every property"
+msgstr ""
+
+#: template-parts/cta.php:8
+msgid "Sell or let your property?"
+msgstr ""
+
+#: single-basha_property.php:100
+msgid "Service / month"
+msgstr ""
+
+#: functions.php:51
+msgid "Shown next to notes and search results."
+msgstr ""
+
+#: functions.php:49
+#: sidebar.php:13
+msgid "Sidebar"
+msgstr ""
+
+#: single-basha_property.php:97
+msgid "Size"
+msgstr ""
+
+#: header.php:21
+msgid "Skip to content"
+msgstr ""
+
+#: footer.php:42
+msgid "Talk to us"
+msgstr ""
+
+#: 404.php:14
+msgid "That listing has moved on"
+msgstr ""
+
+#: template-parts/cta.php:9
+msgid "The demo agency takes listings in six areas of Chattogram. In a real project this is where the valuation form would go."
+msgstr ""
+
+#: single-basha_property.php:88
+msgid "The facts"
+msgstr ""
+
+#: inc/block-patterns.php:30
+msgid "The filter form above a nine-property grid."
+msgstr ""
+
+#: inc/block-patterns.php:50
+msgid "The instalment calculator with a note about its limits."
+msgstr ""
+
+#: front-page.php:58
+msgid "Where do you want to live?"
+msgstr ""
+
+#: archive-basha_property.php:52
+msgid "You are sorting sale prices and monthly rents in one list. Pick "For sale" or "For rent" to compare like with like."
+msgstr ""
+
+#: functions.php:135
+msgid "the Basha Core plugin is not active, so there are no properties, no search form and no viewing requests. The pages still render."
+msgstr ""
+
+#: footer.php:56
+msgid "© %1$s %2$s — demo content"
+msgstr ""
+
+#: single-basha_property.php:58
+msgid "৳%s per sq ft"
+msgstr ""

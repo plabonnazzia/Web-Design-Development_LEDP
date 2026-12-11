@@ -1,0 +1,358 @@
+/* =========================================================
+   Day 12 capstone - responsive landing page
+   Mobile-first. Breakpoints: 600px, 900px.
+   Palette: navy #1a365d / blue #2b6cb0 / gold #ffd166 + neutrals
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #1a365d;
+  --blue: #2b6cb0;
+  --blue-dark: #1a4a7a;
+  --gold: #ffd166;
+  --ink: #1b1b1b;
+  --muted: #4a5568;
+  --line: #d7dde5;
+  --bg: #f7fafc;
+  --card: #ffffff;
+}
+
+body {
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 0;
+  background: var(--bg);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a:focus-visible,
+.nav-toggle-input:focus-visible + .nav-toggle {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* ============ HEADER ============ */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--navy);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.dot { color: var(--blue); }
+
+/* CSS-only hamburger (Day 11 pattern) */
+.nav-toggle-input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.bar {
+  width: 22px;
+  height: 3px;
+  background: var(--navy);
+  border-radius: 2px;
+}
+
+.site-nav {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 0 4px;
+}
+
+.site-nav a {
+  color: var(--navy);
+  text-decoration: none;
+  padding: 9px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.site-nav a:hover {
+  background: #e6edff;
+}
+
+.nav-cta {
+  background: var(--blue);
+  color: #fff !important;
+}
+
+.nav-cta:hover {
+  background: var(--blue-dark) !important;
+}
+
+.nav-toggle-input:checked ~ .site-nav {
+  display: flex;
+}
+
+/* ============ HERO (gradient, no image needed) ============ */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 70%, #3b82c4 100%);
+  color: #fff;
+  padding: 56px 16px;
+}
+
+.hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+  color: var(--gold);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.hero h1 {
+  font-size: 1.8rem;
+  line-height: 1.2;
+  margin: 0 0 12px;
+  max-width: 18ch;
+}
+
+.hero-lead {
+  font-size: 1.05rem;
+  max-width: 55ch;
+  color: #dbe7f5;
+  margin: 0 0 20px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+}
+
+/* ============ BUTTONS ============ */
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--gold);
+  color: #1b1b1b;
+}
+
+.btn-primary:hover {
+  background: #ffca4a;
+}
+
+.btn-ghost {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ============ SECTIONS ============ */
+.section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+.section-alt {
+  max-width: none;
+  background: #eef3fa;
+}
+
+.section-alt > * {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section h2 {
+  color: var(--navy);
+  font-size: 1.5rem;
+  margin-top: 0;
+}
+
+.fine-print {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ============ FEATURE CARDS (Day 10 auto-fit grid) ============ */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 1px 3px rgba(26, 54, 93, 0.08);
+}
+
+.card-icon {
+  font-size: 1.6rem;
+}
+
+.card h3 {
+  margin: 8px 0 6px;
+  color: var(--navy);
+  font-size: 1.05rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* ============ TRACK LIST (pseudo-element markers) ============ */
+.track-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 8px;
+}
+
+.track-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--blue);
+  border-radius: 8px;
+  padding: 14px 16px 14px 40px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.track-list li::before {
+  content: "\25B6";
+  position: absolute;
+  left: 14px;
+  color: var(--blue);
+  font-size: 0.8rem;
+  top: 17px;
+}
+
+/* ============ QUOTES ============ */
+.quote-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.quote-card {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+
+.quote-card p {
+  margin-top: 0;
+  font-style: italic;
+}
+
+.quote-card footer {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* ============ FOOTER ============ */
+.site-footer {
+  background: var(--navy);
+  color: #dbe7f5;
+  padding: 20px 16px;
+}
+
+.site-footer p {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-size: 0.9rem;
+}
+
+/* =========================================================
+   BREAKPOINT 1 — 600px: two-up grids
+   ========================================================= */
+@media (min-width: 600px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .quote-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+}
+
+/* =========================================================
+   BREAKPOINT 2 — 900px: inline nav + four-up cards
+   ========================================================= */
+@media (min-width: 900px) {
+  .nav-toggle,
+  .nav-toggle-input {
+    display: none;
+  }
+
+  .site-nav {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    gap: 4px;
+    padding: 0;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+}

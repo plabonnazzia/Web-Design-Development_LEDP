@@ -1,0 +1,207 @@
+/* =========================================================
+   Day 09 - display, positioning, float, sizing, opacity
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #1b1b1b;
+  margin: 0 auto;
+  max-width: 860px;
+  padding: 16px 16px 80px;    /* bottom padding clears the fixed badge */
+}
+
+h2 {
+  color: #0b3d91;
+  margin-top: 1.8em;
+  border-bottom: 1px solid #e3e8ef;
+  padding-bottom: 4px;
+}
+
+/* ---------- Shared cell ---------- */
+.cell {
+  border: 2px solid #2b6cb0;
+  background: #ebf8ff;
+  padding: 6px 10px;
+  margin: 4px 0;
+}
+
+/* ---------- display ---------- */
+.block {
+  display: block;
+}
+
+.inline {
+  display: inline;
+  width: 200px;               /* ignored by inline elements */
+  height: 60px;               /* ignored too — demo of the rule */
+}
+
+.inline-block {
+  display: inline-block;
+  width: 180px;               /* works: inline-block respects dimensions */
+}
+
+.none-demo {
+  display: none;              /* no box at all */
+}
+
+.visibility-demo {
+  visibility: hidden;         /* box keeps its space, nothing painted */
+  background: #fff5db;
+  border-color: #b7791f;
+}
+
+/* ---------- position: relative parent + absolute child ---------- */
+.position-parent {
+  position: relative;         /* containing block for .badge-abs */
+  border: 2px dashed #805ad5;
+  background: #faf5ff;
+  padding: 14px 90px 14px 14px;
+  margin: 10px 0;
+}
+
+.badge-abs {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #dd6b20;
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 4px 8px;
+}
+
+/* ---------- position: relative with offsets ---------- */
+.relative-demo {
+  position: relative;
+  background: #f0fff4;
+  border: 2px solid #38a169;
+  padding: 14px;
+}
+
+.badge-rel {
+  position: relative;
+  top: 10px;
+  left: 10px;
+  background: #38a169;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+/* ---------- position: fixed (viewport anchored) ---------- */
+.fixed-demo {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  background: #2b6cb0;
+  color: #fff;
+  font-size: 0.8rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  z-index: 100;
+}
+
+/* ---------- position: sticky ---------- */
+.sticky-demo {
+  border: 2px solid #cbd5e0;
+  background: #f7fafc;
+}
+
+.sticky-head {
+  position: sticky;
+  top: 0;
+  background: #2d3748;
+  color: #fff;
+  padding: 8px 12px;
+  font-weight: 600;
+}
+
+.sticky-demo p {
+  margin: 10px 12px;
+}
+
+/* ---------- float ---------- */
+.float-box {
+  float: left;
+  width: 140px;
+  height: 70px;
+  background: #90cdf4;
+  border: 2px solid #2b6cb0;
+  margin: 0 12px 8px 0;
+  padding: 8px;
+}
+
+.float-box.second {
+  float: right;
+  background: #9ae6b4;
+  border-color: #2f855a;
+  margin: 0 0 8px 12px;
+}
+
+.float-text {
+  background: #fffaf0;
+}
+
+/* Stops the following content from wrapping into the floats */
+.clear-both {
+  clear: both;
+}
+
+/* ---------- sizing ---------- */
+.size-pct {
+  width: 60%;
+  background: #e9d8fd;
+  border: 2px solid #805ad5;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.size-vw {
+  width: 90vw;
+  background: #feebc8;
+  border: 2px solid #dd6b20;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+.size-max {
+  width: 100%;
+  max-width: 420px;           /* cap the stretch */
+  background: #c6f6d5;
+  border: 2px solid #2f855a;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+/* ---------- opacity ---------- */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.op {
+  flex: 1 1 180px;
+  background: #2b6cb0;
+  color: #fff;
+  padding: 18px 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.op2 { opacity: 0.5; }
+.op3 { opacity: 0.15; }
+
+.note {
+  color: #555;
+  font-size: 0.95rem;
+}

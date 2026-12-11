@@ -1,0 +1,58 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Project 02 \u2014 Swad \u2014 restaurant",
+    "description": "A menu of dishes with price, spice and availability, a reservation form that checks covers against capacity, and an admin day view. Generated with the placeholder owner PUBLISH-ME: run tools/make-blueprints.py --owner <you> --repo <repo> after publishing, and after a release has built dist/*.zip.",
+    "author": "WordPress Web Design 50 Days",
+    "categories": [
+      "wordpress",
+      "course"
+    ]
+  },
+  "landingPage": "/menu/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "6.7"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "installPlugin",
+      "pluginZipFile": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/dist/swad-core.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeZipFile": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/dist/swad.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/projects/02-restaurant/demo-content/swad-demo.xml"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire_once '/wordpress/wp-load.php';\nrequire_once ABSPATH . 'wp-admin/includes/plugin.php';\nif ( ! is_plugin_active( 'swad-core/swad-core.php' ) && file_exists( WP_PLUGIN_DIR . '/swad-core/swad-core.php' ) ) {\n    activate_plugin( 'swad-core/swad-core.php' );\n}\nswitch_theme( 'swad' );\nupdate_option( 'permalink_structure', '/%postname%/' );\nupdate_option( 'show_on_front', 'page' );\nforeach ( array( 'home', 'find-work', 'properties', 'menu' ) as $slug ) {\n    $page = get_page_by_path( $slug );\n    if ( $page ) {\n        update_option( 'page_on_front', (int) $page->ID );\n        break;\n    }\n}\nflush_rewrite_rules( true );\n"
+    }
+  ]
+}

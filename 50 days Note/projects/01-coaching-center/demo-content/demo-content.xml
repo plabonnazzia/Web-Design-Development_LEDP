@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Shikkha Coaching (demo) — WXR 1.2 demo content for project 01.
+
+  Import:  Tools → Import → WordPress → upload this file.
+  Requires: the "shikkha" theme AND the "shikkha-core" plugin to be active first.
+
+  ALL CONTENT IS FICTIONAL DEMO DATA:
+    - institution, teachers, fees, phone numbers (01XXXXXXXXX), emails (@example.com)
+    - no real client, no real testimonials, no real metrics
+  No users, no widgets and no theme options are included on purpose (see
+  day-39 content-plan.md §6).
+-->
+<rss version="2.0"
+     xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:wp="http://wordpress.org/export/1.2/">
+
+  <channel>
+    <title>Shikkha Coaching (demo)</title>
+    <link>http://localhost:8080</link>
+    <description>Demo coaching centre built as a course project.</description>
+    <pubDate>Wed, 10 Dec 2026 09:00:00 +0000</pubDate>
+    <language>en-US</language>
+    <wp:wxr_version>1.2</wp:wxr_version>
+    <wp:base_site_url>http://localhost:8080</wp:base_site_url>
+    <wp:base_blog_url>http://localhost:8080</wp:base_blog_url>
+
+    <wp:author>
+      <wp:author_id>1</wp:author_id>
+      <wp:author_login><![CDATA[admin]]></wp:author_login>
+      <wp:author_email><![CDATA[demo@example.com]]></wp:author_email>
+      <wp:author_display_name><![CDATA[Demo Admin]]></wp:author_display_name>
+    </wp:author>
+
+    <wp:category>
+      <wp:term_id>1</wp:term_id>
+      <wp:category_nicename><![CDATA[news]]></wp:category_nicename>
+      <wp:category_parent><![CDATA[]]></wp:category_parent>
+      <wp:cat_name><![CDATA[News]]></wp:cat_name>
+    </wp:category>
+
+    <wp:term>
+      <wp:term_id>2</wp:term_id>
+      <wp:term_taxonomy><![CDATA[shikkha_course_category]]></wp:term_taxonomy>
+      <wp:term_slug><![CDATA[beginner]]></wp:term_slug>
+      <wp:term_name><![CDATA[Beginner]]></wp:term_name>
+    </wp:term>
+    <wp:term>
+      <wp:term_id>3</wp:term_id>
+      <wp:term_taxonomy><![CDATA[shikkha_course_category]]></wp:term_taxonomy>
+      <wp:term_slug><![CDATA[intermediate]]></wp:term_slug>
+      <wp:term_name><![CDATA[Intermediate]]></wp:term_name>
+    </wp:term>
+
+    <!-- ============================ PAGES ============================ -->
+    <item>
+      <title>Home</title>
+      <link>http://localhost:8080/</link>
+      <pubDate>Wed, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?page_id=2</guid>
+      <description></description>
+      <content:encoded><![CDATA[]]></content:encoded>
+      <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+      <wp:post_id>2</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+      <wp:post_name><![CDATA[home]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_parent>0</wp:post_parent>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_type><![CDATA[page]]></wp:post_type>
+      <wp:postmeta>
+        <wp:meta_key><![CDATA[_wp_page_template]]></wp:meta_key>
+        <wp:meta_value><![CDATA[default]]></wp:meta_value>
+      </wp:postmeta>
+    </item>
+
+    <item>
+      <title>About</title>
+      <link>http://localhost:8080/about/</link>
+      <pubDate>Wed, 10 Dec 2026 09:05:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?page_id=3</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>This is a <strong>demo</strong> coaching centre created as a course project. No real institution is represented, no real courses are offered and every fee, name and phone number on this site is fictional.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">What the project demonstrates</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Custom post types for courses, teachers and notices</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A custom database table for admission applications</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>Three shortcodes: the admission form, the result checker and the notice board</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li>A bilingual theme with a dark-mode toggle that does not flash</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[About the demo coaching centre.]]></excerpt:encoded>
+      <wp:post_id>3</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 09:05:00]]></wp:post_date>
+      <wp:post_name><![CDATA[about]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_parent>0</wp:post_parent>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_type><![CDATA[page]]></wp:post_type>
+    </item>
+
+    <item>
+      <title>Contact</title>
+      <link>http://localhost:8080/contact/</link>
+      <pubDate>Wed, 10 Dec 2026 09:10:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?page_id=4</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Dummy contact details: Demo Plaza, Agrabad, Chattogram. Phone <code>01XXXXXXXXX</code>, email <code>demo@example.com</code>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Use the form on the home page to submit a demo application — it is stored in the site's own database and nothing is emailed.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Dummy contact information.]]></excerpt:encoded>
+      <wp:post_id>4</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 09:10:00]]></wp:post_date>
+      <wp:post_name><![CDATA[contact]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_parent>0</wp:post_parent>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_type><![CDATA[page]]></wp:post_type>
+    </item>
+
+    <item>
+      <title>Admission</title>
+      <link>http://localhost:8080/admission/</link>
+      <pubDate>Wed, 10 Dec 2026 09:15:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?page_id=5</guid>
+      <content:encoded><![CDATA[<!-- wp:shortcode -->
+[shikkha_admission title="Apply for the 2026 batch (demo)"]
+<!-- /wp:shortcode -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Already applied?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:shortcode -->
+[shikkha_result]
+<!-- /wp:shortcode -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Demo admission form and result checker.]]></excerpt:encoded>
+      <wp:post_id>5</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 09:15:00]]></wp:post_date>
+      <wp:post_name><![CDATA[admission]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_parent>0</wp:post_parent>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_type><![CDATA[page]]></wp:post_type>
+    </item>
+
+    <!-- ============================ POSTS ============================ -->
+    <item>
+      <title>Why our notices are not blog posts</title>
+      <link>http://localhost:8080/why-notices-are-not-posts/</link>
+      <pubDate>Wed, 10 Dec 2026 09:20:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?p=10</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A notice has a date, can be pinned, and should not appear in the blog feed. That is a different shape of content from a post, so this site uses the <code>shikkha_notice</code> custom post type.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Everything in this post is demo text for the course portfolio.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[A short demo post explaining the notice post type.]]></excerpt:encoded>
+      <wp:post_id>10</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 09:20:00]]></wp:post_date>
+      <wp:post_name><![CDATA[why-notices-are-not-posts]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_parent>0</wp:post_parent>
+      <wp:menu_order>0</wp:menu_order>
+      <wp:post_type><![CDATA[post]]></wp:post_type>
+      <category domain="category" nicename="news"><![CDATA[News]]></category>
+    </item>
+
+    <!-- ============================ COURSES ============================ -->
+    <item>
+      <title>Web Design Professional</title>
+      <link>http://localhost:8080/courses/web-design-professional/</link>
+      <pubDate>Wed, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_course&#038;p=20</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Demo course entry: HTML, CSS, Bootstrap, JavaScript and WordPress across fifty days. This course does not exist — it is filler content for the portfolio layout.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[HTML, CSS, Bootstrap, JavaScript and WordPress (demo).]]></excerpt:encoded>
+      <wp:post_id>20</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 08:00:00]]></wp:post_date>
+      <wp:post_name><![CDATA[web-design-professional]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_course]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_fee]]></wp:meta_key><wp:meta_value><![CDATA[15000]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_duration]]></wp:meta_key><wp:meta_value><![CDATA[50]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_mode]]></wp:meta_key><wp:meta_value><![CDATA[offline]]></wp:meta_value></wp:postmeta>
+      <category domain="shikkha_course_category" nicename="beginner"><![CDATA[Beginner]]></category>
+    </item>
+
+    <item>
+      <title>Graphic Design Basics</title>
+      <link>http://localhost:8080/courses/graphic-design-basics/</link>
+      <pubDate>Wed, 10 Dec 2026 08:05:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_course&#038;p=21</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Demo course entry: layout, colour and typography fundamentals. Fictional course for layout testing only.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Layout, colour and typography fundamentals (demo).]]></excerpt:encoded>
+      <wp:post_id>21</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 08:05:00]]></wp:post_date>
+      <wp:post_name><![CDATA[graphic-design-basics]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_course]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_fee]]></wp:meta_key><wp:meta_value><![CDATA[10000]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_duration]]></wp:meta_key><wp:meta_value><![CDATA[30]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_mode]]></wp:meta_key><wp:meta_value><![CDATA[online]]></wp:meta_value></wp:postmeta>
+      <category domain="shikkha_course_category" nicename="beginner"><![CDATA[Beginner]]></category>
+    </item>
+
+    <item>
+      <title>WordPress Development</title>
+      <link>http://localhost:8080/courses/wordpress-development/</link>
+      <pubDate>Wed, 10 Dec 2026 08:10:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_course&#038;p=22</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Demo course entry: themes, plugins and custom post types. Fictional course for layout testing only.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Themes, plugins and custom post types (demo).]]></excerpt:encoded>
+      <wp:post_id>22</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 08:10:00]]></wp:post_date>
+      <wp:post_name><![CDATA[wordpress-development]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_course]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_fee]]></wp:meta_key><wp:meta_value><![CDATA[12000]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_duration]]></wp:meta_key><wp:meta_value><![CDATA[40]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_mode]]></wp:meta_key><wp:meta_value><![CDATA[hybrid]]></wp:meta_value></wp:postmeta>
+      <category domain="shikkha_course_category" nicename="intermediate"><![CDATA[Intermediate]]></category>
+    </item>
+
+    <!-- ============================ TEACHERS ============================ -->
+    <item>
+      <title>Tanvir Ahmed (demo)</title>
+      <link>http://localhost:8080/teachers/tanvir-ahmed-demo/</link>
+      <pubDate>Wed, 10 Dec 2026 07:00:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_teacher&#038;p=30</guid>
+      <content:encoded><![CDATA[]]></content:encoded>
+      <excerpt:encoded><![CDATA[Fictional teacher profile for the demo site.]]></excerpt:encoded>
+      <wp:post_id>30</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 07:00:00]]></wp:post_date>
+      <wp:post_name><![CDATA[tanvir-ahmed-demo]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_teacher]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_designation]]></wp:meta_key><wp:meta_value><![CDATA[Instructor, Web Technologies]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_sort_order]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+      <title>Sadia Islam (demo)</title>
+      <link>http://localhost:8080/teachers/sadia-islam-demo/</link>
+      <pubDate>Wed, 10 Dec 2026 07:05:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_teacher&#038;p=31</guid>
+      <content:encoded><![CDATA[]]></content:encoded>
+      <excerpt:encoded><![CDATA[Fictional teacher profile for the demo site.]]></excerpt:encoded>
+      <wp:post_id>31</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 07:05:00]]></wp:post_date>
+      <wp:post_name><![CDATA[sadia-islam-demo]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_teacher]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_designation]]></wp:meta_key><wp:meta_value><![CDATA[Instructor, Graphic Design]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_sort_order]]></wp:meta_key><wp:meta_value><![CDATA[2]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+      <title>Rakib Hasan (demo)</title>
+      <link>http://localhost:8080/teachers/rakib-hasan-demo/</link>
+      <pubDate>Wed, 10 Dec 2026 07:10:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_teacher&#038;p=32</guid>
+      <content:encoded><![CDATA[]]></content:encoded>
+      <excerpt:encoded><![CDATA[Fictional teacher profile for the demo site.]]></excerpt:encoded>
+      <wp:post_id>32</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 07:10:00]]></wp:post_date>
+      <wp:post_name><![CDATA[rakib-hasan-demo]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_teacher]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_designation]]></wp:meta_key><wp:meta_value><![CDATA[Instructor, PHP and WordPress]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_sort_order]]></wp:meta_key><wp:meta_value><![CDATA[3]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <!-- ============================ NOTICES ============================ -->
+    <!-- Dates are set relative to the export date. Change _shikkha_notice_date
+         after import if you want the 7-day NEW badge to behave for today. -->
+    <item>
+      <title>Exam schedule published for batch 12 (demo)</title>
+      <link>http://localhost:8080/notices/exam-schedule-batch-12-demo/</link>
+      <pubDate>Wed, 10 Dec 2026 06:00:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_notice&#038;p=40</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Demo notice body. The exam schedule for batch 12 is fictional; this text exists to show the notice layout.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Demo notice.]]></excerpt:encoded>
+      <wp:post_id>40</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 06:00:00]]></wp:post_date>
+      <wp:post_name><![CDATA[exam-schedule-batch-12-demo]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_notice]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_notice_date]]></wp:meta_key><wp:meta_value><![CDATA[2026-12-10]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_pinned]]></wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+      <title>Holiday on 16 December — lab closed (demo)</title>
+      <link>http://localhost:8080/notices/holiday-16-december-demo/</link>
+      <pubDate>Wed, 10 Dec 2026 06:05:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_notice&#038;p=41</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Demo notice body: the lab is closed on a fictional holiday.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Demo notice.]]></excerpt:encoded>
+      <wp:post_id>41</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 06:05:00]]></wp:post_date>
+      <wp:post_name><![CDATA[holiday-16-december-demo]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_notice]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_notice_date]]></wp:meta_key><wp:meta_value><![CDATA[2026-12-07]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_pinned]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+      <title>New graphic design batch starts 1 January (demo)</title>
+      <link>http://localhost:8080/notices/graphic-design-batch-january-demo/</link>
+      <pubDate>Wed, 10 Dec 2026 06:10:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_notice&#038;p=42</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Demo notice body. This notice is older than seven days, so it must render <strong>without</strong> a NEW badge.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Demo notice.]]></excerpt:encoded>
+      <wp:post_id>42</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 06:10:00]]></wp:post_date>
+      <wp:post_name><![CDATA[graphic-design-batch-january-demo]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_notice]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_notice_date]]></wp:meta_key><wp:meta_value><![CDATA[2026-11-10]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_pinned]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    </item>
+
+    <item>
+      <title>Library cards ready for collection (demo)</title>
+      <link>http://localhost:8080/notices/library-cards-demo/</link>
+      <pubDate>Wed, 10 Dec 2026 06:15:00 +0000</pubDate>
+      <dc:creator><![CDATA[admin]]></dc:creator>
+      <guid isPermaLink="false">http://localhost:8080/?post_type=shikkha_notice&#038;p=43</guid>
+      <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Demo notice body. Also older than seven days.</p>
+<!-- /wp:paragraph -->]]></content:encoded>
+      <excerpt:encoded><![CDATA[Demo notice.]]></excerpt:encoded>
+      <wp:post_id>43</wp:post_id>
+      <wp:post_date><![CDATA[2026-12-10 06:15:00]]></wp:post_date>
+      <wp:post_name><![CDATA[library-cards-demo]]></wp:post_name>
+      <wp:status><![CDATA[publish]]></wp:status>
+      <wp:post_type><![CDATA[shikkha_notice]]></wp:post_type>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_notice_date]]></wp:meta_key><wp:meta_value><![CDATA[2026-09-20]]></wp:meta_value></wp:postmeta>
+      <wp:postmeta><wp:meta_key><![CDATA[_shikkha_pinned]]></wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    </item>
+
+  </channel>
+</rss>

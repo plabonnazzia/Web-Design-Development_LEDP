@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!-- Day 03: tables and forms. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 03 - Tables and forms</title>
+  <meta name="description" content="Day 03 exercise: HTML tables and form controls.">
+</head>
+<body>
+
+  <h1>Tables and forms</h1>
+
+  <!-- ===================== TABLE ===================== -->
+  <h2>Weekly class schedule (table)</h2>
+
+  <!-- caption = the accessible title of the table -->
+  <table border="1">
+    <caption>Demo schedule - fictional batch, dummy data</caption>
+    <thead>
+      <tr>
+        <!-- scope tells assistive tech what this header labels -->
+        <th scope="col">Day</th>
+        <th scope="col">Topic</th>
+        <th scope="col">Time</th>
+        <th scope="col">Lab</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">Sunday</th>
+        <td>HTML basics</td>
+        <td>10:00 - 11:30</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <th scope="row">Monday</th>
+        <td>CSS box model</td>
+        <td>10:00 - 11:30</td>
+        <td>Yes</td>
+      </tr>
+      <!-- colspan merges two cells horizontally -->
+      <tr>
+        <th scope="row">Tuesday</th>
+        <td colspan="2">Holiday (merged cell demonstration)</td>
+        <td>-</td>
+      </tr>
+      <tr>
+        <th scope="row">Wednesday</th>
+        <td>Flexbox and grid</td>
+        <td>10:00 - 11:30</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <th scope="row">Thursday</th>
+        <td>Bootstrap 5</td>
+        <td>10:00 - 11:30</td>
+        <td>No</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">Lab sessions this week</td>
+        <td>4</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- ===================== FORM ===================== -->
+  <h2>Admission enquiry form (demo only)</h2>
+  <p>
+    This form does not send anywhere yet &mdash; server-side handling arrives on
+    Day 34. All names and numbers below are dummy data.
+  </p>
+
+  <!-- action="#" keeps the demo on the same page; method="get" shows the query string -->
+  <form action="#" method="get">
+
+    <fieldset>
+      <legend>Student details</legend>
+
+      <!-- label[for] must match the input id: that is the accessible pairing -->
+      <p>
+        <label for="full-name">Full name (required)</label><br>
+        <input type="text" id="full-name" name="full_name"
+               placeholder="e.g. Rahim Uddin" required maxlength="80">
+      </p>
+
+      <p>
+        <label for="email">Email (required)</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="student@example.com" required>
+      </p>
+
+      <p>
+        <label for="phone">Mobile number</label><br>
+        <!-- pattern expects 11 digits starting with 01 - Bangladesh style dummy format -->
+        <input type="tel" id="phone" name="phone"
+               pattern="01[0-9]{9}" title="11 digits, e.g. 01XXXXXXXXX"
+               placeholder="01XXXXXXXXX">
+      </p>
+
+      <p>
+        <label for="age">Age</label><br>
+        <input type="number" id="age" name="age" min="12" max="60" step="1" value="20">
+      </p>
+
+      <p>
+        <label for="apply-date">Preferred start date</label><br>
+        <input type="date" id="apply-date" name="apply_date">
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Course choices</legend>
+
+      <!-- radio: same name = only one can be chosen -->
+      <p>Preferred batch:</p>
+      <p>
+        <input type="radio" id="batch-morning" name="batch" value="morning" checked>
+        <label for="batch-morning">Morning</label>
+      </p>
+      <p>
+        <input type="radio" id="batch-evening" name="batch" value="evening">
+        <label for="batch-evening">Evening</label>
+      </p>
+
+      <!-- checkbox: independent on/off flags -->
+      <p>
+        <input type="checkbox" id="agree" name="agree" value="yes" required>
+        <label for="agree">I agree this is a demo form (required)</label>
+      </p>
+    </fieldset>
+
+    <fieldset>
+      <legend>More</legend>
+
+      <p>
+        <label for="course">Choose a course</label><br>
+        <select id="course" name="course">
+          <optgroup label="Design">
+            <option value="web-design" selected>Web Design Professional</option>
+            <option value="graphic">Graphic Design</option>
+          </optgroup>
+          <optgroup label="Development">
+            <option value="php">PHP Web Application</option>
+            <option value="wordpress">WordPress Development</option>
+          </optgroup>
+        </select>
+      </p>
+
+      <p>
+        <label for="message">Questions or comments</label><br>
+        <textarea id="message" name="message" rows="4" cols="50"
+                  maxlength="500" placeholder="Tell us what you want to learn..."></textarea>
+      </p>
+    </fieldset>
+
+    <p>
+      <button type="submit">Send enquiry</button>
+      <button type="reset">Reset form</button>
+    </p>
+
+  </form>
+
+</body>
+</html>

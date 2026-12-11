@@ -1,0 +1,51 @@
+name: Publish the day pages
+
+# The 50 day folders are plain HTML/CSS/JS, so GitHub Pages can serve them
+# directly. tools/build-pages.py copies the browser-friendly files and writes an
+# index page; the PHP and WordPress days are listed but link to their README,
+# because there is nothing to serve.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'day-*/**'
+      - 'tools/build-pages.py'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate the day folders
+        run: python3 tools/build-pages.py --check
+      - name: Build the static site
+        run: python3 tools/build-pages.py --out _site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

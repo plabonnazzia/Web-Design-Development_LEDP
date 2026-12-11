@@ -1,0 +1,71 @@
+This archive contains two projects in one folder tree:
+
+  bhromon-bd-capstone/            PHP 8.2 + SQLite tour booking site
+  wordpress-web-design-50-days/   the 50-day web design course
+  docker-compose.yml              both of them, in Docker, one command
+  DOCKER.md                       ports, volumes, commands, and what is untested
+
+Nothing here is secret: no config.php, no database, no node_modules, no vendor
+folder, no uploaded files. Both folders are self-contained — each has its own
+README with its own setup steps.
+
+
+RUN EVERYTHING IN DOCKER
+------------------------
+   docker compose up -d --build
+   open http://localhost:8080                  # Bhromon BD
+   open http://localhost:8081                  # WordPress
+   docker compose --profile tools run --rm wp-cli setup     # once, installs WP
+   open http://localhost:8081/wp-admin         # admin / demo1234
+
+   docker compose down        # stop, keep the data
+   docker compose down -v     # stop and delete both databases
+
+The images have never been built where this archive was made (no Docker there).
+The first build is yours. DOCKER.md lists exactly what was and was not tested.
+
+
+PUSH IT TO GITHUB FROM YOUR MACHINE (recommended)
+-------------------------------------------------
+   cd bhromon-bd-50-days
+   git init -b main
+   git add -A
+   git commit -m "Two capstone projects: Bhromon BD and a 50-day web design course"
+   git remote add origin "$REPO_URL"   # paste the SSH URL GitHub shows you
+   git push -u origin main
+
+(If you have not created the repository yet: GitHub → New repository → give it a
+name → do NOT add a README, .gitignore or licence, the project has its own.)
+
+
+UPLOAD THROUGH THE WEBSITE INSTEAD
+----------------------------------
+GitHub's uploader accepts at most 100 files per drop, and this tree has more than
+650. Either upload in several passes, or use the git commands above. The commands
+are less work.
+
+
+WHAT EACH PROJECT NEEDS ON THE SERVER (no Docker)
+-------------------------------------------------
+Bhromon BD (PHP 8.2+, pdo_sqlite, fileinfo, mbstring, web root = public/):
+
+   cd bhromon-bd-capstone
+   cp config.example.php config.php
+   php bin/init-db.php
+   php bin/create-admin.php
+   php -S localhost:8000 -t public        # or Apache/Nginx, see docs/installation.md
+
+The 50-day course is a set of day folders plus WordPress theme and plugin sources;
+its README explains how to run any day and how to build the zips.
+
+GitHub Pages cannot run PHP, so the first project needs a PHP host. GitHub is for
+the code, not the demo.
+
+
+TESTS (first project, no setup needed)
+--------------------------------------
+   cd bhromon-bd-capstone
+   php tests/run.php                       # 30 groups, 415 assertions
+   PHP_BIN=$(command -v php) bash tests/smoke.sh
+
+In Docker:   docker compose --profile tools run --rm bhromon-cli php tests/run.php

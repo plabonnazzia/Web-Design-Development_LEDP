@@ -1,0 +1,309 @@
+/* =========================================================
+   Day 31 - complete template stylesheet
+   Tokens and components per design-spec.md (day 26).
+   Mobile-first rules live in the media queries at the bottom.
+   ========================================================= */
+
+:root {
+  --primary: #0B3D91;
+  --primary-dark: #082C6B;
+  --accent: #F59E0B;
+  --success: #16A34A;
+  --ink: #1A202C;
+  --muted: #4A5568;
+  --line: #E5EAF0;
+  --surface: #FFFFFF;
+  --surface-alt: #F5F7FA;
+  --font-en: "Poppins", system-ui, sans-serif;
+  --font-bn: "Hind Siliguri", "Poppins", system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: var(--font-en);
+  color: var(--ink);
+}
+
+[id] { scroll-margin-top: 84px; }
+
+/* ---------- Skip link (hidden until focused) ---------- */
+.skip-link {
+  position: absolute;
+  top: -48px;
+  left: 12px;
+  z-index: 2000;
+  background: var(--accent);
+  color: var(--ink);
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--primary);
+  min-height: 72px;
+}
+
+.site-header .brand-name { font-size: 1.1rem; }
+
+.site-header .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link:focus { color: #fff; }
+
+.site-header .nav-link.active { color: var(--accent); }
+
+.site-header .nav-link:focus-visible,
+.site-header .navbar-brand:focus-visible,
+.site-header .btn:focus-visible,
+.hero a:focus-visible,
+.cta-band a:focus-visible,
+.site-footer a:focus-visible,
+.skip-link:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(135deg, #0B3D91 0%, #1D4ED8 100%);
+  color: #fff;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  padding: 64px 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-size: clamp(1.875rem, 4vw, 2.75rem);
+  margin-bottom: 1rem;
+}
+
+.hero .lead { color: #dbe7f5; max-width: 65ch; }
+
+.hero-bn {
+  font-family: var(--font-bn);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: #eaf2ff;
+  max-width: 58ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.hero .btn-warning,
+.cta-band .btn-warning {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.hero .btn-warning:hover,
+.cta-band .btn-warning:hover {
+  background: #d97706;
+  border-color: #d97706;
+  color: var(--ink);
+}
+
+.hero-img { display: block; width: 100%; height: auto; }
+
+/* ---------- Sections ---------- */
+.section { padding: 64px 0; }
+.section-alt { background: var(--surface-alt); }
+.section h2 { color: var(--primary); margin-bottom: 1.5rem; }
+
+.meta { color: var(--muted); font-size: 0.875rem; margin-bottom: 0.5rem; }
+.muted { color: var(--muted); }
+
+/* ---------- Notices ---------- */
+.notice-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.notice-item {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.notice-item:last-child { border-bottom: 0; }
+.notice-item:hover { background: var(--surface-alt); }
+
+.notice-date {
+  flex: 0 0 56px;
+  height: 56px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.notice-date b { font-size: 1.1rem; }
+.notice-date span { font-size: 0.7rem; text-transform: uppercase; }
+
+.notice-body a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.notice-body a:hover { text-decoration: underline; }
+
+.badge-new {
+  display: inline-block;
+  background: var(--success);
+  color: #fff;
+  border-radius: 999px;
+  padding: 2px 10px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+/* ---------- Sidebar cards ---------- */
+.sidebar-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(16, 35, 63, 0.08);
+}
+
+.sidebar-card h2 { margin-top: 0; color: var(--primary); }
+.sidebar-card a { color: var(--primary); }
+
+.info-list { list-style: none; padding: 0; margin: 0 0 10px; }
+
+.info-list li {
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--line);
+  font-size: 0.95rem;
+}
+
+.info-list li:last-child { border-bottom: 0; }
+
+/* ---------- Cards (courses + teachers) ---------- */
+.course-card,
+.teacher-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(16, 35, 63, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course-card:hover,
+.teacher-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(16, 35, 63, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .course-card,
+  .teacher-card { transition: none; }
+  .course-card:hover,
+  .teacher-card:hover { transform: none; }
+}
+
+.course-card .card-img-top { border-radius: 12px 12px 0 0; object-fit: cover; }
+
+/* ---------- CTA band ---------- */
+.cta-band { background: var(--primary); }
+.cta-band h2 { color: #fff; }
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--primary-dark);
+  color: #E2E8F0;
+  padding: 48px 0 24px;
+}
+
+.site-footer h2 { color: #fff; }
+.footer-links li { margin-bottom: 8px; }
+
+.footer-links a,
+.footer-contact a {
+  color: #E2E8F0;
+  text-decoration: none;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.footer-contact { font-style: normal; }
+
+/* ---------- Form focus ---------- */
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(245, 158, 11, 0.35);
+}
+
+/* =========================================================
+   Responsive (spec §1 breakpoints; smallest first)
+   ========================================================= */
+
+/* Phones <576px */
+@media (max-width: 575.98px) {
+  .hero { min-height: 0; padding: 48px 0; }
+  .hero-actions .btn { width: 100%; }
+  .section { padding: 32px 0; }
+}
+
+/* Tablets portrait <768px */
+@media (max-width: 767.98px) {
+  .section { padding: 40px 0; }
+}
+
+/* Laptop <992px: nav is still collapsed; grids at md sizes */
+@media (max-width: 991.98px) {
+  .site-header .btn-warning { margin-top: 0.5rem; }
+}
+
+/* Wide screens */
+@media (min-width: 1400px) {
+  .hero h1 { font-size: 2.75rem; }
+}

@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Fictional portfolio projects, pages and two posts for project 03.
+-->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Folio demo content</title>
+	<link>http://example.test</link>
+	<description>Fictional portfolio projects, pages and two posts for project 03.</description>
+	<pubDate>Thu, 10 Dec 2026 11:08:08 +0000</pubDate>
+	<language>en-GB</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://example.test</wp:base_site_url>
+	<wp:base_blog_url>http://example.test</wp:base_blog_url>
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[admin]]></wp:author_login>
+		<wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Demo Admin]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[]]></wp:author_last_name>
+	</wp:author>
+	<wp:term>
+		<wp:term_id>15</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>accessibility</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Accessibility</wp:term_name>
+		<wp:term_description><![CDATA[Keyboard paths, contrast and screen-reader output.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>78</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>branding</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Branding</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>13</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>css</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>CSS</wp:term_name>
+		<wp:term_description><![CDATA[Layout, design tokens and responsive work.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>77</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>front-end</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Front-end</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>14</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>javascript</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>JavaScript</wp:term_name>
+		<wp:term_description><![CDATA[Progressive enhancement, no jQuery where avoidable.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>16</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>performance</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Performance</wp:term_name>
+		<wp:term_description><![CDATA[Query counts, asset weight and Core Web Vitals.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>12</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>php</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>PHP</wp:term_name>
+		<wp:term_description><![CDATA[Server-side code, hooks and the database layer.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>76</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>web-design</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Web design</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>11</wp:term_id>
+		<wp:term_taxonomy>folio_skill</wp:term_taxonomy>
+		<wp:term_slug>wordpress</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>WordPress</wp:term_name>
+		<wp:term_description><![CDATA[Themes, plugins and custom post types.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>69</wp:term_id>
+		<wp:term_taxonomy>category</wp:term_taxonomy>
+		<wp:term_slug>news</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>News</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>1</wp:term_id>
+		<wp:term_taxonomy>category</wp:term_taxonomy>
+		<wp:term_slug>uncategorized</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Uncategorized</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<item>
+		<title><![CDATA[Chattogram Coffee Roasters]]></title>
+		<link>http://127.0.0.1:8899/work/chattogram-coffee-roasters/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=525</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>A four-page site for a roastery that sells to cafés: wholesale price list, roast calendar, and a subscription form that emails the owner.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Built over six weeks: a short discovery call, two rounds of design, one round of changes, and a handover session recorded on video so the client is not dependent on me for every edit.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A four-page site for a roastery that sells to cafés: wholesale price list, roast calendar, and a subscription form that emails the owner.]]></excerpt:encoded>
+		<wp:post_id>525</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[chattogram-coffee-roasters]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[folio_project]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="folio_skill" nicename="web-design"><![CDATA[Web design]]></category>
+		<category domain="folio_skill" nicename="wordpress"><![CDATA[WordPress]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_client]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Chattogram Coffee Roasters]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_role]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Design and build]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/coffee]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Karnafuli Shipping]]></title>
+		<link>http://127.0.0.1:8899/work/karnafuli-shipping/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=526</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Custom post type for vessels and a sailing schedule that a non-technical clerk can update. 40% of the old site was a PDF nobody could open on a phone.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Built over six weeks: a short discovery call, two rounds of design, one round of changes, and a handover session recorded on video so the client is not dependent on me for every edit.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Custom post type for vessels and a sailing schedule that a non-technical clerk can update. 40% of the old site was a PDF nobody could open on a phone.]]></excerpt:encoded>
+		<wp:post_id>526</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[karnafuli-shipping]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[folio_project]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="folio_skill" nicename="front-end"><![CDATA[Front-end]]></category>
+		<category domain="folio_skill" nicename="wordpress"><![CDATA[WordPress]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_client]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Karnafuli Shipping Ltd]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_role]]></wp:meta_key>
+			<wp:meta_value><![CDATA[WordPress build]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2026]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/shipping]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Shonar Tori]]></title>
+		<link>http://127.0.0.1:8899/work/shonar-tori/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=527</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Logo, packaging labels and a five-page site for a small jam producer in Rangamati. Twelve jars a day, so the site had to work on one hand-me-down laptop.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Built over six weeks: a short discovery call, two rounds of design, one round of changes, and a handover session recorded on video so the client is not dependent on me for every edit.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Logo, packaging labels and a five-page site for a small jam producer in Rangamati. Twelve jars a day, so the site had to work on one hand-me-down laptop.]]></excerpt:encoded>
+		<wp:post_id>527</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[shonar-tori]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[folio_project]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="folio_skill" nicename="branding"><![CDATA[Branding]]></category>
+		<category domain="folio_skill" nicename="web-design"><![CDATA[Web design]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_client]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Shonar Tori]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_role]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Identity and site]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2025]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/shonar]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Bhatiary Diagnostic]]></title>
+		<link>http://127.0.0.1:8899/work/bhatiary-diagnostic/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=528</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Appointment requests land in the dashboard instead of an inbox, with a duplicate-phone check so the same person does not get called twice.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Built over six weeks: a short discovery call, two rounds of design, one round of changes, and a handover session recorded on video so the client is not dependent on me for every edit.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Appointment requests land in the dashboard instead of an inbox, with a duplicate-phone check so the same person does not get called twice.]]></excerpt:encoded>
+		<wp:post_id>528</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[bhatiary-diagnostic]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[folio_project]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="folio_skill" nicename="wordpress"><![CDATA[WordPress]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_client]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Bhatiary Diagnostic Centre]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_role]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Plugin and theme]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2025]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/diagnostic]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Pahartali School]]></title>
+		<link>http://127.0.0.1:8899/work/pahartali-school/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=529</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Re-skinned an old site without a CMS migration: static pages, one registration form, and a photo gallery the office staff maintain from Google Drive.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Built over six weeks: a short discovery call, two rounds of design, one round of changes, and a handover session recorded on video so the client is not dependent on me for every edit.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Re-skinned an old site without a CMS migration: static pages, one registration form, and a photo gallery the office staff maintain from Google Drive.]]></excerpt:encoded>
+		<wp:post_id>529</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[pahartali-school]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[folio_project]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="folio_skill" nicename="branding"><![CDATA[Branding]]></category>
+		<category domain="folio_skill" nicename="front-end"><![CDATA[Front-end]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_client]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Pahartali Model School]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_role]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Re-skin and forms]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2024]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/school]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Fishing Co-op Ledger]]></title>
+		<link>http://127.0.0.1:8899/work/fishing-co-op-ledger/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=530</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>A single-page ledger that runs offline on a laptop and exports a CSV. No server, no logins, no monthly bill.</p><!-- /wp:paragraph -->
+<!-- wp:paragraph --><p>Built over six weeks: a short discovery call, two rounds of design, one round of changes, and a handover session recorded on video so the client is not dependent on me for every edit.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A single-page ledger that runs offline on a laptop and exports a CSV. No server, no logins, no monthly bill.]]></excerpt:encoded>
+		<wp:post_id>530</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[fishing-co-op-ledger]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type><![CDATA[folio_project]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="folio_skill" nicename="front-end"><![CDATA[Front-end]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_client]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Kattoli Fishing Co-op]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_role]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Small tool]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_year]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2024]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_url]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_folio_featured]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Home]]></title>
+		<link>http://127.0.0.1:8899/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=531</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>I design and build small sites — the kind that one person can maintain after the invoice is paid.</p><!-- /wp:paragraph -->
+[folio_grid count="6" columns="3"]
+[folio_skills]]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>531</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[About]]></title>
+		<link>http://127.0.0.1:8899/about/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=532</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Nine years of building sites in Chattogram, most of them for businesses with fewer than twenty staff. I work alone, I answer email, and I quote in writing before anything starts.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>What I do not do: ongoing social media management, logo-only jobs, or anything with a deadline shorter than a week.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>532</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[Contact]]></title>
+		<link>http://127.0.0.1:8899/contact/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=533</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Tell me what the site has to do, who updates it, and roughly when you need it. If I cannot take the job I will say so and name someone who can.</p><!-- /wp:paragraph -->
+[folio_contact]]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>533</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[contact]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[Why I quote in writing]]></title>
+		<link>http://127.0.0.1:8899/why-i-quote-in-writing/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=534</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Every project I take starts with a one-page quote that lists what is included, what is not, what I need from the client, and what happens if the scope changes. It takes twenty minutes to write. It has saved four arguments and one friendship.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>The interesting part is the exclusion list. "Content entry is not included" is not a trick to charge more later; it is a statement that I am slow at it and the client is fast, so the money is better spent elsewhere.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A verbal quote is a polite fiction. The written one takes twenty minutes and saves the argument in month two.]]></excerpt:encoded>
+		<wp:post_id>534</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[why-i-quote-in-writing]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+	</item>
+		<item>
+		<title><![CDATA[What a handover actually means]]></title>
+		<link>http://127.0.0.1:8899/what-a-handover-actually-means/</link>
+		<pubDate>Thu, 10 Dec 2026 11:08:02 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=535</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>The test of a handover is simple: can the client change a price without calling me? If the answer is no, the job is not finished, however good the site looks.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>So the last deliverable is a fifteen-minute recording of them doing it, with their own mouse, in their own browser. It is uncomfortable to watch and it works.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A login and a PDF are not a handover. A recorded screen share of the client doing the task themselves is.]]></excerpt:encoded>
+		<wp:post_id>535</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:08:02]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:08:02]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:08:02]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[what-a-handover-actually-means]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+	</item>
+	</channel>
+</rss>

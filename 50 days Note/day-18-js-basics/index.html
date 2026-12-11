@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!-- Day 18: JavaScript syntax, variables, data types. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 18 - JS variables and data types</title>
+  <meta name="description" content="Day 18 exercise: JavaScript syntax, variables and data types.">
+  <style>
+    /* Minimal styling — this day is about JavaScript, not CSS */
+    body { font-family: system-ui, "Segoe UI", Arial, sans-serif; line-height: 1.6;
+           max-width: 820px; margin: 0 auto; padding: 16px; color: #1b1b1b; }
+    h2 { color: #0b3d91; border-bottom: 1px solid #e3e8ef; padding-bottom: 4px; }
+    #output { background: #0f172a; color: #d1fae5; padding: 14px; border-radius: 8px;
+              white-space: pre-wrap; font-family: "Cascadia Code", Consolas, monospace;
+              font-size: 0.92rem; min-height: 120px; }
+    .inspector { background: #eef4ff; border: 1px solid #c7d7f5; padding: 14px;
+                 border-radius: 8px; margin: 16px 0; }
+    input[type="text"] { padding: 8px 10px; width: 60%; max-width: 320px; border: 1px solid #94a3b8;
+                        border-radius: 6px; font-size: 1rem; }
+    button { padding: 8px 16px; border: 0; border-radius: 6px; background: #2563eb;
+             color: #fff; font-weight: 600; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    #result { margin-top: 10px; font-weight: 600; }
+    .tag { display: inline-block; background: #1d4ed8; color: #fff; border-radius: 4px;
+           padding: 1px 7px; font-size: 0.8rem; margin-right: 6px; }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript: variables and data types</h1>
+  <p>
+    <span class="tag">script.js</span>
+    Every demo below runs from one external file — the same pattern the
+    WordPress projects will use for their front-end scripts.
+  </p>
+
+  <!-- ============ LIVE OUTPUT ============ -->
+  <h2>On-page output (mirrors the console)</h2>
+  <pre id="output">Loading script.js…</pre>
+
+  <!-- ============ INTERACTIVE INSPECTOR ============ -->
+  <div class="inspector">
+    <h2 style="border:0; margin-top:0; padding-bottom:0;">Type inspector</h2>
+    <p>Enter any value — a word, a number, <code>true</code>, <code>[1,2]</code>…</p>
+    <form id="inspect-form">
+      <label class="visually-hidden" for="inspect-input" style="position:absolute;left:-9999px;">
+        Value to inspect
+      </label>
+      <input type="text" id="inspect-input" name="value" placeholder="e.g. 42" autocomplete="off">
+      <button type="submit">Inspect</button>
+    </form>
+    <p id="result" role="status" aria-live="polite">—</p>
+  </div>
+
+  <h2>What to look for in script.js</h2>
+  <ul>
+    <li><code>let</code> vs <code>const</code> — and the <code>var</code> warning.</li>
+    <li>Each data type with a live <code>typeof</code> check.</li>
+    <li>Coercion surprises: <code>"10" - 5</code> vs <code>"10" + 5</code>.</li>
+    <li>Template literals and string immutability.</li>
+  </ul>
+
+  <p class="text-muted" style="color:#64748b;">
+    Day 18 — Digital Bangladesh Web Design Course (2020). Demo page.
+  </p>
+
+  <!-- script at the end of body so the elements above exist when it runs -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Fictional restaurant menu, pages and one post for project 02.
+-->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Swad demo content</title>
+	<link>http://example.test</link>
+	<description>Fictional restaurant menu, pages and one post for project 02.</description>
+	<pubDate>Thu, 10 Dec 2026 11:07:40 +0000</pubDate>
+	<language>en-GB</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://example.test</wp:base_site_url>
+	<wp:base_blog_url>http://example.test</wp:base_blog_url>
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[admin]]></wp:author_login>
+		<wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Demo Admin]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[]]></wp:author_last_name>
+	</wp:author>
+	<wp:term>
+		<wp:term_id>72</wp:term_id>
+		<wp:term_taxonomy>swad_menu_section</wp:term_taxonomy>
+		<wp:term_slug>biryani</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Biryani and rice</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>8</wp:term_id>
+		<wp:term_taxonomy>swad_menu_section</wp:term_taxonomy>
+		<wp:term_slug>breads</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Breads</wp:term_name>
+		<wp:term_description><![CDATA[Naan, paratha and ruti from the tandoor.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>7</wp:term_id>
+		<wp:term_taxonomy>swad_menu_section</wp:term_taxonomy>
+		<wp:term_slug>curries</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Curries</wp:term_name>
+		<wp:term_description><![CDATA[Slow-cooked mains, meat and fish.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>9</wp:term_id>
+		<wp:term_taxonomy>swad_menu_section</wp:term_taxonomy>
+		<wp:term_slug>desserts</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Desserts</wp:term_name>
+		<wp:term_description><![CDATA[Mishti to finish.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>10</wp:term_id>
+		<wp:term_taxonomy>swad_menu_section</wp:term_taxonomy>
+		<wp:term_slug>drinks</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Drinks</wp:term_name>
+		<wp:term_description><![CDATA[Borhani, lassi, tea and soft drinks.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>6</wp:term_id>
+		<wp:term_taxonomy>swad_menu_section</wp:term_taxonomy>
+		<wp:term_slug>rice-biryani</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Rice &amp;amp; Biryani</wp:term_name>
+		<wp:term_description><![CDATA[Kacchi, tehari and plain rice.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>5</wp:term_id>
+		<wp:term_taxonomy>swad_menu_section</wp:term_taxonomy>
+		<wp:term_slug>starters</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Starters</wp:term_name>
+		<wp:term_description><![CDATA[Bhorta, chops and small plates to begin with.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>75</wp:term_id>
+		<wp:term_taxonomy>swad_diet</wp:term_taxonomy>
+		<wp:term_slug>contains-nuts</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Contains nuts</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>74</wp:term_id>
+		<wp:term_taxonomy>swad_diet</wp:term_taxonomy>
+		<wp:term_slug>spicy</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Spicy</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>73</wp:term_id>
+		<wp:term_taxonomy>swad_diet</wp:term_taxonomy>
+		<wp:term_slug>vegetarian</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Vegetarian</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>69</wp:term_id>
+		<wp:term_taxonomy>category</wp:term_taxonomy>
+		<wp:term_slug>news</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>News</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>1</wp:term_id>
+		<wp:term_taxonomy>category</wp:term_taxonomy>
+		<wp:term_slug>uncategorized</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Uncategorized</wp:term_name>
+		<wp:term_description><![CDATA[]]></wp:term_description>
+	</wp:term>
+	<item>
+		<title><![CDATA[Chicken Samosa (2 pcs)]]></title>
+		<link>http://127.0.0.1:8899/menu/chicken-samosa-2-pcs/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=507</guid>
+		<description></description>
+		<content:encoded><![CDATA[Crisp pastry, minced chicken, a chilli kick. Fried to order.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Crisp pastry, minced chicken, a chilli kick. Fried to order.]]></excerpt:encoded>
+		<wp:post_id>507</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[chicken-samosa-2-pcs]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="starters"><![CDATA[Starters]]></category>
+		<category domain="swad_diet" nicename="spicy"><![CDATA[Spicy]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[120]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Beguni]]></title>
+		<link>http://127.0.0.1:8899/menu/beguni/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=508</guid>
+		<description></description>
+		<content:encoded><![CDATA[Sliced aubergine in gram-flour batter. Best in the first minute.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Sliced aubergine in gram-flour batter. Best in the first minute.]]></excerpt:encoded>
+		<wp:post_id>508</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[beguni]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="starters"><![CDATA[Starters]]></category>
+		<category domain="swad_diet" nicename="vegetarian"><![CDATA[Vegetarian]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[90]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Borhani]]></title>
+		<link>http://127.0.0.1:8899/menu/borhani/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=509</guid>
+		<description></description>
+		<content:encoded><![CDATA[Salted yoghurt with mint and mustard — the thing that makes kacchi edible.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Salted yoghurt with mint and mustard — the thing that makes kacchi edible.]]></excerpt:encoded>
+		<wp:post_id>509</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[borhani]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="starters"><![CDATA[Starters]]></category>
+		<category domain="swad_diet" nicename="vegetarian"><![CDATA[Vegetarian]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[70]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Mutton Kacchi Biryani]]></title>
+		<link>http://127.0.0.1:8899/menu/mutton-kacchi-biryani/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=510</guid>
+		<description></description>
+		<content:encoded><![CDATA[Layered raw-marinated mutton and basmati, sealed with dough, cooked on dum.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Layered raw-marinated mutton and basmati, sealed with dough, cooked on dum.]]></excerpt:encoded>
+		<wp:post_id>510</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[mutton-kacchi-biryani]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="biryani"><![CDATA[Biryani and rice]]></category>
+		<category domain="swad_diet" nicename="spicy"><![CDATA[Spicy]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[480]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Chicken Biryani]]></title>
+		<link>http://127.0.0.1:8899/menu/chicken-biryani/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=511</guid>
+		<description></description>
+		<content:encoded><![CDATA[The everyday biryani: chicken, potato, kewra, and a lot of patience.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[The everyday biryani: chicken, potato, kewra, and a lot of patience.]]></excerpt:encoded>
+		<wp:post_id>511</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[chicken-biryani]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="biryani"><![CDATA[Biryani and rice]]></category>
+		<category domain="swad_diet" nicename="spicy"><![CDATA[Spicy]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[320]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Morog Polao]]></title>
+		<link>http://127.0.0.1:8899/menu/morog-polao/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=512</guid>
+		<description></description>
+		<content:encoded><![CDATA[Chattogram-style chicken polao, milder than biryani and just as serious.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Chattogram-style chicken polao, milder than biryani and just as serious.]]></excerpt:encoded>
+		<wp:post_id>512</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[morog-polao]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="biryani"><![CDATA[Biryani and rice]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[360]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Beef Bhuna]]></title>
+		<link>http://127.0.0.1:8899/menu/beef-bhuna/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=513</guid>
+		<description></description>
+		<content:encoded><![CDATA[Slow-cooked until the gravy clings to the meat. Order rice with it.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Slow-cooked until the gravy clings to the meat. Order rice with it.]]></excerpt:encoded>
+		<wp:post_id>513</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[beef-bhuna]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>7</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="curries"><![CDATA[Curries]]></category>
+		<category domain="swad_diet" nicename="spicy"><![CDATA[Spicy]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[420]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Rui Macher Kalia]]></title>
+		<link>http://127.0.0.1:8899/menu/rui-macher-kalia/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=514</guid>
+		<description></description>
+		<content:encoded><![CDATA[Rui in a dark, ginger-heavy gravy. Bones are the point.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Rui in a dark, ginger-heavy gravy. Bones are the point.]]></excerpt:encoded>
+		<wp:post_id>514</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[rui-macher-kalia]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>8</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="curries"><![CDATA[Curries]]></category>
+		<category domain="swad_diet" nicename="spicy"><![CDATA[Spicy]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[380]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Chingri Malai Curry]]></title>
+		<link>http://127.0.0.1:8899/menu/chingri-malai-curry/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=515</guid>
+		<description></description>
+		<content:encoded><![CDATA[Prawns in coconut milk and mustard oil — the dish people come back for.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Prawns in coconut milk and mustard oil — the dish people come back for.]]></excerpt:encoded>
+		<wp:post_id>515</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[chingri-malai-curry]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>9</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="curries"><![CDATA[Curries]]></category>
+		<category domain="swad_diet" nicename="contains-nuts"><![CDATA[Contains nuts]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[650]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Mishti Doi]]></title>
+		<link>http://127.0.0.1:8899/menu/mishti-doi/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=516</guid>
+		<description></description>
+		<content:encoded><![CDATA[Set in clay pots overnight; the pots go back to the maker.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Set in clay pots overnight; the pots go back to the maker.]]></excerpt:encoded>
+		<wp:post_id>516</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[mishti-doi]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>10</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="desserts"><![CDATA[Desserts]]></category>
+		<category domain="swad_diet" nicename="vegetarian"><![CDATA[Vegetarian]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[90]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Roshogolla (4 pcs)]]></title>
+		<link>http://127.0.0.1:8899/menu/roshogolla-4-pcs/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=517</guid>
+		<description></description>
+		<content:encoded><![CDATA[Light syrup, no food colouring.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Light syrup, no food colouring.]]></excerpt:encoded>
+		<wp:post_id>517</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[roshogolla-4-pcs]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>11</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="desserts"><![CDATA[Desserts]]></category>
+		<category domain="swad_diet" nicename="vegetarian"><![CDATA[Vegetarian]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[80]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Firni]]></title>
+		<link>http://127.0.0.1:8899/menu/firni/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=518</guid>
+		<description></description>
+		<content:encoded><![CDATA[Ground rice pudding with pistachio. Winter only, so off the menu today.
+
+Served from the kitchen at 12:00 until the pot is empty.]]></content:encoded>
+		<excerpt:encoded><![CDATA[Ground rice pudding with pistachio. Winter only, so off the menu today.]]></excerpt:encoded>
+		<wp:post_id>518</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[firni]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>12</wp:menu_order>
+		<wp:post_type><![CDATA[swad_dish]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="swad_menu_section" nicename="desserts"><![CDATA[Desserts]]></category>
+		<category domain="swad_diet" nicename="contains-nuts"><![CDATA[Contains nuts]]></category>
+		<category domain="swad_diet" nicename="vegetarian"><![CDATA[Vegetarian]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_price]]></wp:meta_key>
+			<wp:meta_value><![CDATA[110]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_spice]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_available]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_swad_special]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Home]]></title>
+		<link>http://127.0.0.1:8899/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=519</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Swad is a twelve-table restaurant on GEC Circle. The menu changes with the fish market, so the list below is what was cooking this morning.</p><!-- /wp:paragraph -->
+[swad_special]
+[swad_menu count="12"]
+[swad_hours]]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>519</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[Menu]]></title>
+		<link>http://127.0.0.1:8899/menu/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=520</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Everything on the menu, by section. Prices include VAT. Anything marked off today is genuinely off — the kitchen will tell you why.</p><!-- /wp:paragraph -->
+[swad_menu count="24"]]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>520</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[menu]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[Book a table]]></title>
+		<link>http://127.0.0.1:8899/book-a-table/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=521</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Twelve tables, two sittings. We hold a table for fifteen minutes past the booked time, then it goes back into the pool.</p><!-- /wp:paragraph -->
+[swad_reservation]]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>521</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[book-a-table]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[About Swad]]></title>
+		<link>http://127.0.0.1:8899/about/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=522</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Opened in 2016 by two cousins who could not agree on whose mother cooked better kacchi. The argument continues; the kitchen has grown to six cooks.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>522</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[How we cook kacchi in layers]]></title>
+		<link>http://127.0.0.1:8899/how-we-cook-kacchi-in-layers/</link>
+		<pubDate>Thu, 10 Dec 2026 11:07:27 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=523</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Kacchi is not a biryani that was assembled first. The rice goes in par-boiled, the meat goes in raw and marinated, and the pot is sealed with dough so nothing escapes for two hours.</p><!-- /wp:paragraph -->
+
+<!-- wp:paragraph --><p>Three things decide whether it works: the marinade has to be cold, the first ten minutes have to be the hottest the burner will go, and the seal has to be a real seal.</p><!-- /wp:paragraph -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Three things decide whether kacchi works: a cold marinade, a hot first ten minutes, and a real seal on the pot.]]></excerpt:encoded>
+		<wp:post_id>523</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 17:07:27]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 17:07:27]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 11:07:27]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[how-we-cook-kacchi-in-layers]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+	</item>
+	</channel>
+</rss>

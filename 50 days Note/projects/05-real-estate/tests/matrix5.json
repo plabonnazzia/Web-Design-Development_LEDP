@@ -1,0 +1,257 @@
+[
+ [
+  "A1 archive page 1 = 9 cards",
+  "PASS",
+  "9 cards"
+ ],
+ [
+  "A2 archive page 2 = 3 cards",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A3 ?area=khulshi = 3",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A4 ?area=khulshi&purpose=rent = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A5 ?type=apartment = 5",
+  "PASS",
+  "5 cards"
+ ],
+ [
+  "A6 ?type=apartment&beds=3 = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A7 ?purpose=rent = 4",
+  "PASS",
+  "4 cards"
+ ],
+ [
+  "A8 sale >= 2 crore = 3",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A9 sale <= 50 lakh = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A10 reversed price range swapped = 3",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A11 unknown area ignored = 9",
+  "PASS",
+  "9 cards"
+ ],
+ [
+  "A12 unknown sort falls back = 9",
+  "PASS",
+  "9 cards"
+ ],
+ [
+  "A13 sort=price-asc cheapest numeric first (a 18,000 rent)",
+  "PASS",
+  "\u09f318,000 / month"
+ ],
+ [
+  "A14 sort=price-desc dearest first (3.80 crore)",
+  "PASS",
+  "\u09f33.80 crore"
+ ],
+ [
+  "A15 mixed price sort shows the hint",
+  "PASS",
+  ""
+ ],
+ [
+  "B1 valid request -> ?basha_viewing=sent",
+  "PASS",
+  "y/3-bedroom-apartment-in-khulshi/?basha_viewing=sent#viewing"
+ ],
+ [
+  "B2 missing name -> error",
+  "PASS",
+  "i/?basha_viewing=error&basha_errors=fields#viewing"
+ ],
+ [
+  "B3 junk phone -> error",
+  "PASS",
+  "i/?basha_viewing=error&basha_errors=fields#viewing"
+ ],
+ [
+  "B4 Friday -> error",
+  "PASS",
+  "i/?basha_viewing=error&basha_errors=fields#viewing"
+ ],
+ [
+  "B5 beyond 21 days -> error",
+  "PASS",
+  "i/?basha_viewing=error&basha_errors=fields#viewing"
+ ],
+ [
+  "B6 forged nonce -> error",
+  "PASS",
+  "-apartment-in-khulshi/?basha_viewing=error#viewing"
+ ],
+ [
+  "B7 honeypot -> fake sent",
+  "PASS",
+  ""
+ ],
+ [
+  "B8 exactly one request stored (honeypot + failures dropped)",
+  "PASS",
+  "[{\"id\": 218, \"name\": \"Demo Buyer\", \"phone\": \"01712345678\", \"date\": \"2026-12-14\", \"slot\": \"morning\", \"handled\": \"0\", \"sta"
+ ],
+ [
+  "B9 stored meta round trip",
+  "PASS",
+  "Demo Buyer/2026-12-14"
+ ],
+ [
+  "B10 inbox lists the request",
+  "PASS",
+  ""
+ ],
+ [
+  "B11 viewing CPT has no Add New button",
+  "PASS",
+  ""
+ ],
+ [
+  "B12 mark handled sets the flag",
+  "PASS",
+  "handled=1 code=302"
+ ],
+ [
+  "B13 forged nonce on row action -> 403",
+  "PASS",
+  "code=403"
+ ],
+ [
+  "B14 dashboard widget present",
+  "PASS",
+  ""
+ ],
+ [
+  "C1 monthly instalment matches the formula",
+  "PASS",
+  "expected \u09f364,913"
+ ],
+ [
+  "C2 total paid shown",
+  "PASS",
+  "expected \u09f313,284,340"
+ ],
+ [
+  "C3 price per sq ft = 6666.67",
+  "PASS",
+  ""
+ ],
+ [
+  "C4 no price -> prompt",
+  "PASS",
+  ""
+ ],
+ [
+  "C5 down 200% and 99 years clamp to 90% / 30y",
+  "PASS",
+  "expected \u09f34,023"
+ ],
+ [
+  "D1 hero present",
+  "PASS",
+  ""
+ ],
+ [
+  "D2 search panel on home",
+  "PASS",
+  ""
+ ],
+ [
+  "D3 featured row = 4 cards",
+  "PASS",
+  ""
+ ],
+ [
+  "D4 area list = 6",
+  "PASS",
+  ""
+ ],
+ [
+  "D5 calculator band",
+  "PASS",
+  ""
+ ],
+ [
+  "D6 2 notes",
+  "PASS",
+  ""
+ ],
+ [
+  "D7 theme.css loaded",
+  "PASS",
+  ""
+ ],
+ [
+  "D8 front page has 2 property grids (featured + latest)",
+  "PASS",
+  "2 grids"
+ ],
+ [
+  "D9 front page card count = 10 (4 featured + 6 latest)",
+  "PASS",
+  "10 cards"
+ ],
+ [
+  "D10 single has facts + viewing form + calculator",
+  "PASS",
+  ""
+ ],
+ [
+  "D11 single shows price per sq ft",
+  "PASS",
+  ""
+ ],
+ [
+  "D12 'also in this area' shows 2 other Khulshi properties",
+  "PASS",
+  "2"
+ ],
+ [
+  "D13 area archive = 3 cards",
+  "PASS",
+  ""
+ ],
+ [
+  "D14 type archive = 5 cards",
+  "PASS",
+  ""
+ ],
+ [
+  "D15 404 keeps status",
+  "PASS",
+  "404"
+ ],
+ [
+  "D16 search renders",
+  "PASS",
+  ""
+ ],
+ [
+  "D17 patterns + terms registered",
+  "PASS",
+  "[\"basha/filtered-grid\", \"basha/calculator-page\"]"
+ ]
+]

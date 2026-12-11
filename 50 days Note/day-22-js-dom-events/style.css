@@ -1,0 +1,183 @@
+/* Day 22 - minimal styles; the lesson is DOM + events, not CSS. */
+
+body {
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  color: #1b1b1b;
+  background: #f7fafc;
+  margin: 0;
+}
+
+/* Theme colours as variables — the toggle just swaps a class on <body> */
+body.dark {
+  --bg: #0f172a;
+  --panel: #1e293b;
+  --text: #e2e8f0;
+  --line: #334155;
+  --accent: #60a5fa;
+}
+
+body {
+  --bg: #f7fafc;
+  --panel: #ffffff;
+  --text: #1b1b1b;
+  --line: #cbd5e1;
+  --accent: #2563eb;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 18px 16px 0;
+}
+
+h1 { font-size: 1.5rem; margin: 0; }
+h2 { font-size: 1.1rem; color: var(--accent); margin-top: 0; }
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 8px 16px 40px;
+}
+
+.lead { color: #64748b; }
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 6px;
+}
+
+label { display: block; font-weight: 600; font-size: 0.92rem; }
+
+input[type="text"] {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-size: 1rem;
+  min-width: 240px;
+  background: var(--panel);
+  color: var(--text);
+}
+
+input[type="text"]:focus {
+  outline: 3px solid #ffd166;
+  outline-offset: 1px;
+}
+
+.btn {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn:hover { filter: brightness(1.1); }
+
+.btn.secondary {
+  background: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 4px;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin-bottom: 6px;
+  background: var(--panel);
+}
+
+.task-list li.done .task-text {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.del {
+  border: 0;
+  background: #fee2e2;
+  color: #b91c1c;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.del:hover { background: #fecaca; }
+
+.preview {
+  background: var(--panel);
+  border: 1px dashed var(--accent);
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-top: 12px;
+  position: relative;
+}
+
+/* Toggled by classList */
+.card.highlight {
+  background: #fef9c3;
+  border-color: #ca8a04;
+  color: #713f12;
+}
+
+body.dark .card.highlight {
+  background: #422006;
+  border-color: #facc15;
+  color: #fef9c3;
+}
+
+/* Badge added through createElement on demand */
+.badge-new {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background: #16a34a;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.muted { color: #64748b; font-size: 0.9rem; }
+
+body.dark .muted { color: #94a3b8; }

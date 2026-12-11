@@ -1,0 +1,17 @@
+/*
+Theme Name: Kajkhoj Starter
+Theme URI: https://github.com/plabonnazzia/wordpress-web-design-50-days/tree/main/projects/06-job-board
+Author: plabonnazzia
+Author URI: https://github.com/plabonnazzia
+Description: A deliberately plain starter theme for a job board. It ships the templates a board needs and almost no design opinion, so a student can restyle it in an afternoon. The job logic lives in the Kajkhoj plugin.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 7.2
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: kajkhoj-starter
+Tags: custom-menu, custom-logo, editor-style, translation-ready, one-column
+*/
+
+/* Styles are enqueued from assets/css/theme.css — see functions.php. */

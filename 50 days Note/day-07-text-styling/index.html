@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Day 07: text, fonts, backgrounds, links, lists, tables styling. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 07 - Text and component styling</title>
+  <meta name="description" content="Day 07 exercise: typography, backgrounds and styled components.">
+
+  <!--
+    Google Fonts: Poppins (Latin) + Hind Siliguri (Bangla/Latin).
+    display=swap shows fallback text immediately, then swaps when loaded.
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Typography and components</h1>
+
+  <!-- ============ FONTS ============ -->
+  <h2>Font stacks</h2>
+  <p class="font-poppins">
+    Poppins (via Google Fonts) with <code>system-ui</code> and
+    <code>sans-serif</code> as fallbacks.
+  </p>
+  <p class="font-bangla" lang="bn">
+    হিন্দ সিলিগুরি ফন্টে বাংলা লেখা — সঠিক বাংলা ফন্ট ছাড়া অক্ষরগুলো ভাঙে।
+  </p>
+
+  <!-- ============ TEXT PROPERTIES ============ -->
+  <h2>Text properties</h2>
+  <p class="specimen">
+    line-height, letter-spacing, text-transform, text-align, text-decoration
+    and font-weight all shape how a paragraph feels. This line demonstrates a
+    relaxed line-height of 1.8 and slightly widened letter-spacing.
+  </p>
+  <p class="specimen-caps">uppercase transformation demo</p>
+
+  <!-- ============ BACKGROUNDS ============ -->
+  <h2>Backgrounds</h2>
+  <!-- A CSS gradient needs no image file at all -->
+  <div class="gradient-box">Linear gradient (CSS only, no image)</div>
+  <div class="photo-box">
+    Cover photo with <code>background-size: cover</code> (picsum placeholder, network needed)
+  </div>
+
+  <!-- ============ LINKS ============ -->
+  <h2>Link states</h2>
+  <p>
+    <a href="index.html">Same-page link</a> &middot;
+    <a class="external" href="https://example.com/" target="_blank" rel="noopener noreferrer">External demo link</a> &middot;
+    <a href="mailto:demo@example.com">Email link</a>
+  </p>
+  <p class="note">Hover, focus (Tab key) and active states are all styled — try the keyboard.</p>
+
+  <!-- ============ LISTS ============ -->
+  <h2>Styled lists</h2>
+  <ul class="checklist">
+    <li>Unordered list with custom square markers</li>
+    <li>Hover a row to see the background change</li>
+    <li>Third item</li>
+  </ul>
+  <ol class="steps">
+    <li>Ordered list with styled numbers</li>
+    <li>Second step</li>
+    <li>Third step</li>
+  </ol>
+  <ul class="plain">
+    <li>List with <code>list-style: none</code> (used inside navigation bars)</li>
+    <li>Notice the padding still lines the text up</li>
+  </ul>
+
+  <!-- ============ TABLE ============ -->
+  <h2>Styled table</h2>
+  <table class="striped">
+    <caption>Fee table (dummy figures for the exercise)</caption>
+    <thead>
+      <tr>
+        <th scope="col">Course</th>
+        <th scope="col">Duration</th>
+        <th scope="col">Fee (BDT)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Web Design Professional</td>
+        <td>50 days</td>
+        <td>015000 (demo)</td>
+      </tr>
+      <tr>
+        <td>Graphic Design</td>
+        <td>30 days</td>
+        <td>010000 (demo)</td>
+      </tr>
+      <tr>
+        <td>WordPress Development</td>
+        <td>40 days</td>
+        <td>012000 (demo)</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

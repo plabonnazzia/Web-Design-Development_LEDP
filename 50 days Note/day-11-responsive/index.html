@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<!-- Day 11: pseudo-classes, pseudo-elements, media queries, responsive design. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 11 - Responsive design</title>
+  <meta name="description" content="Day 11 exercise: pseudo-classes, pseudo-elements and media queries.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ CSS-ONLY RESPONSIVE NAV ============ -->
+  <!--
+    The checkbox hack: the real input stays in the DOM (keyboard works),
+    the label is the visible hamburger button, and :checked drives the menu.
+  -->
+  <header class="site-header">
+    <a class="logo" href="index.html">Day&nbsp;11<span class="logo-dot">.</span></a>
+
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+    <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </label>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#states">States</a>
+      <a href="#generated">Generated content</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Pseudo-classes, pseudo-elements and media queries</h1>
+    <p>
+      This page is written <strong>mobile-first</strong>: the styles you see on
+      a phone are the base CSS, and wider screens switch layouts on at
+      <code>min-width: 600px</code> and <code>min-width: 900px</code>.
+    </p>
+
+    <!-- ============ PSEUDO-CLASSES ============ -->
+    <h2 id="states">Pseudo-classes</h2>
+    <ul class="state-list">
+      <li>Hover me — the row highlights</li>
+      <li>Every even row gets a different shade (:nth-child(even))</li>
+      <li>Tab to any link to see the :focus-visible ring</li>
+      <li>The last item is special (:last-child)</li>
+    </ul>
+
+    <p class="action-row">
+      <a class="btn" href="#states">Normal button link</a>
+      <a class="btn btn-alt" href="#states">Second style</a>
+      <a class="btn" href="#states">Third style</a>
+    </p>
+
+    <!-- ============ PSEUDO-ELEMENTS ============ -->
+    <h2 id="generated">Generated content (::before / ::after)</h2>
+    <ul class="badge-list">
+      <li>Task without a marker</li>
+      <li>Task with a CSS-added checkmark</li>
+      <li>Task with a CSS-added checkmark</li>
+    </ul>
+
+    <blockquote class="quote">
+      CSS can add content without touching the HTML — but keep it decorative.
+      <footer class="quote-src">— course note</footer>
+    </blockquote>
+
+    <p class="counter-demo">Section number added by CSS counters: <span class="counted"></span></p>
+
+    <!-- ============ RESPONSIVE GALLERY ============ -->
+    <h2 id="gallery">Responsive gallery</h2>
+    <!-- width/height attributes reserve space; CSS makes it fluid -->
+    <div class="gallery">
+      <figure>
+        <img src="https://picsum.photos/seed/r11a/600/400" width="600" height="400"
+             alt="Placeholder landscape photo 1">
+        <figcaption>Fluid images never overflow the screen.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/r11b/600/400" width="600" height="400"
+             alt="Placeholder landscape photo 2">
+        <figcaption>The grid reflows at 600px and 900px.</figcaption>
+      </figure>
+      <figure>
+        <img src="https://picsum.photos/seed/r11c/600/400" width="600" height="400"
+             alt="Placeholder landscape photo 3">
+        <figcaption>Resize the browser to watch it happen.</figcaption>
+      </figure>
+    </div>
+
+    <!-- ============ DEMO INFO ============ -->
+    <h2 id="contact">Demo contact</h2>
+    <p class="note-box">
+      Dummy details only: <a href="mailto:demo@example.com">demo@example.com</a> ·
+      01XXXXXXXXX · Chattogram (demo address).
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Day 11 — responsive CSS module. Demo page, no real client.</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!-- Day 15: Bootstrap navbar, dropdown, modal. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 15 - Navbar, dropdown, modal</title>
+  <meta name="description" content="Day 15 exercise: Bootstrap 5 responsive navbar, dropdown menus and modal dialogs.">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+  <style>
+    /* Tiny page-specific style only — everything else is Bootstrap */
+    main { scroll-margin-top: 76px; }
+  </style>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top"
+       aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Day15<span class="text-primary">.demo</span></a>
+
+      <!-- The toggler: data-bs-* attributes wire it to the Bootstrap bundle -->
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#features">Features</a>
+          </li>
+
+          <!-- ============ DROPDOWN ============ -->
+          <li class="nav-item dropdown">
+            <button class="nav-link dropdown-toggle" type="button"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+              Courses
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#web">Web Design (50 days)</a></li>
+              <li><a class="dropdown-item" href="#graphic">Graphic Design (30 days)</a></li>
+              <li><a class="dropdown-item" href="#wp">WordPress (40 days)</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><h6 class="dropdown-header">More</h6></li>
+              <li><a class="dropdown-item disabled" href="#" aria-disabled="true">Freelancing (soon)</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+
+        <!-- Inline search form inside the navbar -->
+        <form class="d-flex" role="search" action="#" method="get">
+          <label class="visually-hidden" for="nav-search">Search courses</label>
+          <input class="form-control me-2" type="search" id="nav-search" name="q"
+                 placeholder="Search courses">
+          <button class="btn btn-outline-primary" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ CONTENT ============ -->
+  <main class="container my-4">
+
+    <section id="home">
+      <h1>Navbar, dropdown and modal</h1>
+      <p class="lead">
+        All three components are driven by data attributes — the JavaScript
+        bundle below does the wiring. Resize under 992px to see the collapse.
+      </p>
+
+      <!-- Modal trigger -->
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#enquiryModal">
+        Open enquiry modal
+      </button>
+      <button type="button" class="btn btn-outline-secondary dropdown-toggle ms-2"
+              data-bs-toggle="dropdown" aria-expanded="false">
+        Or a standalone dropdown
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#features">Jump to features</a></li>
+        <li><a class="dropdown-item" href="#contact">Jump to contact</a></li>
+      </ul>
+    </section>
+
+    <section id="features" class="mt-5">
+      <h2>Features of these components</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5">Responsive collapse</h3>
+              <p class="card-text">
+                <code>navbar-expand-lg</code> + <code>collapse</code>: inline
+                links on large screens, toggler menu on small ones.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5">Popper positioning</h3>
+              <p class="card-text">
+                Dropdowns stay inside the viewport thanks to Popper, bundled
+                with Bootstrap in <code>bootstrap.bundle.min.js</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="card-title h5">Focus-managed modal</h3>
+              <p class="card-text">
+                Focus is trapped while open, <kbd>Esc</kbd> closes it, and focus
+                returns to the button that opened it.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="mt-5">
+      <h2>Contact (dummy)</h2>
+      <p>
+        <a href="mailto:demo@example.com">demo@example.com</a> ·
+        01XXXXXXXXX · Demo Plaza, Agrabad, Chattogram.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- ============ MODAL ============ -->
+  <!-- aria-labelledby ties the dialog to its visible title -->
+  <div class="modal fade" id="enquiryModal" tabindex="-1"
+       aria-labelledby="enquiryTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5" id="enquiryTitle">Send an enquiry (demo)</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>
+            This modal opened through <code>data-bs-toggle="modal"</code> —
+            no custom JavaScript. A real form would post to a server on Day 34.
+          </p>
+          <div class="mb-3">
+            <label for="m-name" class="form-label">Your name</label>
+            <input type="text" class="form-control" id="m-name" placeholder="Demo name">
+          </div>
+          <div class="mb-3">
+            <label for="m-msg" class="form-label">Question</label>
+            <textarea class="form-control" id="m-msg" rows="3" placeholder="Type here..."></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Send (demo)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-light py-3 mt-5">
+    <div class="container small text-center">
+      Day 15 demo — Digital Bangladesh Web Design Course (2020). Dummy data, no real client.
+    </div>
+  </footer>
+
+  <!-- Bootstrap bundle: Bootstrap JS + Popper, loaded after the markup -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+</body>
+</html>

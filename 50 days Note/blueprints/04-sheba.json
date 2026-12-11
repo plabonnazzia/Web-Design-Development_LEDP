@@ -1,0 +1,58 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Project 04 \u2014 Sheba \u2014 clinic appointments",
+    "description": "Doctors and departments, a slot table with a UNIQUE index so two people cannot book the same minute, and an admin day view. Generated with the placeholder owner PUBLISH-ME: run tools/make-blueprints.py --owner <you> --repo <repo> after publishing, and after a release has built dist/*.zip.",
+    "author": "WordPress Web Design 50 Days",
+    "categories": [
+      "wordpress",
+      "course"
+    ]
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "6.7"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "installPlugin",
+      "pluginZipFile": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/dist/sheba-core.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeZipFile": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/dist/sheba.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/projects/04-clinic-appointment/demo-content/demo-content.xml"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire_once '/wordpress/wp-load.php';\nrequire_once ABSPATH . 'wp-admin/includes/plugin.php';\nif ( ! is_plugin_active( 'sheba-core/sheba-core.php' ) && file_exists( WP_PLUGIN_DIR . '/sheba-core/sheba-core.php' ) ) {\n    activate_plugin( 'sheba-core/sheba-core.php' );\n}\nswitch_theme( 'sheba' );\nupdate_option( 'permalink_structure', '/%postname%/' );\nupdate_option( 'show_on_front', 'page' );\nforeach ( array( 'home', 'find-work', 'properties', 'menu' ) as $slug ) {\n    $page = get_page_by_path( $slug );\n    if ( $page ) {\n        update_option( 'page_on_front', (int) $page->ID );\n        break;\n    }\n}\nflush_rewrite_rules( true );\n"
+    }
+  ]
+}

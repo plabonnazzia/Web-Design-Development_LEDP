@@ -1,0 +1,363 @@
+# Bengali (bn_BD) translation for Shikkha Core.
+# This file is distributed under the MIT license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Shikkha Core 1.0.0\n"
+"POT-Creation-Date: 2026-12-10 09:38+0000\n"
+"PO-Revision-Date: 2026-12-10 09:38+0000\n"
+"Last-Translator: Course student (demo) <demo@example.com>\n"
+"Language-Team: Bengali (Bangladesh)\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: shikkha-core\n"
+
+msgid "(posted within the last %d days)"
+msgstr ""
+
+msgid "11 digits starting with 01 (demo format)."
+msgstr "০১ দিয়ে শুরু হওয়া ১১ সংখ্যার নম্বর (ডেমো ফরম্যাট)।"
+
+msgid "Actions"
+msgstr ""
+
+msgid "Add new course"
+msgstr ""
+
+msgid "Add new course level"
+msgstr ""
+
+msgid "Add new notice"
+msgstr ""
+
+msgid "Add new notice tag"
+msgstr ""
+
+msgid "Add new teacher"
+msgstr ""
+
+msgid "Admission application (demo)"
+msgstr "ভর্তি আবেদন (ডেমো)"
+
+msgid "Admission applications"
+msgstr ""
+
+msgid "Admissions"
+msgstr "ভর্তি"
+
+msgid "Advanced"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "All course levels"
+msgstr ""
+
+msgid "All courses"
+msgstr "সব কোর্স"
+
+msgid "All notice tags"
+msgstr ""
+
+msgid "All notices"
+msgstr ""
+
+msgid "All teachers"
+msgstr ""
+
+msgid "Applicant"
+msgstr ""
+
+msgid "Application deleted."
+msgstr ""
+
+msgid "Applied"
+msgstr ""
+
+msgid "Applied on %s (demo record)."
+msgstr ""
+
+msgid "Approved"
+msgstr "অনুমোদিত"
+
+msgid "Beginner"
+msgstr ""
+
+msgid "Check status"
+msgstr "স্ট্যাটাস দেখুন"
+
+msgid "Check your application"
+msgstr "আপনার আবেদন দেখুন"
+
+msgid "Course"
+msgstr ""
+
+msgid "Course archive"
+msgstr ""
+
+msgid "Course catalogue entries (demo data)."
+msgstr ""
+
+msgid "Course details"
+msgstr ""
+
+msgid "Course image"
+msgstr ""
+
+msgid "Course level"
+msgstr ""
+
+msgid "Course levels"
+msgstr ""
+
+msgid "Course of interest"
+msgstr "আগ্রহের কোর্স"
+
+msgid "Courses"
+msgstr ""
+
+msgid "Dated announcements for the notice board (demo data)."
+msgstr ""
+
+msgid "Days"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete this application permanently?"
+msgstr ""
+
+msgid "Demo application: stored on this test site only, nothing was sent anywhere."
+msgstr ""
+
+msgid "Demo data. Rows are stored in a custom table, not as posts."
+msgstr ""
+
+msgid "Demo form — no payment, no email, data stays on this test site."
+msgstr ""
+
+msgid "Designation"
+msgstr ""
+
+msgid "Duration (days)"
+msgstr ""
+
+msgid "Edit course"
+msgstr ""
+
+msgid "Edit course level"
+msgstr ""
+
+msgid "Edit notice"
+msgstr ""
+
+msgid "Edit notice tag"
+msgstr ""
+
+msgid "Edit teacher"
+msgstr ""
+
+msgid "Email"
+msgstr "ইমেইল"
+
+msgid "Empty = use the publish date. The 7-day \"NEW\" badge reads this."
+msgstr ""
+
+msgid "Fee (BDT, demo)"
+msgstr ""
+
+msgid "Fee (demo)"
+msgstr ""
+
+msgid "Full name"
+msgstr "পূর্ণ নাম"
+
+msgid "Intermediate"
+msgstr ""
+
+msgid "Keep it — you need it (with your phone number) to check your status."
+msgstr ""
+
+msgid "Lower numbers appear first."
+msgstr ""
+
+msgid "Message (optional)"
+msgstr "বার্তা (ঐচ্ছিক)"
+
+msgid "Mobile number"
+msgstr "মোবাইল নম্বর"
+
+msgid "Mode"
+msgstr ""
+
+msgid "NEW"
+msgstr "নতুন"
+
+msgid "New course"
+msgstr ""
+
+msgid "New status"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "No application matches that phone number and reference. Check both and try again."
+msgstr "এই মোবাইল নম্বর ও রেফারেন্সের সঙ্গে কোনো আবেদন মেলেনি।"
+
+msgid "No applications yet. Submit the demo form to create one."
+msgstr ""
+
+msgid "No courses found in Trash."
+msgstr ""
+
+msgid "No courses found."
+msgstr ""
+
+msgid "No notices found."
+msgstr ""
+
+msgid "No notices published yet."
+msgstr "এখনো কোনো নোটিশ প্রকাশিত হয়নি।"
+
+msgid "No teacher profiles published yet."
+msgstr ""
+
+msgid "No teachers found."
+msgstr ""
+
+msgid "Not sure yet"
+msgstr "এখনো নিশ্চিত নই"
+
+msgid "Notice"
+msgstr ""
+
+msgid "Notice date"
+msgstr ""
+
+msgid "Notice settings"
+msgstr ""
+
+msgid "Notice tag"
+msgstr ""
+
+msgid "Notice tags"
+msgstr ""
+
+msgid "Notices"
+msgstr ""
+
+msgid "Pending"
+msgstr "অপেক্ষমাণ"
+
+msgid "Phone must be 11 digits starting with 01 (e.g. 01XXXXXXXXX)."
+msgstr ""
+
+msgid "Pin to the top of the notice board"
+msgstr ""
+
+msgid "Pinned"
+msgstr ""
+
+msgid "Pinned notice"
+msgstr ""
+
+msgid "Please enter both your phone number and your reference."
+msgstr "মোবাইল নম্বর ও রেফারেন্স দুটোই লিখুন।"
+
+msgid "Please fill in every required field correctly."
+msgstr ""
+
+msgid "Portrait"
+msgstr ""
+
+msgid "Posted %s · demo notice"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Reference"
+msgstr ""
+
+msgid "Reference number"
+msgstr "রেফারেন্স নম্বর"
+
+msgid "Rejected"
+msgstr "প্রত্যাখ্যাত"
+
+msgid "Save"
+msgstr ""
+
+msgid "Search course levels"
+msgstr ""
+
+msgid "Search courses"
+msgstr ""
+
+msgid "Search notices"
+msgstr ""
+
+msgid "Search teachers"
+msgstr ""
+
+msgid "Shikkha admissions"
+msgstr "শিক্ষা ভর্তি"
+
+msgid "Sort order"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Status updated."
+msgstr ""
+
+msgid "Status:"
+msgstr "স্ট্যাটাস:"
+
+msgid "Submit application"
+msgstr "আবেদন জমা দিন"
+
+msgid "Teacher"
+msgstr ""
+
+msgid "Teacher details"
+msgstr ""
+
+msgid "Teachers"
+msgstr ""
+
+msgid "Teaching staff profiles (demo data)."
+msgstr ""
+
+msgid "Thank you — your application was received."
+msgstr "ধন্যবাদ — আপনার আবেদন গ্রহণ করা হয়েছে।"
+
+msgid "That email address does not look valid."
+msgstr ""
+
+msgid "The application could not be saved. Please try again later."
+msgstr ""
+
+msgid "The change did not apply. The record may no longer exist."
+msgstr ""
+
+msgid "View course"
+msgstr ""
+
+msgid "You are not allowed to change applications."
+msgstr ""
+
+msgid "Your reference number is:"
+msgstr "আপনার রেফারেন্স নম্বর:"
+
+msgid "Your session expired — please submit the form again."
+msgstr ""
+
+msgid "e.g. Instructor, Web Technologies"
+msgstr ""

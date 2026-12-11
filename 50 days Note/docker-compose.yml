@@ -1,0 +1,75 @@
+# A WordPress install for the runtime half of scripts/verify.sh.
+#
+#   docker compose up -d --build
+#   docker compose run --rm cli setup
+#   open http://localhost:8080/wp-admin  (admin / demo1234)
+#
+# WordPress and MySQL are pinned by minor version. The repository is mounted
+# read-only; the `cli` service symlinks the seven themes and seven plugins into
+# wp-content, so editing a file here is visible on the running site immediately.
+#
+# NOT runtime-tested: there is no Docker in the environment where this repository
+# was built. The compose file and the setup script are written and reviewed, not
+# executed — treat the first `up` as untested ground.
+
+services:
+  db:
+    image: mysql:8.0
+    command:
+      - --default-authentication-plugin=mysql_native_password
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wordpress
+      MYSQL_ROOT_PASSWORD: root
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  wordpress:
+    image: wordpress:6.7-php8.3-apache
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_DEBUG: "1"
+      WORDPRESS_CONFIG_EXTRA: |
+        define( 'WP_ENVIRONMENT_TYPE', 'local' );
+        define( 'DISALLOW_FILE_EDIT', true );
+        define( 'WP_DEBUG_LOG', true );
+        define( 'WP_DEBUG_DISPLAY', true );
+    volumes:
+      - wp_data:/var/www/html
+      - ./:/course:ro
+
+  cli:
+    image: wordpress:cli-php8.3
+    depends_on:
+      - wordpress
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+    volumes:
+      - wp_data:/var/www/html
+      - ./:/course:ro
+    entrypoint: ["/course/scripts/docker-entrypoint.sh"]
+    command: ["setup"]
+
+volumes:
+  db_data:
+  wp_data:

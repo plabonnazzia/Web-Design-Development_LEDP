@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Demo content for project 04 (Sheba). Everything here is fictional.
+  Import with Tools → Import → WordPress (the WP importer plugin).
+  The departments below are created by the importer; they are also seeded by
+  sheba-core on activation, so duplicates are possible if you do both.
+-->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Sheba Demo Clinic — demo content</title>
+	<link>http://example.test</link>
+	<description>Fictional clinic content for the Sheba WordPress theme demo.</description>
+	<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+	<language>en-GB</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://example.test</wp:base_site_url>
+	<wp:base_blog_url>http://example.test</wp:base_blog_url>
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[admin]]></wp:author_login>
+		<wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Demo Admin]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[Demo]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[Admin]]></wp:author_last_name>
+	</wp:author>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[sheba_department]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[medicine]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Medicine]]></wp:term_name>
+		<wp:term_description><![CDATA[Fever, infections, diabetes, blood pressure and the general medicine nobody else claims.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[sheba_department]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[cardiology]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Cardiology]]></wp:term_name>
+		<wp:term_description><![CDATA[Chest pain, palpitations, follow-up after a hospital stay.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[sheba_department]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[paediatrics]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Paediatrics]]></wp:term_name>
+		<wp:term_description><![CDATA[Children under 12. Bring the immunisation card.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[sheba_department]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[orthopaedics]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Orthopaedics]]></wp:term_name>
+		<wp:term_description><![CDATA[Fractures, back pain, knees and joints.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[sheba_department]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[dermatology]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Dermatology]]></wp:term_name>
+		<wp:term_description><![CDATA[Skin, hair and nails. Photos of the rash help.]]></wp:term_description>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>0</wp:term_id>
+		<wp:term_taxonomy><![CDATA[sheba_department]]></wp:term_taxonomy>
+		<wp:term_slug><![CDATA[gynaecology]]></wp:term_slug>
+		<wp:term_parent><![CDATA[]]></wp:term_parent>
+		<wp:term_name><![CDATA[Gynaecology]]></wp:term_name>
+		<wp:term_description><![CDATA[Antenatal checks and women's health.]]></wp:term_description>
+	</wp:term>
+
+	<item>
+		<title>Dr. Farhana Rahman</title>
+		<link>http://example.test/?p=101</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=101</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Farhana Rahman has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>101</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-farhana-rahman]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="medicine"><![CDATA[Medicine]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Consultant, Internal Medicine]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[800]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0,1,2,3,4,6]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[09:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[13:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[15]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS, FCPS (Medicine) — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Dr. Imtiaz Hossain</title>
+		<link>http://example.test/?p=102</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=102</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Imtiaz Hossain has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>102</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-imtiaz-hossain]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>1</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="cardiology"><![CDATA[Cardiology]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Consultant Cardiologist]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1200]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0,2,4]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[10:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[14:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[20]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS, MD (Cardiology) — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Dr. Nusrat Jahan</title>
+		<link>http://example.test/?p=103</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=103</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Nusrat Jahan has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>103</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-nusrat-jahan]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>2</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="paediatrics"><![CDATA[Paediatrics]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Paediatric Consultant]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[700]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1,3,6]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[16:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[20:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[15]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS, DCH — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Dr. Rezaul Karim</title>
+		<link>http://example.test/?p=104</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=104</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Rezaul Karim has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>104</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-rezaul-karim]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>3</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="orthopaedics"><![CDATA[Orthopaedics]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Orthopaedic Surgeon]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0,1,3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[11:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[15:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[20]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS, MS (Orthopaedics) — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Dr. Shirin Akter</title>
+		<link>http://example.test/?p=105</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=105</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Shirin Akter has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>105</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-shirin-akter]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>4</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="dermatology"><![CDATA[Dermatology]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Dermatologist]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[900]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2,4,6]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[17:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[21:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[10]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS, DDV — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Dr. Tanvir Ahmed</title>
+		<link>http://example.test/?p=106</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=106</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Tanvir Ahmed has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>106</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-tanvir-ahmed]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>5</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="gynaecology"><![CDATA[Gynaecology]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Gynaecologist & Obstetrician]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1100]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1,2,3,4]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[09:30]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[12:30]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[30]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS, FCPS (Gynae) — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Dr. Mehedi Hasan</title>
+		<link>http://example.test/?p=107</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=107</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Mehedi Hasan has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>107</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-mehedi-hasan]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>6</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="medicine"><![CDATA[Medicine]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Associate Consultant, Medicine]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[600]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[6]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[08:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[11:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[15]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Dr. Sabrina Chowdhury</title>
+		<link>http://example.test/?p=108</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=108</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Demo profile for a fictional doctor. Dr. Sabrina Chowdhury has no real practice, licence or patients.</p><p>Chamber days and hours come from the doctor editor: the booking form builds its slot list from them.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Demo profile — fictional doctor at a fictional clinic.]]></excerpt:encoded>
+		<wp:post_id>108</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[dr-sabrina-chowdhury]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>7</wp:menu_order>
+		<wp:post_type><![CDATA[sheba_doctor]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="sheba_department" nicename="cardiology"><![CDATA[Cardiology]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_designation]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Cardiologist (evening chamber)]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_fee]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1300]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_days]]></wp:meta_key>
+			<wp:meta_value><![CDATA[6]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_start]]></wp:meta_key>
+			<wp:meta_value><![CDATA[18:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_end]]></wp:meta_key>
+			<wp:meta_value><![CDATA[21:00]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_slot_minutes]]></wp:meta_key>
+			<wp:meta_value><![CDATA[15]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_credentials_note]]></wp:meta_key>
+			<wp:meta_value><![CDATA[MBBS, MD (Cardiology) — demo credentials]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>When a fever needs a doctor, not a search engine</title>
+		<link>http://example.test/?p=109</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=109</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A fever under three days in an otherwise well adult is usually watched, not treated. What we ask patients to note down before they book — and the red flags that mean go now, not later.</p>
+<p>Demo text for a course project. Not medical advice.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[A fever under three days in an otherwise well adult is usually watched, not treated. What we ask patients to note down before they book — and the red flags that mean go now, not later.]]></excerpt:encoded>
+		<wp:post_id>109</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[when-a-fever-needs-a-doctor-not-a-search-engine]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_note_tags]]></wp:meta_key>
+			<wp:meta_value><![CDATA[fever, red flags, when to see a doctor]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>What to bring to a first appointment</title>
+		<link>http://example.test/?p=110</link>
+		<pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=110</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Old prescriptions, the names of anything you take daily, and the date your symptoms started. Ten minutes of preparation saves a repeat visit.</p>
+<p>Demo text for a course project. Not medical advice.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Old prescriptions, the names of anything you take daily, and the date your symptoms started. Ten minutes of preparation saves a repeat visit.]]></excerpt:encoded>
+		<wp:post_id>110</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-11 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-11 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-11 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-11 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[what-to-bring-to-a-first-appointment]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_note_tags]]></wp:meta_key>
+			<wp:meta_value><![CDATA[appointments, preparation]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Why the clinic closes on Fridays</title>
+		<link>http://example.test/?p=111</link>
+		<pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=111</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A short note on the weekly schedule, the emergency number, and what to do when the chamber is shut.</p>
+<p>Demo text for a course project. Not medical advice.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[A short note on the weekly schedule, the emergency number, and what to do when the chamber is shut.]]></excerpt:encoded>
+		<wp:post_id>111</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-12 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-12 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-12 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-12 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[why-the-clinic-closes-on-fridays]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_sheba_note_tags]]></wp:meta_key>
+			<wp:meta_value><![CDATA[schedule, friday]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+
+	<item>
+		<title>Appointments</title>
+		<link>http://example.test/?p=112</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=112</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Book a slot below, or look up a booking you already made.</p><!-- /wp:paragraph -->
+<!-- wp:shortcode -->[sheba_booking]<!-- /wp:shortcode -->
+<!-- wp:shortcode -->[sheba_lookup]<!-- /wp:shortcode -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[Book a slot or look up a reference.]]></excerpt:encoded>
+		<wp:post_id>112</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[appointments]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+
+	<item>
+		<title>About the clinic</title>
+		<link>http://example.test/?p=113</link>
+		<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=113</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>The Sheba demo clinic is a course project: no real doctors, no real appointments, no medical advice. The appointment system stores what you type into a demo database table and nothing is emailed.</p><!-- /wp:paragraph -->
+<!-- wp:heading --><h2 class="wp-block-heading">Opening hours</h2><!-- /wp:heading -->
+<!-- wp:paragraph --><p>Saturday to Thursday, 9:00 am to 8:00 pm. Friday closed. Emergency cases go to a hospital, not to this demo.</p><!-- /wp:paragraph -->
+<!-- wp:shortcode -->[sheba_departments show_count="1"]<!-- /wp:shortcode -->]]></content:encoded>
+		<excerpt:encoded><![CDATA[A demo clinic for a course project.]]></excerpt:encoded>
+		<wp:post_id>113</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 09:00:00]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 09:00:00]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 09:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+</channel>
+</rss>

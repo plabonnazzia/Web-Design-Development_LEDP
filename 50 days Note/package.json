@@ -1,0 +1,15 @@
+{
+  "name": "wordpress-web-design-50-days",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dev tooling for the course repo: HTML validation and the static day-site build.",
+  "license": "MIT",
+  "scripts": {
+    "validate:html": "html-validate \"day-*/**/*.html\"",
+    "build:site": "python3 tools/build-pages.py --out _site",
+    "serve": "python3 -m http.server 8080 --directory _site"
+  },
+  "devDependencies": {
+    "html-validate": "^10.17.1"
+  }
+}

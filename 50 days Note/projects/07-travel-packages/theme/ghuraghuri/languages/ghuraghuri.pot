@@ -1,0 +1,324 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: ghuraghuri\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 10:46+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: ghuraghuri\n"
+
+#: single-ghuraghuri_package.php:47
+msgid "%1$d–%2$d travellers"
+msgstr ""
+
+#: search.php:20
+msgid "%d result"
+msgstr ""
+
+#: template-parts/content-package.php:64
+msgid "%d seat"
+msgstr ""
+
+#: front-page.php:69
+msgid "%d tour"
+msgstr ""
+
+#: archive.php:31
+msgid "%d trip on the calendar."
+msgstr ""
+
+#: comments.php:18
+msgid "%s comment"
+msgstr ""
+
+#: front-page.php:97
+msgid "A booking arrives as Pending. Nothing is charged in this demo, because there is no gateway to charge it with."
+msgstr ""
+
+#: footer.php:16
+msgid "A demo tour operator built as project 07 of a 50-day web design course. Every tour, price, date and seat count is fictional, and no money changes hands anywhere in this site."
+msgstr ""
+
+#: inc/block-patterns.php:30
+msgid "A heading, a sentence and a button to the tour list."
+msgstr ""
+
+#: inc/template-tags.php:47
+msgid "About"
+msgstr ""
+
+#: inc/customizer.php:45
+msgid "Address"
+msgstr ""
+
+#: inc/customizer.php:17
+msgid "Agency details"
+msgstr ""
+
+#: footer.php:23
+#: inc/customizer.php:46
+msgid "Agrabad, Chattogram"
+msgstr ""
+
+#: template-parts/content-none.php:12
+msgid "All tours"
+msgstr ""
+
+#: front-page.php:27
+msgid "Chattogram · since 2014 (in this demo)"
+msgstr ""
+
+#: single-ghuraghuri_package.php:72
+msgid "Day by day"
+msgstr ""
+
+#: comments.php:32
+msgid "Demo site — comments go nowhere useful."
+msgstr ""
+
+#: single-ghuraghuri_package.php:88
+msgid "Departure dates"
+msgstr ""
+
+#: inc/customizer.php:40
+msgid "Email"
+msgstr ""
+
+#: front-page.php:89
+msgid "Every tour has fixed dates with a seat count. When a date fills, it stops offering seats."
+msgstr ""
+
+#: inc/block-patterns.php:32
+msgid "Fixed departures across the Sundarbans, the haor and the hill tracts."
+msgstr ""
+
+#: functions.php:47
+msgid "Footer"
+msgstr ""
+
+#: functions.php:37
+msgid "Footer menu"
+msgstr ""
+
+#: single-ghuraghuri_package.php:38
+msgid "From"
+msgstr ""
+
+#: template-parts/content-package.php:58
+msgid "Full"
+msgstr ""
+
+#: inc/block-patterns.php:23
+msgid "Ghuraghuri"
+msgstr ""
+
+#: functions.php:126
+msgid "Ghuraghuri:"
+msgstr ""
+
+#: single-ghuraghuri_package.php:43
+msgid "Group"
+msgstr ""
+
+#: inc/block-patterns.php:41
+msgid "Haor"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Hero heading"
+msgstr ""
+
+#: inc/customizer.php:30
+msgid "Hero paragraph"
+msgstr ""
+
+#: inc/block-patterns.php:40
+msgid "Hill Tracts"
+msgstr ""
+
+#: 404.php:16
+#: single-ghuraghuri_package.php:22
+msgid "Home"
+msgstr ""
+
+#: front-page.php:85
+msgid "How a booking works here"
+msgstr ""
+
+#: front-page.php:32
+msgid "How we travel"
+msgstr ""
+
+#: inc/customizer.php:19
+msgid "Keep the demo phone number as it is until this is a real agency."
+msgstr ""
+
+#: front-page.php:40
+msgid "Leaving soon"
+msgstr ""
+
+#: single-ghuraghuri_package.php:37
+msgid "Length"
+msgstr ""
+
+#: header.php:27
+msgid "Menu"
+msgstr ""
+
+#: inc/template-tags.php:65
+msgid "Next"
+msgstr ""
+
+#: single-ghuraghuri_package.php:41
+msgid "Next departure"
+msgstr ""
+
+#: template-parts/content-none.php:11
+msgid "No tours match that. Try a different month, or clear the filters and browse everything."
+msgstr ""
+
+#: template-parts/content-none.php:10
+msgid "Nothing on the calendar"
+msgstr ""
+
+#: inc/customizer.php:50
+msgid "Notice above the tour list"
+msgstr ""
+
+#: inc/template-tags.php:66
+msgid "Page navigation"
+msgstr ""
+
+#: inc/customizer.php:35
+msgid "Phone"
+msgstr ""
+
+#: front-page.php:88
+msgid "Pick a departure"
+msgstr ""
+
+#: inc/template-tags.php:64
+msgid "Previous"
+msgstr ""
+
+#: functions.php:36
+msgid "Primary menu"
+msgstr ""
+
+#: header.php:30
+msgid "Primary navigation"
+msgstr ""
+
+#: front-page.php:92
+msgid "Quote it"
+msgstr ""
+
+#: inc/block-patterns.php:49
+msgid "Region strip"
+msgstr ""
+
+#: searchform.php:11
+#: searchform.php:13
+msgid "Search"
+msgstr ""
+
+#: searchform.php:12
+msgid "Search tours and notes…"
+msgstr ""
+
+#: 404.php:15
+msgid "See all tours"
+msgstr ""
+
+#: front-page.php:31
+#: inc/block-patterns.php:32
+msgid "See the tours"
+msgstr ""
+
+#: functions.php:49
+msgid "Sits beside the contact details in the footer."
+msgstr ""
+
+#: header.php:20
+msgid "Skip to content"
+msgstr ""
+
+#: inc/block-patterns.php:32
+#: inc/template-tags.php:84
+msgid "Small groups. Long horizons."
+msgstr ""
+
+#: single-ghuraghuri_package.php:39
+msgid "Starts"
+msgstr ""
+
+#: inc/block-patterns.php:39
+msgid "Sundarbans"
+msgstr ""
+
+#: inc/template-tags.php:93
+msgid "Sundarbans by launch, the haor in winter, the hill tracts on foot. Fixed departures, honest prices, and a phone number that a human answers."
+msgstr ""
+
+#: footer.php:21
+msgid "Talk to us"
+msgstr ""
+
+#: single-ghuraghuri_package.php:79
+msgid "The money"
+msgstr ""
+
+#: 404.php:13
+msgid "The page may have been a departure date that has since left. The calendar is current."
+msgstr ""
+
+#: front-page.php:93
+msgid "The price you see is computed on the server: season, group discount, children, extras and a deposit."
+msgstr ""
+
+#: inc/block-patterns.php:50
+msgid "Three regions as links."
+msgstr ""
+
+#: archive.php:20
+#: single-ghuraghuri_package.php:24
+#: taxonomy.php:16
+#: inc/template-tags.php:46
+msgid "Tours"
+msgstr ""
+
+#: inc/block-patterns.php:29
+msgid "Travel hero"
+msgstr ""
+
+#: 404.php:12
+msgid "We cannot find that trail"
+msgstr ""
+
+#: front-page.php:96
+msgid "We confirm"
+msgstr ""
+
+#: front-page.php:59
+msgid "Where we go"
+msgstr ""
+
+#: template-parts/content-package.php:47
+msgid "from %s"
+msgstr ""
+
+#: single-ghuraghuri_package.php:38
+msgid "per adult"
+msgstr ""
+
+#: functions.php:127
+msgid "the Ghuraghuri Core plugin is not active, so there are no tours to show. The theme still renders."
+msgstr ""
+
+#: footer.php:50
+msgid "© %s Ghuraghuri (demo)"
+msgstr ""

@@ -1,0 +1,491 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sheba 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 10:08+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: sheba\n"
+
+#: single-sheba_doctor.php:77
+#: template-parts/content-doctor.php:61
+msgid "%1$s at %2$s"
+msgstr ""
+
+#: search.php:27
+msgid "%d result"
+msgstr ""
+
+#: comments.php:19
+msgid "%s comment"
+msgstr ""
+
+#: footer.php:68
+msgid "About the clinic"
+msgstr ""
+
+#: inc/customizer.php:27
+msgid "Address"
+msgstr ""
+
+#: single-sheba_doctor.php:127
+msgid "Also in this department"
+msgstr ""
+
+#: inc/customizer.php:26
+msgid "Appointment phone"
+msgstr ""
+
+#: footer.php:32
+#: front-page.php:78
+#: inc/template-tags.php:65
+msgid "Appointments"
+msgstr ""
+
+#: functions.php:146
+msgid "Blog sidebar"
+msgstr ""
+
+#: front-page.php:79
+msgid "Book a slot"
+msgstr ""
+
+#: 404.php:20
+#: front-page.php:32
+#: single.php:39
+#: single.php:42
+#: inc/block-patterns.php:78
+msgid "Book an appointment"
+msgstr ""
+
+#: header.php:57
+msgid "Book appointment"
+msgstr ""
+
+#: footer.php:43
+#: template-parts/cta.php:19
+msgid "Book online"
+msgstr ""
+
+#: single-sheba_doctor.php:94
+msgid "Book with this doctor"
+msgstr ""
+
+#: inc/block-patterns.php:73
+msgid "Booking callout"
+msgstr ""
+
+#: single-sheba_doctor.php:32
+#: taxonomy-sheba_department.php:16
+msgid "Breadcrumb"
+msgstr ""
+
+#: footer.php:37
+msgid "Call %s or book online. Emergencies: go to the nearest hospital, not to us."
+msgstr ""
+
+#: front-page.php:14
+msgid "Chattogram · demo clinic"
+msgstr ""
+
+#: single-sheba_doctor.php:53
+msgid "Clinic days"
+msgstr ""
+
+#: inc/customizer.php:17
+msgid "Clinic details"
+msgstr ""
+
+#: template-parts/content-doctor.php:38
+msgid "Days"
+msgstr ""
+
+#: footer.php:20
+msgid "Demo Plaza, Agrabad, Chattogram (demo address)"
+msgstr ""
+
+#: inc/block-patterns.php:82
+msgid "Demo clinic — no real appointment is booked by this form."
+msgstr ""
+
+#: footer.php:72
+msgid "Demo site for a course project. No real clinic, no real doctor, no medical advice."
+msgstr ""
+
+#: taxonomy-sheba_department.php:24
+msgid "Department"
+msgstr ""
+
+#: front-page.php:52
+msgid "Departments"
+msgstr ""
+
+#: inc/customizer.php:26
+msgid "Digits and a leading + only."
+msgstr ""
+
+#: template-parts/content-doctor.php:19
+msgid "Doctor photo (demo)"
+msgstr ""
+
+#: functions.php:215
+msgid "Doctor profiles, departments and the appointment form come from the Sheba Core plugin. Activate it, or those sections stay empty."
+msgstr ""
+
+#: archive-sheba_doctor.php:16
+#: single-sheba_doctor.php:36
+#: taxonomy-sheba_department.php:20
+#: inc/template-tags.php:47
+msgid "Doctors"
+msgstr ""
+
+#: front-page.php:63
+msgid "Doctors on duty"
+msgstr ""
+
+#: front-page.php:65
+msgid "Each card shows the days a doctor sits and the next free slot — taken from the same slot logic the booking form uses."
+msgstr ""
+
+#: inc/block-patterns.php:43
+msgid "Each card shows the next free slot, so you can see the wait before you choose."
+msgstr ""
+
+#: inc/customizer.php:29
+msgid "Emergency note"
+msgstr ""
+
+#: inc/customizer.php:24
+msgid "Empty uses the site title."
+msgstr ""
+
+#: single-sheba_doctor.php:64
+#: template-parts/content-doctor.php:47
+msgid "Fee"
+msgstr ""
+
+#: archive-sheba_doctor.php:20
+msgid "Filter by department, then look at the next free slot on each card. Everything here is demo content."
+msgstr ""
+
+#: functions.php:159
+msgid "Footer column %d"
+msgstr ""
+
+#: functions.php:52
+msgid "Footer menu"
+msgstr ""
+
+#: inc/template-tags.php:117
+msgid "Fri"
+msgstr ""
+
+#: front-page.php:114
+msgid "From the clinic"
+msgstr ""
+
+#: template-parts/content-doctor.php:69
+msgid "Fully booked"
+msgstr ""
+
+#: front-page.php:113
+#: index.php:27
+msgid "Health notes"
+msgstr ""
+
+#: inc/customizer.php:24
+msgid "Hero heading"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Hero paragraph"
+msgstr ""
+
+#: 404.php:22
+#: single-sheba_doctor.php:33
+#: taxonomy-sheba_department.php:17
+msgid "Home"
+msgstr ""
+
+#: single-sheba_doctor.php:57
+#: template-parts/content-doctor.php:42
+msgid "Hours"
+msgstr ""
+
+#: inc/block-patterns.php:33
+msgid "How booking works"
+msgstr ""
+
+#: functions.php:71
+msgid "Ink"
+msgstr ""
+
+#: inc/block-patterns.php:59
+msgid "Keep the reference"
+msgstr ""
+
+#: comments.php:50
+msgid "Leave a comment"
+msgstr ""
+
+#: functions.php:53
+msgid "Legal links"
+msgstr ""
+
+#: header.php:48
+msgid "Menu"
+msgstr ""
+
+#: functions.php:76
+msgid "Mist"
+msgstr ""
+
+#: inc/template-tags.php:113
+msgid "Mon"
+msgstr ""
+
+#: footer.php:52
+msgid "More"
+msgstr ""
+
+#: comments.php:41
+#: inc/template-tags.php:129
+msgid "Newer"
+msgstr ""
+
+#: single-sheba_doctor.php:71
+#: template-parts/content-doctor.php:55
+msgid "Next free"
+msgstr ""
+
+#: single-sheba_doctor.php:26
+msgid "No photo"
+msgstr ""
+
+#: template-parts/content-none.php:10
+msgid "Nothing matched"
+msgstr ""
+
+#: comments.php:40
+#: inc/template-tags.php:130
+msgid "Older"
+msgstr ""
+
+#: front-page.php:81
+msgid "One patient, one slot, one doctor. If a time does not appear, it is already taken — there is no queue to join."
+msgstr ""
+
+#: front-page.php:41
+msgid "Online booking reserves one slot with one doctor. For a walk-in, phone ahead — the desk will tell you the wait honestly."
+msgstr ""
+
+#: inc/block-patterns.php:53
+msgid "Only genuinely free slots can be selected. A taken slot is shown, greyed out, and cannot be chosen."
+msgstr ""
+
+#: inc/customizer.php:28
+msgid "Opening line"
+msgstr ""
+
+#: footer.php:67
+msgid "Our doctors"
+msgstr ""
+
+#: page.php:29
+msgid "Page navigation"
+msgstr ""
+
+#: inc/block-patterns.php:39
+msgid "Pick a doctor"
+msgstr ""
+
+#: template-parts/cta.php:9
+msgid "Pick a doctor, pick a free slot, keep the reference. One patient per slot."
+msgstr ""
+
+#: inc/block-patterns.php:49
+msgid "Pick a time"
+msgstr ""
+
+#: comments.php:54
+msgid "Please do not post medical questions here — book an appointment instead."
+msgstr ""
+
+#: inc/template-tags.php:131
+msgid "Posts navigation"
+msgstr ""
+
+#: functions.php:51
+msgid "Primary menu (header)"
+msgstr ""
+
+#: header.php:51
+msgid "Primary navigation"
+msgstr ""
+
+#: template-parts/content-doctor.php:73
+msgid "Profile and slots"
+msgstr ""
+
+#: template-parts/content-card.php:27
+msgid "Read"
+msgstr ""
+
+#: single.php:40
+msgid "Reading about a symptom is not a diagnosis. If it worries you, book a slot."
+msgstr ""
+
+#: template-parts/cta.php:8
+msgid "Ready to book?"
+msgstr ""
+
+#: index.php:19
+msgid "Results for “%s”"
+msgstr ""
+
+#: inc/template-tags.php:118
+msgid "Sat"
+msgstr ""
+
+#: footer.php:23
+msgid "Sat–Thu, 9:00 am – 8:00 pm"
+msgstr ""
+
+#: header.php:27
+msgid "Sat–Thu, 9:00 am – 8:00 pm (demo)"
+msgstr ""
+
+#: search.php:13
+#: searchform.php:18
+msgid "Search"
+msgstr ""
+
+#: searchform.php:17
+msgid "Search doctors and notes…"
+msgstr ""
+
+#: searchform.php:13
+msgid "Search this site"
+msgstr ""
+
+#: single-sheba_doctor.php:97
+msgid "See all slots"
+msgstr ""
+
+#: 404.php:21
+#: front-page.php:33
+msgid "See the doctors"
+msgstr ""
+
+#: functions.php:214
+msgid "Sheba Core is not active."
+msgstr ""
+
+#: inc/block-patterns.php:15
+msgid "Sheba sections"
+msgstr ""
+
+#: inc/customizer.php:18
+msgid "Shown in the top bar, the hero and the footer."
+msgstr ""
+
+#: inc/customizer.php:29
+msgid "Shown in the top bar. Leave empty to hide."
+msgstr ""
+
+#: sidebar.php:13
+msgid "Sidebar"
+msgstr ""
+
+#: front-page.php:25
+msgid "Six departments, real appointment slots, and a waiting room that does not waste your morning. This is a demo clinic built for a course project — every doctor, fee and appointment here is fictional."
+msgstr ""
+
+#: header.php:21
+msgid "Skip to content"
+msgstr ""
+
+#: functions.php:66
+msgid "Sky"
+msgstr ""
+
+#: inc/template-tags.php:112
+msgid "Sun"
+msgstr ""
+
+#: functions.php:61
+msgid "Teal"
+msgstr ""
+
+#: inc/block-patterns.php:74
+msgid "The appointment form inside a bordered callout."
+msgstr ""
+
+#: footer.php:18
+msgid "The clinic"
+msgstr ""
+
+#: 404.php:16
+msgid "The link is old or mistyped. If you were trying to book, the form is one click away — and so is the phone number."
+msgstr ""
+
+#: archive-sheba_doctor.php:13
+#: front-page.php:62
+msgid "The team"
+msgstr ""
+
+#: 404.php:14
+msgid "This page is not here"
+msgstr ""
+
+#: inc/block-patterns.php:30
+msgid "Three numbered steps explaining how to book."
+msgstr ""
+
+#: inc/block-patterns.php:29
+msgid "Three steps"
+msgstr ""
+
+#: inc/template-tags.php:116
+msgid "Thu"
+msgstr ""
+
+#: template-parts/content-none.php:12
+msgid "Try a department name, a doctor, or a broader phrase. Search looks at doctors and health notes."
+msgstr ""
+
+#: inc/template-tags.php:114
+msgid "Tue"
+msgstr ""
+
+#: front-page.php:39
+msgid "Walk in?"
+msgstr ""
+
+#: inc/template-tags.php:115
+msgid "Wed"
+msgstr ""
+
+#: inc/block-patterns.php:63
+msgid "You get a reference like SHB-4K7QP2 and a phone call to confirm. Bring both."
+msgstr ""
+
+#: inc/customizer.php:28
+msgid "e.g. Sat–Thu, 9:00 am – 8:00 pm"
+msgstr ""
+
+#: template-parts/entry-meta.php:18
+msgid "updated %s"
+msgstr ""
+
+#: footer.php:83
+msgid "© %1$s %2$s — demo content"
+msgstr ""
+
+#: search.php:18
+msgid "“%s”"
+msgstr ""

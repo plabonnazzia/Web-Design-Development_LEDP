@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Day 23: jQuery syntax, selectors, effects. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 23 - jQuery basics</title>
+  <meta name="description" content="Day 23 exercise: jQuery selectors, DOM manipulation and effects.">
+
+  <!-- jQuery 3.7.1 with a real, computed SRI hash -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+          integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs"
+          crossorigin="anonymous"></script>
+
+  <style>
+    body { font-family: system-ui, "Segoe UI", Arial, sans-serif; line-height: 1.6;
+           max-width: 860px; margin: 0 auto; padding: 16px; color: #1b1b1b; background: #f7fafc; }
+    h2 { color: #0b3d91; border-bottom: 1px solid #e3e8ef; padding-bottom: 4px; }
+    .panel { background: #fff; border: 1px solid #cbd5e1; border-radius: 10px;
+             padding: 16px; margin: 16px 0; }
+    .box { width: 140px; height: 70px; background: #2563eb; color: #fff; font-weight: 700;
+           display: flex; align-items: center; justify-content: center; border-radius: 8px;
+           margin: 8px 0; }
+    .box.big { width: 260px; background: #16a34a; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 8px; }
+    button { padding: 9px 16px; border: 0; border-radius: 6px; background: #2563eb;
+             color: #fff; font-weight: 600; cursor: pointer; font-size: 0.95rem; }
+    button:hover { background: #1d4ed8; }
+    button.sec { background: #475569; }
+    button.sec:hover { background: #334155; }
+    input[type="text"] { padding: 9px 12px; border: 1px solid #94a3b8; border-radius: 6px;
+                        font-size: 1rem; min-width: 220px; }
+    #echo { margin-top: 8px; font-weight: 600; color: #16a34a; }
+    .muted { color: #64748b; font-size: 0.9rem; }
+    .hidden-note { background: #fef9c3; border: 1px dashed #ca8a04; padding: 8px 12px;
+                   border-radius: 6px; }
+  </style>
+</head>
+<body>
+
+  <h1>jQuery: selectors, manipulation, effects</h1>
+  <p class="muted">
+    jQuery 3.7.1 (SRI-verified). Every action logs its vanilla-JS equivalent
+    from Day 22 in the console.
+  </p>
+
+  <!-- ============ 1. SELECTORS ============ -->
+  <section class="panel" aria-labelledby="sel-h">
+    <h2 id="sel-h">1. Selector gallery</h2>
+    <p>
+      Click to run: <code>$('#by-id')</code>, <code>$('.by-class')</code>,
+      <code>$('p.demo')</code>, <code>$('li:first')</code>,
+      <code>$('input[type="text"]')</code>.
+    </p>
+    <div class="row">
+      <button type="button" id="sel-id">#by-id</button>
+      <button type="button" id="sel-class">.by-class</button>
+      <button type="button" id="sel-tag">p.demo</button>
+      <button type="button" id="sel-first">li:first</button>
+      <button type="button" id="sel-attr">input[type=text]</button>
+    </div>
+    <p id="by-id" class="by-class demo">I have id="by-id" AND class="by-class demo".</p>
+    <ul>
+      <li>first item (matched by :first)</li>
+      <li>second item</li>
+    </ul>
+    <label class="muted" for="sel-input">Target input: </label>
+    <input type="text" id="sel-input" value="matched by attribute selector">
+    <p id="echo" role="status" aria-live="polite">—</p>
+  </section>
+
+  <!-- ============ 2. MANIPULATION ============ -->
+  <section class="panel" aria-labelledby="manip-h">
+    <h2 id="manip-h">2. CSS, classes, attributes, values</h2>
+    <div class="box" id="target-box">.css() / .addClass()</div>
+    <div class="row">
+      <button type="button" id="btn-css">.css('background', purple)</button>
+      <button type="button" id="btn-class">.toggleClass('big')</button>
+      <button type="button" id="btn-attr">.attr('data-state', …)</button>
+      <button type="button" id="btn-text">.text() read</button>
+    </div>
+    <p class="muted">data-state: <code id="box-state">unset</code></p>
+  </section>
+
+  <!-- ============ 3. EFFECTS ============ -->
+  <section class="panel" aria-labelledby="fx-h">
+    <h2 id="fx-h">3. Effects</h2>
+    <div class="row">
+      <button type="button" id="fx-hide">.hide('slow')</button>
+      <button type="button" id="fx-show">.show('slow')</button>
+      <button type="button" id="fx-toggle">.toggle()</button>
+      <button type="button" id="fx-fade">.fadeOut() → .fadeIn()</button>
+      <button type="button" id="fx-slide">.slideToggle()</button>
+      <button type="button" id="fx-animate">.animate({ width })</button>
+    </div>
+    <div class="box" id="fx-box">effect target</div>
+    <div class="hidden-note" id="slide-box">
+      Slide target — <code>.slideToggle()</code> shows and hides with height animation.
+    </div>
+  </section>
+
+  <!-- ============ 4. EVENTS + COUNTER ============ -->
+  <section class="panel" aria-labelledby="ev-h">
+    <h2 id="ev-h">4. Events and a counter</h2>
+    <div class="row">
+      <button type="button" id="count-down">−1</button>
+      <strong id="count-value" style="font-size:1.6rem;">0</strong>
+      <button type="button" id="count-up">+1</button>
+      <button type="button" class="sec" id="count-reset">reset</button>
+    </div>
+    <div class="row">
+      <label for="echo-input" class="muted">Echo on input: </label>
+      <input type="text" id="echo-input" placeholder="type…">
+    </div>
+  </section>
+
+  <p class="muted">Day 23 — Digital Bangladesh Web Design Course (2020). Demo page.</p>
+
+  <!-- Page logic after the markup -->
+  <script src="script.js"></script>
+</body>
+</html>

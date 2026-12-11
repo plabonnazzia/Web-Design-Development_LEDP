@@ -1,0 +1,507 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: shikkha-core\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 11:11+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: shikkha-core\n"
+
+#: includes/shortcodes.php:467
+msgid "(posted within the last %d days)"
+msgstr ""
+
+#: includes/shortcodes.php:156
+msgid "11 digits starting with 01 (demo format)."
+msgstr ""
+
+#: includes/admin.php:142
+msgid "Actions"
+msgstr ""
+
+#: includes/cpt.php:26
+msgid "Add new course"
+msgstr ""
+
+#: includes/taxonomies.php:24
+msgid "Add new course level"
+msgstr ""
+
+#: includes/cpt.php:86
+msgid "Add new notice"
+msgstr ""
+
+#: includes/taxonomies.php:48
+msgid "Add new notice tag"
+msgstr ""
+
+#: includes/cpt.php:58
+msgid "Add new teacher"
+msgstr ""
+
+#: includes/shortcodes.php:67
+msgid "Admission application (demo)"
+msgstr ""
+
+#: includes/admin.php:94
+msgid "Admission applications"
+msgstr ""
+
+#: shikkha-core.php:94
+#: includes/admin.php:19
+msgid "Admissions"
+msgstr ""
+
+#: includes/taxonomies.php:71
+msgid "Advanced"
+msgstr ""
+
+#: includes/admin.php:109
+msgid "All"
+msgstr ""
+
+#: includes/taxonomies.php:22
+msgid "All course levels"
+msgstr ""
+
+#: includes/cpt.php:25
+msgid "All courses"
+msgstr ""
+
+#: includes/taxonomies.php:46
+msgid "All notice tags"
+msgstr ""
+
+#: includes/cpt.php:85
+msgid "All notices"
+msgstr ""
+
+#: includes/cpt.php:57
+msgid "All teachers"
+msgstr ""
+
+#: includes/admin.php:138
+msgid "Applicant"
+msgstr ""
+
+#: includes/admin.php:102
+msgid "Application deleted."
+msgstr ""
+
+#: includes/admin.php:140
+msgid "Applied"
+msgstr ""
+
+#: includes/shortcodes.php:347
+msgid "Applied on %s (demo record)."
+msgstr ""
+
+#: includes/db.php:269
+msgid "Approved"
+msgstr ""
+
+#: includes/taxonomies.php:69
+msgid "Beginner"
+msgstr ""
+
+#: includes/shortcodes.php:322
+msgid "Check status"
+msgstr ""
+
+#: includes/shortcodes.php:302
+msgid "Check your application"
+msgstr ""
+
+#: includes/admin.php:139
+msgid "Course"
+msgstr ""
+
+#: includes/cpt.php:23
+msgctxt "post type singular name"
+msgid "Course"
+msgstr ""
+
+#: includes/cpt.php:34
+msgid "Course archive"
+msgstr ""
+
+#: includes/cpt.php:36
+msgid "Course catalogue entries (demo data)."
+msgstr ""
+
+#: includes/meta-boxes.php:21
+msgid "Course details"
+msgstr ""
+
+#: includes/cpt.php:33
+msgid "Course image"
+msgstr ""
+
+#: includes/taxonomies.php:21
+msgctxt "taxonomy singular name"
+msgid "Course level"
+msgstr ""
+
+#: includes/taxonomies.php:26
+msgid "Course levels"
+msgstr ""
+
+#: includes/taxonomies.php:20
+msgctxt "taxonomy general name"
+msgid "Course levels"
+msgstr ""
+
+#: includes/shortcodes.php:161
+msgid "Course of interest"
+msgstr ""
+
+#: includes/cpt.php:24
+msgctxt "admin menu"
+msgid "Courses"
+msgstr ""
+
+#: includes/cpt.php:22
+msgctxt "post type general name"
+msgid "Courses"
+msgstr ""
+
+#: includes/cpt.php:91
+msgid "Dated announcements for the notice board (demo data)."
+msgstr ""
+
+#: includes/meta-boxes.php:253
+msgid "Days"
+msgstr ""
+
+#: includes/admin.php:191
+msgid "Delete"
+msgstr ""
+
+#: includes/admin.php:186
+msgid "Delete this application permanently?"
+msgstr ""
+
+#: includes/shortcodes.php:99
+msgid "Demo application: stored on this test site only, nothing was sent anywhere."
+msgstr ""
+
+#: includes/admin.php:96
+msgid "Demo data. Rows are stored in a custom table, not as posts."
+msgstr ""
+
+#: includes/shortcodes.php:181
+msgid "Demo form — no payment, no email, data stays on this test site."
+msgstr ""
+
+#: includes/meta-boxes.php:95
+msgid "Designation"
+msgstr ""
+
+#: includes/meta-boxes.php:66
+msgid "Duration (days)"
+msgstr ""
+
+#: includes/cpt.php:27
+msgid "Edit course"
+msgstr ""
+
+#: includes/taxonomies.php:23
+msgid "Edit course level"
+msgstr ""
+
+#: includes/cpt.php:87
+msgid "Edit notice"
+msgstr ""
+
+#: includes/taxonomies.php:47
+msgid "Edit notice tag"
+msgstr ""
+
+#: includes/cpt.php:59
+msgid "Edit teacher"
+msgstr ""
+
+#: includes/shortcodes.php:144
+msgid "Email"
+msgstr ""
+
+#: includes/meta-boxes.php:131
+msgid "Empty = use the publish date. The 7-day "NEW" badge reads this."
+msgstr ""
+
+#: includes/meta-boxes.php:61
+msgid "Fee (BDT, demo)"
+msgstr ""
+
+#: includes/meta-boxes.php:252
+msgid "Fee (demo)"
+msgstr ""
+
+#: includes/shortcodes.php:138
+msgid "Full name"
+msgstr ""
+
+#: includes/taxonomies.php:70
+msgid "Intermediate"
+msgstr ""
+
+#: includes/shortcodes.php:95
+msgid "Keep it — you need it (with your phone number) to check your status."
+msgstr ""
+
+#: includes/meta-boxes.php:104
+msgid "Lower numbers appear first."
+msgstr ""
+
+#: includes/shortcodes.php:173
+msgid "Message (optional)"
+msgstr ""
+
+#: includes/shortcodes.php:150
+#: includes/shortcodes.php:308
+msgid "Mobile number"
+msgstr ""
+
+#: includes/meta-boxes.php:71
+#: includes/meta-boxes.php:254
+msgid "Mode"
+msgstr ""
+
+#: includes/shortcodes.php:462
+msgid "NEW"
+msgstr ""
+
+#: includes/cpt.php:28
+msgid "New course"
+msgstr ""
+
+#: includes/admin.php:173
+msgid "New status"
+msgstr ""
+
+#: includes/admin.php:212
+msgid "Next"
+msgstr ""
+
+#: includes/shortcodes.php:355
+msgid "No application matches that phone number and reference. Check both and try again."
+msgstr ""
+
+#: includes/admin.php:147
+msgid "No applications yet. Submit the demo form to create one."
+msgstr ""
+
+#: includes/cpt.php:32
+msgid "No courses found in Trash."
+msgstr ""
+
+#: includes/cpt.php:31
+msgid "No courses found."
+msgstr ""
+
+#: includes/cpt.php:89
+msgid "No notices found."
+msgstr ""
+
+#: includes/shortcodes.php:500
+msgid "No notices published yet."
+msgstr ""
+
+#: includes/shortcodes.php:577
+msgid "No teacher profiles published yet."
+msgstr ""
+
+#: includes/cpt.php:61
+msgid "No teachers found."
+msgstr ""
+
+#: includes/shortcodes.php:163
+msgid "Not sure yet"
+msgstr ""
+
+#: includes/cpt.php:84
+msgctxt "post type singular name"
+msgid "Notice"
+msgstr ""
+
+#: includes/meta-boxes.php:127
+msgid "Notice date"
+msgstr ""
+
+#: includes/meta-boxes.php:39
+msgid "Notice settings"
+msgstr ""
+
+#: includes/taxonomies.php:45
+msgctxt "taxonomy singular name"
+msgid "Notice tag"
+msgstr ""
+
+#: includes/taxonomies.php:49
+msgid "Notice tags"
+msgstr ""
+
+#: includes/taxonomies.php:44
+msgctxt "taxonomy general name"
+msgid "Notice tags"
+msgstr ""
+
+#: includes/cpt.php:83
+msgctxt "post type general name"
+msgid "Notices"
+msgstr ""
+
+#: includes/db.php:268
+msgid "Pending"
+msgstr ""
+
+#: includes/shortcodes.php:107
+msgid "Phone must be 11 digits starting with 01 (e.g. 01XXXXXXXXX)."
+msgstr ""
+
+#: includes/meta-boxes.php:123
+msgid "Pin to the top of the notice board"
+msgstr ""
+
+#: includes/meta-boxes.php:286
+#: includes/meta-boxes.php:300
+msgid "Pinned"
+msgstr ""
+
+#: includes/shortcodes.php:476
+msgid "Pinned notice"
+msgstr ""
+
+#: includes/shortcodes.php:360
+msgid "Please enter both your phone number and your reference."
+msgstr ""
+
+#: includes/shortcodes.php:105
+msgid "Please fill in every required field correctly."
+msgstr ""
+
+#: includes/cpt.php:62
+msgid "Portrait"
+msgstr ""
+
+#: includes/shortcodes.php:487
+msgid "Posted %s · demo notice"
+msgstr ""
+
+#: includes/admin.php:211
+msgid "Previous"
+msgstr ""
+
+#: includes/admin.php:137
+msgid "Reference"
+msgstr ""
+
+#: includes/shortcodes.php:315
+msgid "Reference number"
+msgstr ""
+
+#: includes/db.php:270
+msgid "Rejected"
+msgstr ""
+
+#: includes/admin.php:182
+msgid "Save"
+msgstr ""
+
+#: includes/taxonomies.php:25
+msgid "Search course levels"
+msgstr ""
+
+#: includes/cpt.php:30
+msgid "Search courses"
+msgstr ""
+
+#: includes/cpt.php:88
+msgid "Search notices"
+msgstr ""
+
+#: includes/cpt.php:60
+msgid "Search teachers"
+msgstr ""
+
+#: includes/admin.php:18
+msgid "Shikkha admissions"
+msgstr ""
+
+#: includes/meta-boxes.php:101
+msgid "Sort order"
+msgstr ""
+
+#: includes/admin.php:141
+msgid "Status"
+msgstr ""
+
+#: includes/admin.php:100
+msgid "Status updated."
+msgstr ""
+
+#: includes/shortcodes.php:338
+msgid "Status:"
+msgstr ""
+
+#: includes/shortcodes.php:68
+msgid "Submit application"
+msgstr ""
+
+#: includes/cpt.php:56
+msgctxt "post type singular name"
+msgid "Teacher"
+msgstr ""
+
+#: includes/meta-boxes.php:30
+msgid "Teacher details"
+msgstr ""
+
+#: includes/cpt.php:55
+msgctxt "post type general name"
+msgid "Teachers"
+msgstr ""
+
+#: includes/cpt.php:64
+msgid "Teaching staff profiles (demo data)."
+msgstr ""
+
+#: includes/shortcodes.php:87
+msgid "Thank you — your application was received."
+msgstr ""
+
+#: includes/shortcodes.php:106
+msgid "That email address does not look valid."
+msgstr ""
+
+#: includes/shortcodes.php:109
+msgid "The application could not be saved. Please try again later."
+msgstr ""
+
+#: includes/admin.php:104
+msgid "The change did not apply. The record may no longer exist."
+msgstr ""
+
+#: includes/cpt.php:29
+msgid "View course"
+msgstr ""
+
+#: includes/admin.php:38
+msgid "You are not allowed to change applications."
+msgstr ""
+
+#: includes/shortcodes.php:91
+msgid "Your reference number is:"
+msgstr ""
+
+#: includes/shortcodes.php:108
+msgid "Your session expired — please submit the form again."
+msgstr ""
+
+#: includes/meta-boxes.php:98
+msgid "e.g. Instructor, Web Technologies"
+msgstr ""

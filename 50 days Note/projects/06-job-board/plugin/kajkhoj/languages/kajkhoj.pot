@@ -1,0 +1,620 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: kajkhoj\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 10:33+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: kajkhoj\n"
+
+#: includes/applications.php:224
+msgid "%1$s — %2$s"
+msgstr ""
+
+#: includes/applications.php:173
+msgid "A couple of sentences, please."
+msgstr ""
+
+#: includes/submit.php:249
+msgid "A few sentences, please — at least 40 characters."
+msgstr ""
+
+#: includes/applications.php:110
+msgid "A link only — this demo does not accept file uploads."
+msgstr ""
+
+#: includes/submit.php:74
+msgid "A moderator will check it before it appears on the board. Your reference is"
+msgstr ""
+
+#: includes/cpt.php:146
+msgid "Accounts and finance"
+msgstr ""
+
+#: includes/moderation.php:211
+#: includes/moderation.php:241
+msgid "Actions"
+msgstr ""
+
+#: includes/cpt.php:20
+msgid "Add job"
+msgstr ""
+
+#: includes/meta.php:66
+msgid "After this date the job is marked expired automatically."
+msgstr ""
+
+#: includes/shortcodes.php:42
+#: includes/shortcodes.php:54
+#: includes/shortcodes.php:66
+msgid "Any"
+msgstr ""
+
+#: includes/moderation.php:238
+#: includes/moderation.php:304
+msgid "Applicant"
+msgstr ""
+
+#: includes/cpt.php:46
+msgid "Application"
+msgstr ""
+
+#: includes/moderation.php:157
+msgid "Application rejected."
+msgstr ""
+
+#: includes/applications.php:52
+msgid "Application sent"
+msgstr ""
+
+#: includes/moderation.php:156
+msgid "Application shortlisted."
+msgstr ""
+
+#: includes/cpt.php:45
+#: includes/cpt.php:47
+msgid "Applications"
+msgstr ""
+
+#: includes/meta.php:70
+msgid "Applications go to (email)"
+msgstr ""
+
+#: includes/submit.php:166
+msgid "Applications to (email)"
+msgstr ""
+
+#: includes/meta.php:64
+#: includes/submit.php:158
+msgid "Apply by"
+msgstr ""
+
+#: includes/applications.php:19
+msgid "Apply for this job"
+msgstr ""
+
+#: includes/moderation.php:221
+msgid "Approve"
+msgstr ""
+
+#: includes/moderation.php:240
+msgid "CV"
+msgstr ""
+
+#: includes/applications.php:108
+msgid "CV or portfolio link"
+msgstr ""
+
+#: includes/shortcodes.php:40
+#: includes/submit.php:113
+msgid "Category"
+msgstr ""
+
+#: includes/cpt.php:159
+#: includes/schema.php:52
+msgid "Chattogram"
+msgstr ""
+
+#: includes/submit.php:115
+msgid "Choose"
+msgstr ""
+
+#: includes/shortcodes.php:90
+msgid "Clear"
+msgstr ""
+
+#: includes/meta.php:263
+msgid "Closed on %s"
+msgstr ""
+
+#: includes/moderation.php:210
+#: includes/moderation.php:353
+msgid "Closes"
+msgstr ""
+
+#: includes/meta.php:274
+msgid "Closes %1$s (%2$d day left)"
+msgstr ""
+
+#: includes/meta.php:269
+msgid "Closes today"
+msgstr ""
+
+#: includes/query.php:16
+msgid "Closing soonest"
+msgstr ""
+
+#: includes/meta.php:50
+#: includes/moderation.php:209
+#: includes/moderation.php:351
+#: includes/submit.php:106
+msgid "Company"
+msgstr ""
+
+#: includes/moderation.php:306
+msgid "Contact"
+msgstr ""
+
+#: includes/cpt.php:174
+msgid "Contract"
+msgstr ""
+
+#: includes/meta.php:51
+msgid "Demo Textiles Ltd (fictional)"
+msgstr ""
+
+#: includes/submit.php:180
+msgid "Demo board: fictional jobs only, no fees, no real employer."
+msgstr ""
+
+#: includes/submit.php:77
+msgid "Demo site — nobody will actually moderate it, and nothing is emailed."
+msgstr ""
+
+#: includes/applications.php:120
+msgid "Demo site — nothing is emailed."
+msgstr ""
+
+#: includes/submit.php:172
+msgid "Description"
+msgstr ""
+
+#: includes/cpt.php:160
+msgid "Dhaka"
+msgstr ""
+
+#: includes/cpt.php:21
+msgid "Edit job"
+msgstr ""
+
+#: includes/cpt.php:147
+msgid "Education"
+msgstr ""
+
+#: includes/applications.php:97
+msgid "Email"
+msgstr ""
+
+#: includes/cpt.php:104
+#: includes/submit.php:137
+msgid "Employment type"
+msgstr ""
+
+#: includes/cpt.php:103
+msgid "Employment types"
+msgstr ""
+
+#: includes/meta.php:75
+msgid "Experience"
+msgstr ""
+
+#: includes/cpt.php:127
+msgctxt "post status"
+msgid "Expired"
+msgstr ""
+
+#: includes/moderation.php:194
+msgid "Expiry sweep runs daily; next run %s. Jobs past their closing date are flipped to “Expired” and leave the board, but their URLs keep working."
+msgstr ""
+
+#: includes/applications.php:86
+msgid "Fax"
+msgstr ""
+
+#: includes/shortcodes.php:88
+msgid "Filter jobs"
+msgstr ""
+
+#: includes/submit.php:87
+msgid "Free for a demo board. Jobs appear after review, and run until their closing date."
+msgstr ""
+
+#: includes/cpt.php:172
+msgid "Full-time"
+msgstr ""
+
+#: includes/cpt.php:149
+msgid "Garments and textile"
+msgstr ""
+
+#: includes/submit.php:210
+msgid "Give the job a title."
+msgstr ""
+
+#: includes/cpt.php:148
+msgid "Healthcare"
+msgstr ""
+
+#: includes/query.php:17
+msgid "Highest salary"
+msgstr ""
+
+#: includes/cpt.php:144
+msgid "IT and software"
+msgstr ""
+
+#: includes/cpt.php:175
+msgid "Internship"
+msgstr ""
+
+#: includes/applications.php:53
+msgid "It sits in the application queue until a moderator shortlists or rejects it. This is a demo — nobody reads it."
+msgstr ""
+
+#: includes/cpt.php:19
+#: includes/moderation.php:208
+#: includes/moderation.php:239
+#: includes/moderation.php:305
+msgid "Job"
+msgstr ""
+
+#: includes/cpt.php:71
+msgid "Job categories"
+msgstr ""
+
+#: includes/cpt.php:72
+msgid "Job category"
+msgstr ""
+
+#: includes/meta.php:31
+msgid "Job facts"
+msgstr ""
+
+#: includes/moderation.php:155
+msgid "Job marked expired."
+msgstr ""
+
+#: includes/moderation.php:153
+msgid "Job published."
+msgstr ""
+
+#: includes/moderation.php:154
+msgid "Job rejected and moved to drafts."
+msgstr ""
+
+#: includes/submit.php:72
+msgid "Job submitted for review"
+msgstr ""
+
+#: includes/submit.php:101
+msgid "Job title"
+msgstr ""
+
+#: includes/shortcodes.php:36
+msgid "Job title or company…"
+msgstr ""
+
+#: includes/cpt.php:18
+#: includes/cpt.php:24
+msgid "Jobs"
+msgstr ""
+
+#: includes/moderation.php:200
+msgid "Jobs waiting for review"
+msgstr ""
+
+#: includes/cpt.php:25
+msgid "Kajkhoj"
+msgstr ""
+
+#: includes/shortcodes.php:35
+msgid "Keyword"
+msgstr ""
+
+#: includes/meta.php:60
+msgid "Leave both empty for "negotiable"."
+msgstr ""
+
+#: includes/cpt.php:88
+#: includes/shortcodes.php:52
+#: includes/submit.php:125
+msgid "Location"
+msgstr ""
+
+#: includes/cpt.php:87
+msgid "Locations"
+msgstr ""
+
+#: includes/shortcodes.php:74
+msgid "Min salary (৳/month)"
+msgstr ""
+
+#: includes/applications.php:102
+msgid "Mobile"
+msgstr ""
+
+#: includes/moderation.php:21
+#: includes/moderation.php:22
+#: includes/moderation.php:184
+msgid "Moderation"
+msgstr ""
+
+#: includes/meta.php:204
+msgid "Negotiable"
+msgstr ""
+
+#: includes/cpt.php:200
+#: includes/moderation.php:337
+msgid "New"
+msgstr ""
+
+#: includes/moderation.php:230
+msgid "New applications"
+msgstr ""
+
+#: includes/query.php:15
+msgid "Newest first"
+msgstr ""
+
+#: includes/moderation.php:233
+msgid "No applications waiting."
+msgstr ""
+
+#: includes/meta.php:255
+msgid "No closing date"
+msgstr ""
+
+#: includes/shortcodes.php:148
+msgid "No jobs match those filters. Try a wider salary or a different location."
+msgstr ""
+
+#: includes/cpt.php:23
+msgid "No jobs yet."
+msgstr ""
+
+#: includes/submit.php:127
+msgid "Not specified"
+msgstr ""
+
+#: includes/moderation.php:158
+msgid "Nothing changed."
+msgstr ""
+
+#: includes/moderation.php:203
+msgid "Nothing waiting."
+msgstr ""
+
+#: includes/moderation.php:255
+msgid "Open link"
+msgstr ""
+
+#: includes/cpt.php:173
+msgid "Part-time"
+msgstr ""
+
+#: includes/submit.php:218
+msgid "Pick a category."
+msgstr ""
+
+#: includes/submit.php:236
+msgid "Pick a closing date."
+msgstr ""
+
+#: includes/submit.php:57
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: includes/applications.php:41
+msgid "Please check your name, email and message."
+msgstr ""
+
+#: includes/applications.php:150
+msgid "Please give your name."
+msgstr ""
+
+#: includes/submit.php:244
+msgid "Please keep the closing date within 90 days."
+msgstr ""
+
+#: includes/submit.php:45
+msgid "Post a job"
+msgstr ""
+
+#: includes/applications.php:73
+msgid "Prefer email? Send it to %s."
+msgstr ""
+
+#: includes/moderation.php:308
+msgid "Received"
+msgstr ""
+
+#: includes/meta.php:90
+msgid "Reference"
+msgstr ""
+
+#: includes/moderation.php:222
+#: includes/moderation.php:262
+msgid "Reject"
+msgstr ""
+
+#: includes/cpt.php:202
+msgid "Rejected"
+msgstr ""
+
+#: includes/cpt.php:162
+msgid "Remote"
+msgstr ""
+
+#: includes/meta.php:85
+msgid "Remote-friendly"
+msgstr ""
+
+#: includes/moderation.php:352
+msgid "Salary"
+msgstr ""
+
+#: includes/meta.php:55
+msgid "Salary from (BDT / month)"
+msgstr ""
+
+#: includes/submit.php:148
+msgid "Salary from (৳/month)"
+msgstr ""
+
+#: includes/submit.php:153
+msgid "Salary to (৳/month)"
+msgstr ""
+
+#: includes/cpt.php:145
+msgid "Sales and marketing"
+msgstr ""
+
+#: includes/cpt.php:22
+msgid "Search jobs"
+msgstr ""
+
+#: includes/applications.php:119
+msgid "Send application"
+msgstr ""
+
+#: includes/moderation.php:261
+msgid "Shortlist"
+msgstr ""
+
+#: includes/cpt.php:201
+msgid "Shortlisted"
+msgstr ""
+
+#: includes/shortcodes.php:79
+msgid "Sort"
+msgstr ""
+
+#: includes/moderation.php:307
+msgid "State"
+msgstr ""
+
+#: includes/submit.php:179
+msgid "Submit for review"
+msgstr ""
+
+#: includes/cpt.php:161
+msgid "Sylhet"
+msgstr ""
+
+#: includes/applications.php:161
+msgid "That does not look like a mobile number."
+msgstr ""
+
+#: includes/submit.php:232
+msgid "That email address does not look right."
+msgstr ""
+
+#: includes/applications.php:154
+msgid "That email does not look right."
+msgstr ""
+
+#: includes/submit.php:58
+msgid "That form had expired. Please fill it in again."
+msgstr ""
+
+#: includes/applications.php:42
+msgid "That form had expired. Please try again."
+msgstr ""
+
+#: includes/submit.php:59
+msgid "That is three jobs in an hour from this connection. Try again later, or email the board."
+msgstr ""
+
+#: includes/submit.php:242
+msgid "The closing date is in the past."
+msgstr ""
+
+#: includes/applications.php:43
+msgid "This job has closed."
+msgstr ""
+
+#: includes/applications.php:65
+msgid "This job is closed, so applications are off. The listing stays up so the link you saved still tells you what happened."
+msgstr ""
+
+#: includes/applications.php:146
+msgid "This job is not open."
+msgstr ""
+
+#: includes/shortcodes.php:64
+msgid "Type"
+msgstr ""
+
+#: includes/applications.php:169
+msgid "Use a full http(s) link."
+msgstr ""
+
+#: includes/submit.php:168
+msgid "Use an example.com address — this is a demo board."
+msgstr ""
+
+#: includes/meta.php:78
+msgid "Vacancies"
+msgstr ""
+
+#: includes/applications.php:44
+msgid "We could not save that. Please email the employer directly."
+msgstr ""
+
+#: includes/submit.php:60
+msgid "We could not save that. Please try again."
+msgstr ""
+
+#: includes/submit.php:95
+msgid "Website"
+msgstr ""
+
+#: includes/submit.php:175
+msgid "What the person will do, and what they should know. Plain text; no HTML."
+msgstr ""
+
+#: includes/submit.php:214
+msgid "Who is hiring?"
+msgstr ""
+
+#: includes/applications.php:114
+msgid "Why you? (a few lines)"
+msgstr ""
+
+#: includes/moderation.php:145
+msgid "You are not allowed to moderate jobs."
+msgstr ""
+
+#: includes/applications.php:92
+msgid "Your name"
+msgstr ""
+
+#: includes/moderation.php:195
+msgid "not scheduled"
+msgstr ""
+
+#: includes/meta.php:58
+msgid "to"
+msgstr ""
+
+#: includes/meta.php:210
+msgid "৳%1$s – ৳%2$s / month"
+msgstr ""
+
+#: includes/meta.php:220
+msgid "৳%s / month"
+msgstr ""

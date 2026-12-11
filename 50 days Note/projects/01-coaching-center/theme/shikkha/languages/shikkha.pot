@@ -1,0 +1,526 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: shikkha\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 11:11+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: shikkha\n"
+
+#: comments.php:27
+msgid "%s comment"
+msgstr ""
+
+#: inc/template-tags.php:180
+msgid "%s days"
+msgstr ""
+
+#: search.php:31
+msgid "%s result found."
+msgstr ""
+
+#: inc/template-tags.php:128
+msgid "(posted within the last 7 days)"
+msgstr ""
+
+#: inc/customizer.php:133
+msgid "A demo coaching centre in Chattogram, built as a course project — 50 days of web design."
+msgstr ""
+
+#: inc/block-patterns.php:156
+msgid "Accent amber"
+msgstr ""
+
+#: front-page.php:172
+msgid "Activate the Shikkha Core plugin to see the notices, courses, teachers and the admission form on this page."
+msgstr ""
+
+#: inc/block-patterns.php:75
+msgid "Add the [shikkha_notices count="4"] shortcode here — it prints the latest notices with a NEW badge for anything posted in the last seven days."
+msgstr ""
+
+#: sidebar.php:20
+msgid "Add widgets in Appearance → Widgets"
+msgstr ""
+
+#: front-page.php:145
+#: inc/block-patterns.php:82
+msgid "Admission open (demo)"
+msgstr ""
+
+#: inc/block-patterns.php:41
+msgid "Admission open for the 2026 batch"
+msgstr ""
+
+#: front-page.php:76
+msgid "All details are fictional demo data."
+msgstr ""
+
+#: front-page.php:62
+msgid "All notices"
+msgstr ""
+
+#: single.php:44
+msgid "Apply for this course (demo)"
+msgstr ""
+
+#: inc/customizer.php:44
+#: inc/customizer.php:134
+msgid "Apply now"
+msgstr ""
+
+#: front-page.php:36
+msgid "Apply online"
+msgstr ""
+
+#: front-page.php:157
+msgid "Apply online (demo)"
+msgstr ""
+
+#: archive.php:52
+msgid "Archive pages"
+msgstr ""
+
+#: 404.php:32
+msgid "Back to the homepage"
+msgstr ""
+
+#: inc/customizer.php:61
+msgid "Basic HTML allowed."
+msgstr ""
+
+#: inc/block-patterns.php:191
+msgid "Black"
+msgstr ""
+
+#: inc/block-patterns.php:86
+msgid "Call 01XXXXXXXXX or use the admission form. All contact details in this demo are fictional."
+msgstr ""
+
+#: inc/customizer.php:53
+msgid "Call-to-action URL"
+msgstr ""
+
+#: inc/customizer.php:46
+msgid "Call-to-action label"
+msgstr ""
+
+#: front-page.php:161
+msgid "Check your application"
+msgstr ""
+
+#: front-page.php:44
+msgid "Classroom illustration (demo)"
+msgstr ""
+
+#: comments.php:57
+msgid "Comments are closed."
+msgstr ""
+
+#: inc/template-tags.php:45
+msgid "Contact"
+msgstr ""
+
+#: footer.php:64
+msgid "Contact (dummy)"
+msgstr ""
+
+#: inc/block-patterns.php:54
+msgid "Contact us"
+msgstr ""
+
+#: front-page.php:85
+#: inc/template-tags.php:33
+msgid "Courses"
+msgstr ""
+
+#: inc/block-patterns.php:37
+msgid "DEMO COACHING CENTRE"
+msgstr ""
+
+#: footer.php:67
+#: front-page.php:73
+msgid "Demo Plaza, Agrabad, Chattogram"
+msgstr ""
+
+#: front-page.php:24
+msgid "Demo coaching centre · Chattogram"
+msgstr ""
+
+#: footer.php:25
+msgid "Demo coaching-centre site."
+msgstr ""
+
+#: inc/template-tags.php:189
+msgid "Demo fee: BDT %s"
+msgstr ""
+
+#: inc/customizer.php:136
+msgid "Demo site — no real institution is represented."
+msgstr ""
+
+#: inc/customizer.php:40
+msgid "Empty = site tagline."
+msgstr ""
+
+#: inc/customizer.php:33
+msgid "Empty = site title."
+msgstr ""
+
+#: inc/customizer.php:54
+msgid "Empty = the contact page."
+msgstr ""
+
+#: inc/block-patterns.php:45
+msgid "Fifty days of hands-on web design. This is a demo site: no real institution, no real fees."
+msgstr ""
+
+#: functions.php:86
+msgid "Footer column 1"
+msgstr ""
+
+#: functions.php:87
+msgid "Footer column 2"
+msgstr ""
+
+#: functions.php:88
+msgid "Footer column 3"
+msgstr ""
+
+#: functions.php:60
+msgid "Footer menu"
+msgstr ""
+
+#: footer.php:38
+msgid "Footer navigation"
+msgstr ""
+
+#: inc/customizer.php:60
+msgid "Footer note"
+msgstr ""
+
+#: inc/block-patterns.php:117
+msgid "Graphic Design Basics"
+msgstr ""
+
+#: inc/block-patterns.php:109
+msgid "HTML, CSS, Bootstrap, JavaScript and WordPress. 50 days (demo)."
+msgstr ""
+
+#: inc/block-patterns.php:33
+msgid "Headline, one sentence of copy and two buttons. Use it at the top of a page."
+msgstr ""
+
+#: inc/customizer.php:23
+msgid "Hero copy, the admission call-to-action, and dark-mode behaviour."
+msgstr ""
+
+#: inc/customizer.php:39
+msgid "Hero text"
+msgstr ""
+
+#: inc/customizer.php:32
+msgid "Hero title"
+msgstr ""
+
+#: inc/block-patterns.php:32
+msgid "Hero with call to action"
+msgstr ""
+
+#: inc/template-tags.php:29
+msgid "Home"
+msgstr ""
+
+#: inc/template-tags.php:159
+msgid "Hybrid"
+msgstr ""
+
+#: inc/block-patterns.php:161
+msgid "Ink"
+msgstr ""
+
+#: 404.php:37
+msgid "Latest notices"
+msgstr ""
+
+#: inc/block-patterns.php:121
+msgid "Layout, colour and typography fundamentals. 30 days (demo)."
+msgstr ""
+
+#: comments.php:64
+msgid "Leave a comment (demo site)"
+msgstr ""
+
+#: footer.php:97
+msgid "Legal"
+msgstr ""
+
+#: functions.php:61
+msgid "Legal links"
+msgstr ""
+
+#: inc/block-patterns.php:171
+msgid "Line"
+msgstr ""
+
+#: inc/block-patterns.php:166
+msgid "Muted text"
+msgstr ""
+
+#: inc/template-tags.php:127
+msgid "NEW"
+msgstr ""
+
+#: comments.php:49
+msgid "Newer comments"
+msgstr ""
+
+#: archive.php:51
+#: index.php:41
+#: search.php:62
+#: single.php:93
+msgid "Next"
+msgstr ""
+
+#: front-page.php:129
+msgid "No courses published yet — import the demo content to see the layout."
+msgstr ""
+
+#: template-parts/content-none.php:20
+msgid "No results for “%s”. Try a shorter or different phrase."
+msgstr ""
+
+#: sidebar.php:17
+msgid "No widgets in this sidebar yet."
+msgstr ""
+
+#: template-parts/content-none.php:13
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content-none.php:28
+msgid "Nothing matched here. Try a search instead."
+msgstr ""
+
+#: front-page.php:57
+#: inc/block-patterns.php:71
+msgid "Notice board"
+msgstr ""
+
+#: inc/block-patterns.php:65
+msgid "Notice board with a callout"
+msgstr ""
+
+#: inc/template-tags.php:41
+msgid "Notices"
+msgstr ""
+
+#: inc/template-tags.php:162
+msgid "Offline"
+msgstr ""
+
+#: comments.php:48
+msgid "Older comments"
+msgstr ""
+
+#: inc/template-tags.php:157
+msgid "Online"
+msgstr ""
+
+#: page.php:51
+#: single.php:70
+msgid "Page"
+msgstr ""
+
+#: inc/template-tags.php:144
+msgid "Pinned notice"
+msgstr ""
+
+#: index.php:42
+msgid "Posts navigation"
+msgstr ""
+
+#: archive.php:50
+#: index.php:40
+#: search.php:61
+#: single.php:92
+msgid "Previous"
+msgstr ""
+
+#: inc/block-patterns.php:151
+msgid "Primary blue"
+msgstr ""
+
+#: functions.php:59
+msgid "Primary menu"
+msgstr ""
+
+#: header.php:39
+msgid "Primary navigation"
+msgstr ""
+
+#: front-page.php:69
+msgid "Quick info (demo)"
+msgstr ""
+
+#: front-page.php:67
+msgid "Quick information"
+msgstr ""
+
+#: footer.php:40
+msgid "Quick links"
+msgstr ""
+
+#: inc/template-tags.php:210
+msgid "Read more"
+msgstr ""
+
+#: front-page.php:71
+msgid "Sat–Thu, 10:00–20:00"
+msgstr ""
+
+#: searchform.php:31
+msgid "Search"
+msgstr ""
+
+#: searchform.php:27
+msgid "Search courses, notices…"
+msgstr ""
+
+#: search.php:63
+msgid "Search pages"
+msgstr ""
+
+#: search.php:21
+msgid "Search results for “%s”"
+msgstr ""
+
+#: searchform.php:18
+msgid "Search this site"
+msgstr ""
+
+#: front-page.php:146
+msgid "Seats are limited in this fictional scenario. Submit the form below and you will get a demo reference number."
+msgstr ""
+
+#: inc/block-patterns.php:25
+msgid "Shikkha"
+msgstr ""
+
+#: inc/customizer.php:22
+msgid "Shikkha options"
+msgstr ""
+
+#: archive.php:64
+#: functions.php:85
+#: index.php:54
+#: page.php:68
+#: single.php:106
+msgid "Sidebar"
+msgstr ""
+
+#: header.php:24
+msgid "Skip to main content"
+msgstr ""
+
+#: inc/customizer.php:99
+msgid "Start in dark mode"
+msgstr ""
+
+#: inc/block-patterns.php:176
+msgid "Surface"
+msgstr ""
+
+#: inc/block-patterns.php:181
+msgid "Surface alt"
+msgstr ""
+
+#: header.php:56
+msgid "Switch theme"
+msgstr ""
+
+#: front-page.php:138
+#: inc/template-tags.php:37
+msgid "Teachers"
+msgstr ""
+
+#: 404.php:20
+msgid "That page is not here"
+msgstr ""
+
+#: functions.php:300
+msgid "The Shikkha Core plugin is not active, so courses, teachers, notices and the admission form are unavailable. Install and activate it to complete this demo site."
+msgstr ""
+
+#: 404.php:23
+msgid "The link may be old, or the page may have been renamed. Try a search, or use the menu above."
+msgstr ""
+
+#: header.php:58
+msgid "Theme"
+msgstr ""
+
+#: inc/block-patterns.php:133
+msgid "Themes, plugins and custom post types. 40 days (demo)."
+msgstr ""
+
+#: template-parts/content-none.php:26
+msgid "There are no posts yet."
+msgstr ""
+
+#: inc/block-patterns.php:98
+msgid "Three course cards"
+msgstr ""
+
+#: inc/block-patterns.php:99
+msgid "Three equal columns with a heading, a short description and a link. Good for a page that is not using the course archive."
+msgstr ""
+
+#: header.php:34
+msgid "Toggle primary navigation"
+msgstr ""
+
+#: inc/block-patterns.php:66
+msgid "Two columns: announcements on the left, an admission callout on the right."
+msgstr ""
+
+#: front-page.php:33
+#: inc/block-patterns.php:50
+msgid "View courses"
+msgstr ""
+
+#: inc/customizer.php:100
+msgid "Visitors can still toggle; this sets the first impression."
+msgstr ""
+
+#: inc/block-patterns.php:105
+msgid "Web Design Professional"
+msgstr ""
+
+#: inc/block-patterns.php:186
+msgid "White"
+msgstr ""
+
+#: inc/block-patterns.php:129
+msgid "WordPress Development"
+msgstr ""
+
+#: comments.php:65
+msgid "Your email is never published."
+msgstr ""
+
+#: inc/template-tags.php:213
+msgid "about %s"
+msgstr ""
+
+#: footer.php:89
+msgid "© %1$s %2$s. Built for a course portfolio; demo content only."
+msgstr ""
+
+#: front-page.php:28
+msgid "৫০ দিনের ওয়েব ডিজাইন কোর্স — এটি একটি ডেমো ওয়েবসাইট, কোনো প্রকৃত প্রতিষ্ঠান নয়।"
+msgstr ""

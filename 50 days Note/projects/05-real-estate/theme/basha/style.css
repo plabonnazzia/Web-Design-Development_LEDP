@@ -1,0 +1,19 @@
+/*
+Theme Name: Basha
+Theme URI: https://github.com/plabonnazzia/wordpress-web-design-50-days/tree/main/projects/05-real-estate
+Author: plabonnazzia
+Author URI: https://github.com/plabonnazzia
+Description: A property-listing theme for a fictional Chattogram estate agency. Filter by area, type, purpose, price and bedrooms; every filter is a URL you can share. Built for the 50-day course as project 05 — demo content only.
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 7.2
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: basha
+Tags: real-estate, custom-colors, custom-menu, custom-logo, block-patterns, full-width-template, translation-ready
+*/
+
+/* Front-end styles live in assets/css/theme.css (enqueued in functions.php).
+   This file is the theme header and nothing else, so the WordPress theme
+   screen loads instantly and there is exactly one place to look for styles. */

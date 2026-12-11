@@ -1,0 +1,17 @@
+/*
+Theme Name:   Sheba
+Theme URI:    https://github.com/plabonnazzia/Web-design-Course
+Description:  A calm clinic theme: teal and warm paper, doctor cards with live "next free" slots, an appointment form and a reference lookup. Pairs with the Sheba Core plugin.
+Version:      1.0.0
+Requires at least: 6.0
+Tested up to: 7.2
+Requires PHP: 8.0
+Author:       plabonnazzia
+Author URI:   https://github.com/plabonnazzia
+License:      GPL-2.0-or-later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  sheba
+Tags:         healthcare, medical, custom-menu, custom-logo, featured-images, translation-ready, block-patterns, accessibility-ready
+*/
+
+/* Header only. The styles are in assets/css/theme.css — enqueued in functions.php. */

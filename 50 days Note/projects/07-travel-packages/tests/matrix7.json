@@ -1,0 +1,667 @@
+[
+ [
+  "A1 /tours/ returns 200",
+  "PASS",
+  "200"
+ ],
+ [
+  "A2 the archive holds 9 tours",
+  "PASS",
+  "9 cards"
+ ],
+ [
+  "A3 a draft tour is invisible",
+  "PASS",
+  ""
+ ],
+ [
+  "A4 a tour with no dates is still listed",
+  "PASS",
+  "no departures"
+ ],
+ [
+  "A5 the site notice from the Customizer renders",
+  "PASS",
+  ""
+ ],
+ [
+  "A6 the filter form is on the archive",
+  "PASS",
+  ""
+ ],
+ [
+  "A7 ?region=sundarbans = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A8 ?region=hill-tracts = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A9 ?style=cruise = 3",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A10 ?duration=short (2–3 days) = 3",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "A11 ?duration=medium (4–6 days) = 5",
+  "PASS",
+  "5 cards"
+ ],
+ [
+  "A12 ?duration=long (7+ days) = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A13 ?max_price=10000 = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A14 ?month=2027-01 = 7",
+  "PASS",
+  "7 cards"
+ ],
+ [
+  "A15 ?month=2027-12 = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A16 ?region=coastal&max_price=10000 = 1",
+  "PASS",
+  "1 cards"
+ ],
+ [
+  "A17 unknown region ignored = 9",
+  "PASS",
+  "9 cards"
+ ],
+ [
+  "A18 ?q=haor = 2",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "A19 sort=price puts the ৳6,800 weekend first",
+  "PASS",
+  ""
+ ],
+ [
+  "A20 sort=price-hi puts the ৳26,500 week first",
+  "PASS",
+  ""
+ ],
+ [
+  "A21 sort=shortest puts the 2-day trip first",
+  "PASS",
+  ""
+ ],
+ [
+  "A22 sort=soonest puts the trip departing 3 Jan first",
+  "PASS",
+  ""
+ ],
+ [
+  "A23 the filter dropdowns keep the choice",
+  "PASS",
+  ""
+ ],
+ [
+  "A24 no PHP notices on the board",
+  "PASS",
+  ""
+ ],
+ [
+  "A25 a tour with no dates says so on the quote form",
+  "PASS",
+  ""
+ ],
+ [
+  "B1 REST quote answers 200 and ok:true",
+  "PASS",
+  "200"
+ ],
+ [
+  "B2 unit price = round(18500 × 1.15) = 21275",
+  "PASS",
+  "21275"
+ ],
+ [
+  "B3 the season is named",
+  "PASS",
+  "peak"
+ ],
+ [
+  "B4 2 adults pay 42550",
+  "PASS",
+  "42550"
+ ],
+ [
+  "B5 deposit is the 30% rounded up to the next ৳100",
+  "PASS",
+  "12800"
+ ],
+ [
+  "B6 balance = total − deposit",
+  "PASS",
+  "29750"
+ ],
+ [
+  "B7 5 paying travellers get the 5% group discount",
+  "PASS",
+  "5"
+ ],
+ [
+  "B8 ...and the discount amount matches an independent calc",
+  "PASS",
+  "4255"
+ ],
+ [
+  "B9 child fare is 60% of the adult fare",
+  "PASS",
+  "12765"
+ ],
+ [
+  "B10 the pickup extra is ৳2,500",
+  "PASS",
+  "2500"
+ ],
+ [
+  "B11 the total matches the second implementation",
+  "PASS",
+  "96110"
+ ],
+ [
+  "B12 the deposit matches too",
+  "PASS",
+  "28900"
+ ],
+ [
+  "B13 7 travellers get 10% off",
+  "PASS",
+  "10"
+ ],
+ [
+  "B14 ...and the arithmetic still agrees",
+  "PASS",
+  "134032 vs 134032"
+ ],
+ [
+  "B15 the monsoon band is −10%",
+  "PASS",
+  "monsoon"
+ ],
+ [
+  "B16 ...and the departure's own −1,200 is applied on top",
+  "PASS",
+  "15450"
+ ],
+ [
+  "B17 infants cost nothing but still count as travellers",
+  "PASS",
+  "{\"adults\": 2, \"children\": 0, \"infants\": 2, \"paying\": 2, \"total\": 4}"
+ ],
+ [
+  "B18 the single supplement uses the package's own figure",
+  "PASS",
+  "6000"
+ ],
+ [
+  "B19 two single rooms cost twice the supplement",
+  "PASS",
+  "12000"
+ ],
+ [
+  "B20 13 travellers on a 12-seat date is refused",
+  "PASS",
+  "{\"seats\": \"Only 12 seats are left on that date.\"}"
+ ],
+ [
+  "B21 above max_group is refused",
+  "PASS",
+  "{\"group\": \"This tour takes at most 16 travellers per departu"
+ ],
+ [
+  "B22 one traveller on a 2-person minimum is refused",
+  "PASS",
+  "{\"group\": \"This tour runs with at least 2 paying travellers."
+ ],
+ [
+  "B23 a date that is not a departure is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B24 an unknown tour is a 404",
+  "PASS",
+  "404"
+ ],
+ [
+  "B25 zero adults is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "B26 the first call is a cache miss",
+  "PASS",
+  "miss"
+ ],
+ [
+  "B27 the second call is a cache hit",
+  "PASS",
+  "hit"
+ ],
+ [
+  "B28 saving the tour invalidates the cache",
+  "PASS",
+  "version 100"
+ ],
+ [
+  "B29 /tours lists all 9 published tours",
+  "PASS",
+  "9"
+ ],
+ [
+  "B30 a listed tour carries price, next date and taxonomies",
+  "PASS",
+  "{\"from_price\": 17300, \"next_date\": \"2027-01-08\", \"regions\": [\"sundarbans\"]}"
+ ],
+ [
+  "B31 POST to a read-only route is refused",
+  "PASS",
+  "404"
+ ],
+ [
+  "B32 the endpoint needs no login",
+  "PASS",
+  ""
+ ],
+ [
+  "C1 the tour page renders its itinerary",
+  "PASS",
+  "4 stops"
+ ],
+ [
+  "C2 the departure table lists the three dates",
+  "PASS",
+  "3 links"
+ ],
+ [
+  "C3 the tour page shows a from-price",
+  "PASS",
+  ""
+ ],
+ [
+  "C4 a quoted page renders the breakdown",
+  "PASS",
+  ""
+ ],
+ [
+  "C5 ...and the total matches the REST answer",
+  "PASS",
+  ""
+ ],
+ [
+  "C6 ...and it names the deposit",
+  "PASS",
+  ""
+ ],
+ [
+  "C7 ...and the booking form",
+  "PASS",
+  ""
+ ],
+ [
+  "C8 an unquoted page shows the starting price instead",
+  "PASS",
+  ""
+ ],
+ [
+  "C9 the booking form carries a quote fingerprint",
+  "PASS",
+  "cf061450c4539f85bc18"
+ ],
+ [
+  "C10 the booking form carries a nonce",
+  "PASS",
+  ""
+ ],
+ [
+  "C11 a valid booking redirects with a reference",
+  "PASS",
+  "ghts-by-launch/?ghuraghuri_booked=GH-3M4L7P#booked"
+ ],
+ [
+  "C12 the reference looks like GH-XXXXXX",
+  "PASS",
+  "GH-3M4L7P"
+ ],
+ [
+  "C13 the booking is stored as pending",
+  "PASS",
+  "pending"
+ ],
+ [
+  "C14 the stored total is the server's, not the browser's",
+  "PASS",
+  "96110"
+ ],
+ [
+  "C15 the deposit and balance are stored too",
+  "PASS",
+  "28900/67210"
+ ],
+ [
+  "C16 the season is recorded with the booking",
+  "PASS",
+  "peak"
+ ],
+ [
+  "C17 the extras are recorded",
+  "PASS",
+  "pickup"
+ ],
+ [
+  "C18 the confirmation panel names the reference",
+  "PASS",
+  ""
+ ],
+ [
+  "C19 five travellers take five of the twelve seats",
+  "PASS",
+  "7 left"
+ ],
+ [
+  "C20 a tampered fingerprint is refused as stale",
+  "PASS",
+  "huraghuri_booking_error=stale#your-quote"
+ ],
+ [
+  "C21 a bad nonce is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C22 a junk email is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C23 a 2-digit phone is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "C24 the honeypot looks like success",
+  "PASS",
+  ""
+ ],
+ [
+  "C25 ...and stores nothing",
+  "PASS",
+  ""
+ ],
+ [
+  "C26 asking for more seats than exist is refused",
+  "PASS",
+  "huraghuri_booking_error=seats#your-quote"
+ ],
+ [
+  "C27 ...and no seat is taken",
+  "PASS",
+  "['2027-06-20', 10]"
+ ],
+ [
+  "C28 a date that is not a departure is refused",
+  "PASS",
+  ""
+ ],
+ [
+  "D1 admin login works",
+  "PASS",
+  "wordpress_81c70765b00b17e78cb201516ff8d355, wordpress_logged_in_81c70765b00b17e78cb201516ff8d355, wordpress_test_cookie"
+ ],
+ [
+  "D2 the bookings screen loads",
+  "PASS",
+  "200"
+ ],
+ [
+  "D3 it totals pending and confirmed value",
+  "PASS",
+  ""
+ ],
+ [
+  "D4 confirm links carry a nonce",
+  "PASS",
+  "=confirm&booking=335&_wpnonce=37c7b424d4"
+ ],
+ [
+  "D5 confirming redirects with a notice",
+  "PASS",
+  "page=ghuraghuri-bookings&gh_done=confirm"
+ ],
+ [
+  "D6 the booking is now confirmed",
+  "PASS",
+  "ghuraghuri_confirmed"
+ ],
+ [
+  "D7 an action with a bad nonce changes nothing",
+  "PASS",
+  "el&booking=0&_wpnonce=deadbeef"
+ ],
+ [
+  "D8 cancelling works and says seats are not returned",
+  "PASS",
+  "aghuri-bookings&gh_done=cancel"
+ ],
+ [
+  "D9 the booking is cancelled",
+  "PASS",
+  "ghuraghuri_cancelled"
+ ],
+ [
+  "D10 the bookings list has a Total/deposit column",
+  "PASS",
+  ""
+ ],
+ [
+  "D11 ...and a Contact column",
+  "PASS",
+  ""
+ ],
+ [
+  "D12 the tour list has Length, From and Departures columns",
+  "PASS",
+  ""
+ ],
+ [
+  "D13 ...and counts the seats across the calendar",
+  "PASS",
+  ""
+ ],
+ [
+  "D14 the trip facts meta box renders",
+  "PASS",
+  ""
+ ],
+ [
+  "D15 the meta box saves without a PHP error",
+  "PASS",
+  "200"
+ ],
+ [
+  "D16 the itinerary is rewritten in canonical, day-sorted form",
+  "PASS",
+  "Day 1"
+ ],
+ [
+  "D17 a line with no pipe is dropped, not stored",
+  "PASS",
+  ""
+ ],
+ [
+  "D18 a duplicated day is dropped",
+  "PASS",
+  ""
+ ],
+ [
+  "D19 the editor is told which lines went",
+  "PASS",
+  ""
+ ],
+ [
+  "D20 the departure calendar survived the save",
+  "PASS",
+  ""
+ ],
+ [
+  "E1 a tour prints one JSON-LD block",
+  "PASS",
+  "1 blocks"
+ ],
+ [
+  "E2 it is a TouristTrip",
+  "PASS",
+  "TouristTrip"
+ ],
+ [
+  "E3 it prices in BDT",
+  "PASS",
+  ""
+ ],
+ [
+  "E4 it carries a startDate",
+  "PASS",
+  "2027-01-08"
+ ],
+ [
+  "E5 the itinerary is an ItemList",
+  "PASS",
+  ""
+ ],
+ [
+  "E6 a tour with no dates omits startDate rather than inventing one",
+  "PASS",
+  ""
+ ],
+ [
+  "E7 the archive prints no TouristTrip",
+  "PASS",
+  ""
+ ],
+ [
+  "E8 a draft tour's URL is a 404",
+  "PASS",
+  ""
+ ],
+ [
+  "E9 the home page renders",
+  "PASS",
+  "200"
+ ],
+ [
+  "E10 home shows the three featured tours",
+  "PASS",
+  "3 cards"
+ ],
+ [
+  "E11 home lists the five regions",
+  "PASS",
+  "5"
+ ],
+ [
+  "E12 exactly one h1 on the home and tour pages",
+  "PASS",
+  ""
+ ],
+ [
+  "E13 the skip link comes before the header",
+  "PASS",
+  ""
+ ],
+ [
+  "E14 the nav toggle declares aria-expanded",
+  "PASS",
+  ""
+ ],
+ [
+  "E15 the stylesheet is enqueued",
+  "PASS",
+  ""
+ ],
+ [
+  "E16 the REST URL is handed to the script",
+  "PASS",
+  ""
+ ],
+ [
+  "E17 a 404 returns 404",
+  "PASS",
+  ""
+ ],
+ [
+  "E18 site search finds the haor trips",
+  "PASS",
+  "2"
+ ],
+ [
+  "E19 the footer shows the placeholder phone",
+  "PASS",
+  ""
+ ],
+ [
+  "E20 no PHP notices on the tour page",
+  "PASS",
+  ""
+ ],
+ [
+  "F1 no superglobal is echoed raw",
+  "PASS",
+  "35 source files, 0 raw echoes"
+ ],
+ [
+  "F2 no debug leftovers",
+  "PASS",
+  ""
+ ],
+ [
+  "F3 uninstall.php is guarded",
+  "PASS",
+  ""
+ ],
+ [
+  "F4 the theme degrades when the plugin is off",
+  "PASS",
+  ""
+ ],
+ [
+  "F5 the booking handler verifies a nonce before writing",
+  "PASS",
+  "order of statements in booking.php"
+ ],
+ [
+  "F6 with the plugin off the home page still renders, without a fatal",
+  "PASS",
+  "home 200"
+ ],
+ [
+  "F7 ...and the tour URLs are a plain 404, not a crash",
+  "PASS",
+  "archive 404"
+ ],
+ [
+  "F8 the plugin is switched back on for the next run",
+  "PASS",
+  "{'active': True}"
+ ]
+]

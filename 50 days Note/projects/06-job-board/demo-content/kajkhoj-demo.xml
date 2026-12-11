@@ -1,0 +1,1368 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Demo content for project 06 (Kajkhoj). Every company, salary and reference
+  number below is invented. Import with Tools -> Import -> WordPress.
+
+  Closing dates are fixed dates in this file. The board hides a job once its
+  closing date has passed, so if you import this after March 2027 the board
+  will look empty until you edit the "_kajkhoj_deadline" fields.
+-->
+<rss version="2.0"
+	xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+	<title>Kajkhoj — demo content</title>
+	<link>http://example.test</link>
+	<description>A fictional job board for the Kajkhoj theme demo.</description>
+	<pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+	<language>en-GB</language>
+	<wp:wxr_version>1.2</wp:wxr_version>
+	<wp:base_site_url>http://example.test</wp:base_site_url>
+	<wp:base_blog_url>http://example.test</wp:base_blog_url>
+	<wp:author>
+		<wp:author_id>1</wp:author_id>
+		<wp:author_login><![CDATA[admin]]></wp:author_login>
+		<wp:author_email><![CDATA[admin@example.com]]></wp:author_email>
+		<wp:author_display_name><![CDATA[Demo Admin]]></wp:author_display_name>
+		<wp:author_first_name><![CDATA[]]></wp:author_first_name>
+		<wp:author_last_name><![CDATA[]]></wp:author_last_name>
+	</wp:author>
+	<wp:term>
+		<wp:term_id>36</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_category</wp:term_taxonomy>
+		<wp:term_slug>accounts</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Accounts and finance</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>37</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_category</wp:term_taxonomy>
+		<wp:term_slug>education</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Education</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>39</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_category</wp:term_taxonomy>
+		<wp:term_slug>garments</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Garments and textile</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>38</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_category</wp:term_taxonomy>
+		<wp:term_slug>healthcare</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Healthcare</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>34</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_category</wp:term_taxonomy>
+		<wp:term_slug>it</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>IT and software</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>35</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_category</wp:term_taxonomy>
+		<wp:term_slug>sales</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Sales and marketing</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>40</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_location</wp:term_taxonomy>
+		<wp:term_slug>chattogram</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Chattogram</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>41</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_location</wp:term_taxonomy>
+		<wp:term_slug>dhaka</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Dhaka</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>43</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_location</wp:term_taxonomy>
+		<wp:term_slug>remote</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Remote</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>42</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_location</wp:term_taxonomy>
+		<wp:term_slug>sylhet</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Sylhet</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>46</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_type</wp:term_taxonomy>
+		<wp:term_slug>contract</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Contract</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>44</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_type</wp:term_taxonomy>
+		<wp:term_slug>full-time</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Full-time</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>47</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_type</wp:term_taxonomy>
+		<wp:term_slug>internship</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Internship</wp:term_name>
+	</wp:term>
+	<wp:term>
+		<wp:term_id>45</wp:term_id>
+		<wp:term_taxonomy>kajkhoj_type</wp:term_taxonomy>
+		<wp:term_slug>part-time</wp:term_slug>
+		<wp:term_parent></wp:term_parent>
+		<wp:term_name>Part-time</wp:term_name>
+	</wp:term>
+	<item>
+		<title><![CDATA[Marketing Officer (pending review)]]></title>
+		<link>http://127.0.0.1:8899/?post_type=kajkhoj_job&amp;p=246</link>
+		<pubDate>Thu, 10 Dec 2026 10:30:16 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=246</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Submitted from the front end and waiting for a moderator. It must not appear on the board.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>246</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:30:16]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 10:30:16]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:32:54]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:32:54]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="sales"><![CDATA[Sales and marketing]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Halda Foods]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2026-12-30]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[24000]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Junior PHP Developer]]></title>
+		<link>http://127.0.0.1:8899/job/junior-php-developer/</link>
+		<pubDate>Thu, 10 Dec 2026 10:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=232</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>We build billing tools for small logistics firms. You will work on a PHP 8 codebase, write WordPress plugins, and pair with a senior on code review three days a week.</p>
+<h3>You will</h3>
+<ul><li>Ship features to a live product every fortnight.</li><li>Write SQL that survives a 200k-row table.</li><li>Read other people's code before writing your own.</li></ul>
+<h3>You need</h3>
+<ul><li>PHP, HTML, CSS and enough JavaScript to fix a form.</li><li>Git, and the habit of a small commit.</li></ul>]]></content:encoded>
+		<excerpt:encoded><![CDATA[We build billing tools for small logistics firms. You will work on a PHP 8 codebase, write WordPress plugins, and pair with a senior on code review three days a&hellip;]]></excerpt:encoded>
+		<wp:post_id>232</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 10:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[junior-php-developer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="it"><![CDATA[IT and software]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Karnaphuli Softworks]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[28000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[38000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-02-23]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@karnaphuli-softworks.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-PMVY]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Front-end Developer (Vue)]]></title>
+		<link>http://127.0.0.1:8899/job/front-end-developer-vue/</link>
+		<pubDate>Thu, 10 Dec 2026 04:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=233</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>A product team of eight looking for someone who cares about accessibility as much as animation.</p>
+<ul><li>Vue 3 + Vite.</li><li>Design tokens handed over in Figma.</li><li>WCAG 2.2 AA is the bar, not the aspiration.</li></ul>]]></content:encoded>
+		<excerpt:encoded><![CDATA[A product team of eight looking for someone who cares about accessibility as much as animation. Vue 3 + Vite.Design tokens handed over in Figma.WCAG 2.2 AA is the bar,&hellip;]]></excerpt:encoded>
+		<wp:post_id>233</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 10:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 04:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 10:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 04:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[front-end-developer-vue]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="it"><![CDATA[IT and software]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Pahartali Digital]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[40000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[55000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-02-09]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@pahartali-digital.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-U467]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Accounts Officer]]></title>
+		<link>http://127.0.0.1:8899/job/accounts-officer/</link>
+		<pubDate>Wed, 09 Dec 2026 22:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=234</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Receivables, bank reconciliation and monthly statements for a mid-sized manufacturer.</p>
+<p>BBA in accounting preferred; Tally or a similar package required.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Receivables, bank reconciliation and monthly statements for a mid-sized manufacturer. BBA in accounting preferred; Tally or a similar package required.]]></excerpt:encoded>
+		<wp:post_id>234</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 04:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 22:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 04:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-09 22:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[accounts-officer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="accounts"><![CDATA[Accounts and finance]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Chattogram Steel Mills]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[22000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[26000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-01-26]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@chattogram-steel-mills.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1 year]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-EDCG]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[IELTS Instructor]]></title>
+		<link>http://127.0.0.1:8899/job/ielts-instructor/</link>
+		<pubDate>Wed, 09 Dec 2026 16:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=235</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Evening batches, four days a week, six students per batch. We supply the material; you supply the patience.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Evening batches, four days a week, six students per batch. We supply the material; you supply the patience.]]></excerpt:encoded>
+		<wp:post_id>235</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 22:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 16:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-09 22:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-09 16:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[ielts-instructor]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="education"><![CDATA[Education]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="part-time"><![CDATA[Part-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Coastal Language Centre]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[18000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[24000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-03-16]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@coastal-language-centre.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-AD94]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Staff Nurse (Night Shift)]]></title>
+		<link>http://127.0.0.1:8899/job/staff-nurse-night-shift/</link>
+		<pubDate>Wed, 09 Dec 2026 10:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=236</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Night-shift nursing on a 24-bed medical ward. BSc or Diploma in Nursing with a valid BNC registration.</p>
+<p>Shift allowance on top of the salary band.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Night-shift nursing on a 24-bed medical ward. BSc or Diploma in Nursing with a valid BNC registration. Shift allowance on top of the salary band.]]></excerpt:encoded>
+		<wp:post_id>236</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 10:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-09 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-09 10:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[staff-nurse-night-shift]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="healthcare"><![CDATA[Healthcare]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Chittagong Care Hospital]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[25000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[32000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-03-23]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@chittagong-care-hospital.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1 year]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-HPHA]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Merchandiser — Knitwear]]></title>
+		<link>http://127.0.0.1:8899/job/merchandiser-knitwear/</link>
+		<pubDate>Wed, 09 Dec 2026 04:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=237</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Follow up with buyers, sample rooms and the floor. Written English matters more than a perfect CV.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Follow up with buyers, sample rooms and the floor. Written English matters more than a perfect CV.]]></excerpt:encoded>
+		<wp:post_id>237</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 10:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 04:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-09 10:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-09 04:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[merchandiser-knitwear]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="garments"><![CDATA[Garments and textile]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Karnafuli Apparels]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[30000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[45000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-02-02]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@karnafuli-apparels.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-LXGD]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Sales Executive (FMCG)]]></title>
+		<link>http://127.0.0.1:8899/job/sales-executive-fmcg/</link>
+		<pubDate>Tue, 08 Dec 2026 22:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=238</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Territory sales across Hathazari and Sitakunda. Motorbike and licence required.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Territory sales across Hathazari and Sitakunda. Motorbike and licence required.]]></excerpt:encoded>
+		<wp:post_id>238</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 04:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-08 22:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-09 04:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-08 22:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[sales-executive-fmcg]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="sales"><![CDATA[Sales and marketing]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Meghna Distribution]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[20000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[30000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-01-19]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@meghna-distribution.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0-2 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[6]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-JJX9]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Backend Developer — Node]]></title>
+		<link>http://127.0.0.1:8899/job/backend-developer-node/</link>
+		<pubDate>Tue, 08 Dec 2026 16:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=239</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Payments infrastructure. Postgres, queues, idempotency, and a lot of thinking about what happens when a request arrives twice.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Payments infrastructure. Postgres, queues, idempotency, and a lot of thinking about what happens when a request arrives twice.]]></excerpt:encoded>
+		<wp:post_id>239</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-08 22:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-08 16:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-08 22:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-08 16:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[backend-developer-node]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="it"><![CDATA[IT and software]]></category>
+		<category domain="kajkhoj_location" nicename="dhaka"><![CDATA[Dhaka]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Dhaka Fintech Lab]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[70000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[95000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-03-09]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@dhaka-fintech-lab.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[4 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-EBRY]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Customer Support (Bengali + English)]]></title>
+		<link>http://127.0.0.1:8899/job/customer-support-bengali-english/</link>
+		<pubDate>Tue, 08 Dec 2026 10:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=240</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Answer tickets for a hosting company. Clear writing in both languages is the whole job.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Answer tickets for a hosting company. Clear writing in both languages is the whole job.]]></excerpt:encoded>
+		<wp:post_id>240</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-08 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-08 10:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-08 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-08 10:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[customer-support-bengali-english]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="it"><![CDATA[IT and software]]></category>
+		<category domain="kajkhoj_location" nicename="sylhet"><![CDATA[Sylhet]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Sylhet Cloud]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[24000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[30000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-03-30]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@sylhet-cloud.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1 year]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-KA23]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Data Entry Operator]]></title>
+		<link>http://127.0.0.1:8899/job/data-entry-operator/</link>
+		<pubDate>Tue, 08 Dec 2026 04:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=241</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Twenty hours a week from anywhere, invoices into a ledger. Accuracy over speed.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Twenty hours a week from anywhere, invoices into a ledger. Accuracy over speed.]]></excerpt:encoded>
+		<wp:post_id>241</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-08 10:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-08 04:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-08 10:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-08 04:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[data-entry-operator]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="accounts"><![CDATA[Accounts and finance]]></category>
+		<category domain="kajkhoj_location" nicename="remote"><![CDATA[Remote]]></category>
+		<category domain="kajkhoj_type" nicename="part-time"><![CDATA[Part-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Remote Books BD]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[12000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[16000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-02-16]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@remote-books-bd.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0-1 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[3]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-JL7T]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Web Design Intern]]></title>
+		<link>http://127.0.0.1:8899/job/web-design-intern/</link>
+		<pubDate>Mon, 07 Dec 2026 22:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=242</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Three months, three real projects, one mentor. You will do the boring parts too — that is the job.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Three months, three real projects, one mentor. You will do the boring parts too — that is the job.]]></excerpt:encoded>
+		<wp:post_id>242</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-08 04:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-07 22:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-08 04:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-07 22:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[web-design-intern]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="it"><![CDATA[IT and software]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="internship"><![CDATA[Internship]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Kajkhoj Studio]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[8000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[10000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-01-12]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@kajkhoj-studio.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[none]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-6D4T]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Content Writer (Contract)]]></title>
+		<link>http://127.0.0.1:8899/job/content-writer-contract/</link>
+		<pubDate>Mon, 07 Dec 2026 16:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=243</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Per-article contract, 1,200–1,800 words, technology and education. Rate agreed per piece; the salary field is deliberately left empty.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Per-article contract, 1,200–1,800 words, technology and education. Rate agreed per piece; the salary field is deliberately left empty.]]></excerpt:encoded>
+		<wp:post_id>243</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-07 22:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-07 16:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-07 22:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-07 16:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[content-writer-contract]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="it"><![CDATA[IT and software]]></category>
+		<category domain="kajkhoj_location" nicename="remote"><![CDATA[Remote]]></category>
+		<category domain="kajkhoj_type" nicename="contract"><![CDATA[Contract]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Bay of Bengal Media]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[0]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-03-02]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@bay-of-bengal-media.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-5W7T]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Warehouse Supervisor]]></title>
+		<link>http://127.0.0.1:8899/job/warehouse-supervisor/</link>
+		<pubDate>Mon, 07 Dec 2026 10:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=244</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Closes today. Night-shift supervision of a container yard crew.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[Closes today. Night-shift supervision of a container yard crew.]]></excerpt:encoded>
+		<wp:post_id>244</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-07 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-07 10:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:32:54]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:32:54]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[warehouse-supervisor]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="garments"><![CDATA[Garments and textile]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="full-time"><![CDATA[Full-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Port City Logistics]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[26000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[34000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2027-01-05]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@port-city-logistics.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2 years]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-ZMED]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Graphic Designer]]></title>
+		<link>http://127.0.0.1:8899/job/graphic-designer/</link>
+		<pubDate>Mon, 07 Dec 2026 04:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=245</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>This listing closed last week. It stays reachable so old links still explain themselves.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[This listing closed last week. It stays reachable so old links still explain themselves.]]></excerpt:encoded>
+		<wp:post_id>245</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-07 10:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-07 04:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:32:54]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:32:54]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[graphic-designer]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_job]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="kajkhoj_category" nicename="it"><![CDATA[IT and software]]></category>
+		<category domain="kajkhoj_location" nicename="chattogram"><![CDATA[Chattogram]]></category>
+		<category domain="kajkhoj_type" nicename="part-time"><![CDATA[Part-time]]></category>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_company]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Agora Print House]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_min]]></wp:meta_key>
+			<wp:meta_value><![CDATA[15000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_salary_max]]></wp:meta_key>
+			<wp:meta_value><![CDATA[20000]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_deadline]]></wp:meta_key>
+			<wp:meta_value><![CDATA[2026-11-30]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_apply]]></wp:meta_key>
+			<wp:meta_value><![CDATA[jobs@agora-print-house.example]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_experience]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1 year]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_vacancies]]></wp:meta_key>
+			<wp:meta_value><![CDATA[1]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_remote]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_reference]]></wp:meta_key>
+			<wp:meta_value><![CDATA[KJ-2NDX]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Nusrat Jahan — Junior PHP Developer]]></title>
+		<link>http://127.0.0.1:8899/?post_type=kajkhoj_application&amp;p=247</link>
+		<pubDate>Tue, 30 Nov -0001 00:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=247</guid>
+		<description></description>
+		<content:encoded><![CDATA[I have two years of PHP, one WordPress plugin in production, and I can start in a month.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>247</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[0000-00-00 00:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[0000-00-00 00:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_application]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_job_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[232]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_job_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Junior PHP Developer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Nusrat Jahan]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_email]]></wp:meta_key>
+			<wp:meta_value><![CDATA[nusrat@example.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_phone]]></wp:meta_key>
+			<wp:meta_value><![CDATA[01812345678]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_state]]></wp:meta_key>
+			<wp:meta_value><![CDATA[new]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_cv]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/cv/nusrat-jahan]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Tanvir Ahmed — Junior PHP Developer]]></title>
+		<link>http://127.0.0.1:8899/?post_type=kajkhoj_application&amp;p=248</link>
+		<pubDate>Tue, 30 Nov -0001 00:00:00 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=248</guid>
+		<description></description>
+		<content:encoded><![CDATA[I have two years of PHP, one WordPress plugin in production, and I can start in a month.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>248</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[0000-00-00 00:00:00]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[0000-00-00 00:00:00]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[]]></wp:post_name>
+		<wp:status><![CDATA[pending]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_application]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_job_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[232]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_job_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Junior PHP Developer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Tanvir Ahmed]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_email]]></wp:meta_key>
+			<wp:meta_value><![CDATA[tanvir@example.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_phone]]></wp:meta_key>
+			<wp:meta_value><![CDATA[01798765432]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_state]]></wp:meta_key>
+			<wp:meta_value><![CDATA[new]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_cv]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/cv/tanvir-ahmed]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Farhana Islam — Junior PHP Developer]]></title>
+		<link>http://127.0.0.1:8899/?post_type=kajkhoj_application&amp;p=249</link>
+		<pubDate>Thu, 10 Dec 2026 10:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=249</guid>
+		<description></description>
+		<content:encoded><![CDATA[I have two years of PHP, one WordPress plugin in production, and I can start in a month.]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>249</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 10:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[farhana-islam-junior-php-developer]]></wp:post_name>
+		<wp:status><![CDATA[private]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[kajkhoj_application]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_job_id]]></wp:meta_key>
+			<wp:meta_value><![CDATA[232]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_job_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Junior PHP Developer]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_name]]></wp:meta_key>
+			<wp:meta_value><![CDATA[Farhana Islam]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_email]]></wp:meta_key>
+			<wp:meta_value><![CDATA[farhana@example.com]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_phone]]></wp:meta_key>
+			<wp:meta_value><![CDATA[]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_state]]></wp:meta_key>
+			<wp:meta_value><![CDATA[shortlisted]]></wp:meta_value>
+		</wp:postmeta>
+		<wp:postmeta>
+			<wp:meta_key><![CDATA[_kajkhoj_cv]]></wp:meta_key>
+			<wp:meta_value><![CDATA[https://example.com/cv/farhana-islam]]></wp:meta_value>
+		</wp:postmeta>
+	</item>
+		<item>
+		<title><![CDATA[Notes]]></title>
+		<link>http://127.0.0.1:8899/notes/</link>
+		<pubDate>Thu, 10 Dec 2026 10:27:55 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=224</guid>
+		<description></description>
+		<content:encoded><![CDATA[]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>224</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:27:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 10:27:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:27:55]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:27:55]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[notes]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[Post a job]]></title>
+		<link>http://127.0.0.1:8899/post-a-job/</link>
+		<pubDate>Thu, 10 Dec 2026 10:27:55 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=222</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p class="lede">Four fields, one review, and your vacancy is on the board. Every submission is read by a moderator before it goes live.</p>
+[kajkhoj_post_job]]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>222</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:27:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 10:27:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:27:55]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:27:55]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[post-a-job]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[Find work in Chattogram]]></title>
+		<link>http://127.0.0.1:8899/</link>
+		<pubDate>Thu, 10 Dec 2026 10:27:55 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=221</guid>
+		<description></description>
+		<content:encoded><![CDATA[<!-- wp:paragraph --><p>Kajkhoj lists jobs across Chattogram, Dhaka, Sylhet and remote-first teams. Filter by category, location, employment type or a minimum salary — every result set has its own URL, so you can bookmark it or send it to a friend.</p><!-- /wp:paragraph -->
+[kajkhoj_filters title="Filter the board"]
+[kajkhoj_jobs count="6"]]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>221</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:27:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 10:27:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[home]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[About Kajkhoj]]></title>
+		<link>http://127.0.0.1:8899/about/</link>
+		<pubDate>Thu, 10 Dec 2026 10:27:55 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=25</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Kajkhoj is a demo job board built as project 06 of a 50-day web design course. It is a WordPress theme plus a plugin, no page builder, no paid add-ons.</p>
+<h2>What is real</h2>
+<p>The post types, taxonomies, filters, applications queue, expiry cron and structured data are all real code and were tested over HTTP against WordPress 7.2 running on SQLite.</p>
+<h2>What is not</h2>
+<p>Every company, salary and reference number is fictional. Nothing is emailed. There is no CV upload, no employer login and no payment.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>25</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-10 16:27:55]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-10 10:27:55]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-10 16:27:55]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-10 10:27:55]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+		<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+		<wp:post_name><![CDATA[about]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[page]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+	</item>
+		<item>
+		<title><![CDATA[How a listing expires]]></title>
+		<link>http://127.0.0.1:8899/how-a-listing-expires/</link>
+		<pubDate>Wed, 09 Dec 2026 10:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=250</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Notes about how this demo board works, written so a reader can tell what is code and what is decoration.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>250</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-09 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-09 10:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-09 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-09 10:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[how-a-listing-expires]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+	</item>
+		<item>
+		<title><![CDATA[Why there is no CV upload]]></title>
+		<link>http://127.0.0.1:8899/why-there-is-no-cv-upload/</link>
+		<pubDate>Tue, 08 Dec 2026 10:28:15 +0000</pubDate>
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<guid isPermaLink="false">http://example.test/?p=251</guid>
+		<description></description>
+		<content:encoded><![CDATA[<p>Notes about how this demo board works, written so a reader can tell what is code and what is decoration.</p>]]></content:encoded>
+		<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+		<wp:post_id>251</wp:post_id>
+		<wp:post_date><![CDATA[2026-12-08 16:28:15]]></wp:post_date>
+		<wp:post_date_gmt><![CDATA[2026-12-08 10:28:15]]></wp:post_date_gmt>
+		<wp:post_modified><![CDATA[2026-12-08 16:28:15]]></wp:post_modified>
+		<wp:post_modified_gmt><![CDATA[2026-12-08 10:28:15]]></wp:post_modified_gmt>
+		<wp:comment_status><![CDATA[open]]></wp:comment_status>
+		<wp:ping_status><![CDATA[open]]></wp:ping_status>
+		<wp:post_name><![CDATA[why-there-is-no-cv-upload]]></wp:post_name>
+		<wp:status><![CDATA[publish]]></wp:status>
+		<wp:post_parent>0</wp:post_parent>
+		<wp:menu_order>0</wp:menu_order>
+		<wp:post_type><![CDATA[post]]></wp:post_type>
+		<wp:post_password><![CDATA[]]></wp:post_password>
+		<wp:is_sticky>0</wp:is_sticky>
+		<category domain="category" nicename="uncategorized"><![CDATA[Uncategorized]]></category>
+	</item>
+	</channel>
+</rss>

@@ -1,0 +1,752 @@
+/* =====================================================================
+   Shikkha theme stylesheet
+   ---------------------------------------------------------------------
+   Tokens come from the design spec (day 26) so the static template from
+   day 31 and this theme are visually the same system. Dark mode is driven
+   by [data-theme="dark"] on <html>, set before first paint.
+   ===================================================================== */
+
+:root {
+	--primary: #0b3d91;
+	--primary-dark: #082c6b;
+	--accent: #f59e0b;
+	--success: #16a34a;
+	--danger: #b91c1c;
+	--ink: #1a202c;
+	--muted: #4a5568;
+	--line: #e5eaf0;
+	--surface: #ffffff;
+	--surface-alt: #f5f7fa;
+	--radius: 12px;
+	--container: 1140px;
+	--header-h: 72px;
+	--font-en: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+	--font-bn: "Hind Siliguri", "Poppins", system-ui, sans-serif;
+	--shadow-sm: 0 1px 3px rgba(16, 35, 63, 0.08);
+	--shadow-md: 0 8px 24px rgba(16, 35, 63, 0.12);
+}
+
+/* ---------- Dark palette ---------- */
+html[data-theme="dark"] {
+	--primary: #60a5fa;
+	--primary-dark: #0b1220;
+	--accent: #fbbf24;
+	--ink: #e2e8f0;
+	--muted: #cbd5e1;
+	--line: #334155;
+	--surface: #0f172a;
+	--surface-alt: #1e293b;
+	--shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+	--shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: var(--font-en);
+	color: var(--ink);
+	background: var(--surface);
+	line-height: 1.7;
+	/* Bengali text gets its own stack so the dashboard-entered Bangla reads well */
+	--bs-body-color: var(--ink);
+	--bs-body-bg: var(--surface);
+}
+
+:lang(bn) {
+	font-family: var(--font-bn);
+	line-height: 1.85;
+}
+
+a {
+	color: var(--primary);
+	text-underline-offset: 2px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+	outline: 3px solid var(--accent);
+	outline-offset: 2px;
+	border-radius: 2px;
+}
+
+.screen-reader-text {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+.skip-link {
+	position: absolute;
+	left: -9999px;
+	top: 0;
+	z-index: 2000;
+	background: var(--accent);
+	color: #1a202c;
+	padding: 0.65rem 1rem;
+	font-weight: 700;
+	text-decoration: none;
+}
+
+.skip-link:focus {
+	left: 1rem;
+	top: 1rem;
+}
+
+/* Allow anchor targets to clear the sticky header */
+[id] {
+	scroll-margin-top: calc(var(--header-h) + 12px);
+}
+
+/* =====================================================================
+   Header
+   ===================================================================== */
+.site-header {
+	background: var(--primary);
+	min-height: var(--header-h);
+	padding-block: 0.35rem;
+}
+
+html[data-theme="dark"] .site-header {
+	background: #111c33;
+	border-bottom: 1px solid var(--line);
+}
+
+.site-header.is-scrolled {
+	box-shadow: 0 4px 16px rgba(11, 61, 145, 0.22);
+}
+
+.shikkha-brand,
+.site-header .site-title {
+	color: #fff;
+	font-weight: 700;
+	font-size: 1.15rem;
+	text-decoration: none;
+}
+
+.shikkha-brand:hover,
+.shikkha-brand:focus {
+	color: var(--accent);
+}
+
+.site-header .custom-logo-link img {
+	max-height: 48px;
+	width: auto;
+}
+
+.site-header .navbar-nav .nav-link {
+	color: rgba(255, 255, 255, 0.88);
+	font-weight: 600;
+	padding: 0.5rem 0.9rem;
+}
+
+.site-header .navbar-nav .nav-link:hover,
+.site-header .navbar-nav .nav-link:focus,
+.site-header .navbar-nav .current-menu-item > .nav-link,
+.site-header .navbar-nav .current_page_item > .nav-link {
+	color: var(--accent);
+}
+
+.site-header .navbar-toggler {
+	border-color: rgba(255, 255, 255, 0.5);
+}
+
+.site-header .navbar-toggler-icon {
+	filter: invert(1) grayscale(1) brightness(2);
+}
+
+.header-cta {
+	white-space: nowrap;
+}
+
+.theme-toggle {
+	border: 1px solid rgba(255, 255, 255, 0.5);
+	color: #fff;
+	background: transparent;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.35rem;
+}
+
+.theme-toggle:hover,
+.theme-toggle:focus {
+	background: rgba(255, 255, 255, 0.14);
+	color: #fff;
+}
+
+.theme-toggle-text {
+	font-size: 0.85rem;
+}
+
+/* =====================================================================
+   Layout
+   ===================================================================== */
+.section {
+	padding-block: 64px;
+}
+
+.section-alt {
+	background: var(--surface-alt);
+}
+
+.section-title {
+	color: var(--primary);
+	margin-bottom: 1.5rem;
+	font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+}
+
+.entry-content > * + * {
+	margin-top: 1.1em;
+}
+
+.entry-content img,
+.entry-thumbnail img {
+	max-width: 100%;
+	height: auto;
+	border-radius: var(--radius);
+}
+
+/* =====================================================================
+   Hero
+   ===================================================================== */
+.front-hero {
+	background: linear-gradient(135deg, #0b3d91 0%, #1d4ed8 100%);
+	color: #fff;
+	min-height: 480px;
+	display: flex;
+	align-items: center;
+	padding-block: 64px;
+}
+
+html[data-theme="dark"] .front-hero {
+	background: linear-gradient(135deg, #0b1220 0%, #172554 100%);
+}
+
+.front-hero h1 {
+	font-weight: 700;
+	line-height: 1.2;
+	letter-spacing: -0.01em;
+	font-size: clamp(1.9rem, 4vw, 2.75rem);
+	margin-bottom: 1rem;
+}
+
+.front-hero .lead {
+	color: #dbe7f5;
+	max-width: 60ch;
+}
+
+.eyebrow {
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	font-size: 0.8rem;
+	font-weight: 700;
+	color: var(--accent);
+	margin-bottom: 0.75rem;
+}
+
+.hero-bn {
+	color: #eaf2ff;
+	font-size: 1.05rem;
+	max-width: 55ch;
+}
+
+.hero-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 1.5rem;
+}
+
+.hero-image {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+/* =====================================================================
+   Notice board (markup printed by shikkha-core)
+   ===================================================================== */
+.shikkha-notices__list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	background: var(--surface);
+	overflow: hidden;
+}
+
+.shikkha-notice {
+	display: flex;
+	gap: 16px;
+	padding: 16px;
+	border-bottom: 1px solid var(--line);
+}
+
+.shikkha-notice:last-child {
+	border-bottom: 0;
+}
+
+.shikkha-notice.is-pinned {
+	background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+
+.shikkha-notice__date {
+	flex: 0 0 56px;
+	height: 56px;
+	background: var(--primary);
+	color: #fff;
+	border-radius: 8px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	line-height: 1;
+}
+
+html[data-theme="dark"] .shikkha-notice__date {
+	background: #1d4ed8;
+}
+
+.shikkha-notice__day {
+	font-size: 1.15rem;
+	font-weight: 700;
+}
+
+.shikkha-notice__month {
+	font-size: 0.7rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+}
+
+.shikkha-notice__link {
+	color: var(--primary);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.shikkha-notice__link:hover {
+	text-decoration: underline;
+}
+
+.shikkha-notice__meta {
+	color: var(--muted);
+	margin: 0.25rem 0 0;
+}
+
+/* Badges — text carries the meaning; colour only reinforces it */
+.shikkha-badge-new {
+	display: inline-block;
+	background: var(--success);
+	color: #fff;
+	border-radius: 999px;
+	padding: 2px 10px;
+	font-size: 0.7rem;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	margin-inline-end: 6px;
+	vertical-align: middle;
+}
+
+.shikkha-pin {
+	margin-inline-end: 4px;
+}
+
+/* Status pills (admission application) */
+.shikkha-status {
+	display: inline-block;
+	border-radius: 999px;
+	padding: 2px 10px;
+	font-size: 0.78rem;
+	font-weight: 700;
+}
+
+.shikkha-status--pending {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.shikkha-status--approved {
+	background: #dcfce7;
+	color: #166534;
+}
+
+.shikkha-status--rejected {
+	background: #fee2e2;
+	color: #991b1b;
+}
+
+/* =====================================================================
+   Cards
+   ===================================================================== */
+.course-card,
+.post-card,
+.shikkha-teacher {
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	box-shadow: var(--shadow-sm);
+	transition: transform 0.18s ease, box-shadow 0.18s ease;
+	height: 100%;
+}
+
+.course-card:hover,
+.post-card:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--shadow-md);
+}
+
+.course-card .card-img-top,
+.post-card .card-img-top {
+	border-radius: var(--radius) var(--radius) 0 0;
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+}
+
+.card-title a {
+	color: var(--primary);
+	text-decoration: none;
+}
+
+.card-title a:hover {
+	text-decoration: underline;
+}
+
+.shikkha-course-facts,
+.shikkha-entry-meta {
+	color: var(--muted);
+	margin-bottom: 0.5rem;
+}
+
+/* =====================================================================
+   Sidebar / widgets
+   ===================================================================== */
+.sidebar-card {
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	padding: 20px;
+	box-shadow: var(--shadow-sm);
+}
+
+.sidebar-card h2 {
+	color: var(--primary);
+	font-size: 1.05rem;
+}
+
+.info-list {
+	list-style: none;
+	margin: 0 0 10px;
+	padding: 0;
+}
+
+.info-list li {
+	padding-block: 8px;
+	border-bottom: 1px dashed var(--line);
+	font-size: 0.95rem;
+}
+
+.info-list li:last-child {
+	border-bottom: 0;
+}
+
+.widget {
+	margin-bottom: 2rem;
+}
+
+.widget-title {
+	color: var(--primary);
+	font-size: 0.95rem;
+	text-transform: uppercase;
+	letter-spacing: 0.06em;
+	margin-bottom: 0.75rem;
+}
+
+.widget ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.widget li {
+	padding-block: 0.4rem;
+	border-bottom: 1px dashed var(--line);
+}
+
+.widget a {
+	color: var(--primary);
+	text-decoration: none;
+}
+
+.widget a:hover {
+	text-decoration: underline;
+}
+
+/* =====================================================================
+   Forms (admission + result + comments)
+   ===================================================================== */
+.shikkha-form {
+	background: var(--surface);
+	border: 1px solid var(--line);
+	border-radius: var(--radius);
+	padding: 24px;
+	box-shadow: var(--shadow-sm);
+}
+
+.shikkha-form__title {
+	color: var(--primary);
+	font-size: 1.15rem;
+	margin-top: 0;
+}
+
+.shikkha-field {
+	margin-bottom: 1rem;
+}
+
+.shikkha-field label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.35rem;
+}
+
+.shikkha-field input,
+.shikkha-field select,
+.shikkha-field textarea,
+.comment-form input,
+.comment-form textarea {
+	width: 100%;
+	padding: 0.6rem 0.8rem;
+	border: 1px solid var(--line);
+	border-radius: 8px;
+	background: var(--surface);
+	color: var(--ink);
+	font: inherit;
+}
+
+.shikkha-field input:focus,
+.shikkha-field select:focus,
+.shikkha-field textarea:focus {
+	border-color: var(--accent);
+}
+
+.shikkha-hint {
+	display: block;
+	color: var(--muted);
+	font-size: 0.82rem;
+	margin-top: 0.3rem;
+}
+
+.shikkha-alert {
+	border-radius: var(--radius);
+	padding: 14px 18px;
+	margin-bottom: 1.25rem;
+	border: 1px solid var(--line);
+	border-inline-start-width: 6px;
+}
+
+.shikkha-alert--success {
+	background: #dcfce7;
+	border-color: #16a34a;
+	color: #14532d;
+}
+
+.shikkha-alert--error {
+	background: #fee2e2;
+	border-color: #b91c1c;
+	color: #7f1d1d;
+}
+
+.shikkha-alert--info {
+	background: var(--surface-alt);
+	border-color: var(--primary);
+	color: var(--ink);
+}
+
+.shikkha-reference {
+	letter-spacing: 0.08em;
+	font-size: 1.05rem;
+}
+
+/* =====================================================================
+   CTA band + footer
+   ===================================================================== */
+.cta-band {
+	background: var(--primary);
+	color: #fff;
+	padding-block: 56px;
+}
+
+html[data-theme="dark"] .cta-band {
+	background: #1d4ed8;
+}
+
+.cta-band h2 {
+	color: #fff;
+	margin-bottom: 0.75rem;
+}
+
+.cta-text {
+	color: #e6eefb;
+	max-width: 60ch;
+	margin-inline: auto;
+	margin-bottom: 1.5rem;
+}
+
+.site-footer {
+	background: var(--primary-dark);
+	color: #e2e8f0;
+	padding-block: 48px 24px;
+}
+
+html[data-theme="dark"] .site-footer {
+	background: #060b16;
+}
+
+.site-footer a {
+	color: #e2e8f0;
+	text-decoration: none;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+	color: var(--accent);
+	text-decoration: underline;
+}
+
+.footer-heading {
+	color: #fff;
+	font-size: 1.05rem;
+	margin-bottom: 0.75rem;
+}
+
+.footer-contact {
+	font-style: normal;
+	font-size: 0.95rem;
+}
+
+.footer-menu li {
+	padding-block: 0.3rem;
+}
+
+.footer-bottom {
+	margin-top: 2rem;
+	padding-top: 1.25rem;
+	border-top: 1px solid rgba(255, 255, 255, 0.2);
+	text-align: center;
+}
+
+.footer-note,
+.footer-legal {
+	font-size: 0.85rem;
+	color: #cbd5e1;
+	margin-bottom: 0.5rem;
+}
+
+.footer-legal-links li {
+	display: inline-block;
+	margin-inline: 0.5rem;
+	font-size: 0.85rem;
+}
+
+/* =====================================================================
+   Block patterns (so the three patterns look designed, not default)
+   ===================================================================== */
+.shikkha-pattern-hero h1 {
+	margin-top: 0;
+}
+
+.shikkha-callout {
+	border-radius: var(--radius);
+}
+
+.shikkha-card {
+	background: var(--surface);
+	height: 100%;
+}
+
+/* =====================================================================
+   Responsive — angles from the design spec breakpoints
+   ===================================================================== */
+@media (max-width: 991.98px) {
+	.header-tools {
+		margin-top: 0.5rem;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.section {
+		padding-block: 40px;
+	}
+
+	.front-hero {
+		min-height: 0;
+		padding-block: 48px;
+	}
+
+	.hero-actions .btn {
+		width: 100%;
+	}
+}
+
+@media (max-width: 575.98px) {
+	.section {
+		padding-block: 32px;
+	}
+
+	.shikkha-notice {
+		gap: 12px;
+		padding: 12px;
+	}
+
+	.shikkha-notice__date {
+		flex-basis: 48px;
+		height: 48px;
+	}
+}
+
+/* Respect the user's motion preference */
+@media (prefers-reduced-motion: reduce) {
+	* {
+		animation-duration: 0.01ms !important;
+		transition-duration: 0.01ms !important;
+	}
+
+	.course-card:hover,
+	.post-card:hover {
+		transform: none;
+	}
+}
+
+/* Print: drop the chrome, keep the words */
+@media print {
+	.site-header,
+	.site-footer,
+	.theme-toggle,
+	.hero-actions,
+	.shikkha-form {
+		display: none !important;
+	}
+
+	body {
+		color: #000;
+		background: #fff;
+	}
+
+	a[href^="http"]::after {
+		content: " (" attr(href) ")";
+		font-size: 0.8em;
+	}
+}

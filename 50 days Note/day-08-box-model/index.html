@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- Day 08: the CSS box model. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 08 - Box model</title>
+  <meta name="description" content="Day 08 exercise: border, margin, padding and box-sizing.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>The box model</h1>
+  <p>Every element on this page is a rectangle box: content, padding, border, margin.</p>
+
+  <!-- ============ DIAGRAM (inline SVG, no image file) ============ -->
+  <h2>Diagram</h2>
+  <svg viewBox="0 0 460 260" width="460" height="260" role="img"
+       aria-labelledby="boxmodel-title">
+    <title id="boxmodel-title">Box model diagram: margin, border, padding, content</title>
+    <rect x="0"   y="0"   width="460" height="260" fill="#fde8e8" stroke="#c53030"/>
+    <rect x="40"  y="30"  width="380" height="200" fill="#fff5db" stroke="#b7791f"/>
+    <rect x="80"  y="60"  width="300" height="140" fill="#e6fffa" stroke="#2c7a7b"/>
+    <rect x="120" y="90"  width="220" height="80"  fill="#ebf8ff" stroke="#2b6cb0"/>
+    <text x="10"  y="20"  font-size="14" fill="#c53030">margin</text>
+    <text x="50"  y="50"  font-size="14" fill="#b7791f">border</text>
+    <text x="90"  y="80"  font-size="14" fill="#2c7a7b">padding</text>
+    <text x="150" y="135" font-size="16" fill="#2b6cb0">content</text>
+    <text x="150" y="155" font-size="12" fill="#2b6cb0">width / height</text>
+  </svg>
+
+  <!-- ============ PADDING VS MARGIN ============ -->
+  <h2>Padding inside, margin outside</h2>
+  <div class="demo-box pad-demo">
+    I have <code>padding: 20px</code> — the blue space sits between my text and my border.
+  </div>
+  <div class="demo-box margin-demo">
+    I have <code>margin: 24px 0</code> — the gap around me pushes my neighbour away.
+  </div>
+  <div class="demo-box pad-demo">A second padded box.</div>
+
+  <!-- ============ BORDERS ============ -->
+  <h2>Border styles</h2>
+  <div class="row">
+    <div class="demo-box b-solid">solid</div>
+    <div class="demo-box b-dashed">dashed</div>
+    <div class="demo-box b-dotted">dotted</div>
+    <div class="demo-box b-double">double</div>
+  </div>
+
+  <!-- ============ BOX-SIZING ============ -->
+  <h2>box-sizing: content-box vs border-box</h2>
+  <p>
+    Both boxes declare <code>width: 280px; padding: 20px; border: 6px;</code>.
+    The left one (content-box) ends up 280 + 40 + 12 = <strong>332px</strong> wide.
+    The right one (border-box) stays <strong>280px</strong> total.
+  </p>
+  <div class="row">
+    <div class="demo-box sizing-content">content-box<br>total ≈ 332px</div>
+    <div class="demo-box sizing-border">border-box<br>total = 280px</div>
+  </div>
+
+  <!-- ============ MARGIN COLLAPSING ============ -->
+  <h2>Margin collapsing</h2>
+  <p>
+    The two boxes below have touching vertical margins of
+    <code>30px</code> and <code>20px</code>. Between them you will measure
+    only <strong>30px</strong> (the larger value), not 50px.
+  </p>
+  <div class="collapse-a">margin-bottom: 30px</div>
+  <div class="collapse-b">margin-top: 20px</div>
+
+  <!-- ============ CENTERING ============ -->
+  <h2>Centering with margin: 0 auto</h2>
+  <div class="centered">
+    <code>width: 480px; margin: 0 auto;</code> — horizontal centering of a block box.
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<!-- Day 04: meta tags, entities, iframe, audio, video, YouTube embed. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Search result title and description -->
+  <title>Day 04 - Media and embeds</title>
+  <meta name="description" content="Day 04 exercise: meta tags, entities and embedded media.">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Who authored the page -->
+  <meta name="author" content="Course student (demo page)">
+
+  <!-- Search engines: "index, follow" is the default and can be omitted -->
+  <meta name="robots" content="index, follow">
+
+  <!-- Social sharing preview (used by Facebook/LinkedIn etc.) -->
+  <meta property="og:title" content="Day 04 - Media and embeds">
+  <meta property="og:type" content="website">
+</head>
+<body>
+
+  <h1>Media, embeds and metadata</h1>
+
+  <!-- ===================== ENTITIES ===================== -->
+  <h2>HTML entities</h2>
+  <table border="1">
+    <caption>Entity cheat-sheet</caption>
+    <thead>
+      <tr><th scope="col">You type</th><th scope="col">Browser shows</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>&amp;amp;</code></td><td>&amp;</td></tr>
+      <tr><td><code>&amp;lt;</code> / <code>&amp;gt;</code></td><td>&lt; / &gt;</td></tr>
+      <tr><td><code>&amp;quot;</code> / <code>&amp;#39;</code></td><td>&quot; / &#39;</td></tr>
+      <tr><td><code>&amp;copy;</code> / <code>&amp;reg;</code> / <code>&amp;trade;</code></td><td>&copy; &reg; &trade;</td></tr>
+      <tr><td><code>&amp;mdash;</code> / <code>&amp;hellip;</code></td><td>&mdash; &hellip;</td></tr>
+      <tr><td><code>&amp;#9733;</code> / <code>&#9734;</code></td><td>&#9733; &#9734;</td></tr>
+      <tr><td><code>&amp;nbsp;</code></td><td>non&nbsp;break&nbsp;space</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ===================== IFRAME ===================== -->
+  <h2>iframe (local page)</h2>
+  <p>
+    The frame below loads <code>frame-content.html</code> from this folder.
+    External sites usually refuse to be framed for security, so the demo stays local.
+  </p>
+  <!-- title is required for accessibility; the CSS class sets size and border -->
+  <iframe src="frame-content.html" title="Demo page embedded with an iframe"
+          class="frame-embed"></iframe>
+
+  <!-- ===================== AUDIO ===================== -->
+  <h2>Audio</h2>
+  <p>CC0 sample from MDN (network required):</p>
+  <audio controls preload="metadata">
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3" type="audio/mpeg">
+    Your browser does not support the <code>audio</code> element.
+  </audio>
+
+  <!-- ===================== VIDEO ===================== -->
+  <h2>Video with captions</h2>
+  <p>
+    CC0 sample from MDN with a WebVTT caption track (<code>captions.vtt</code>).
+    Use the player's captions button to turn the subtitles on.
+  </p>
+  <video controls preload="metadata" width="480"
+         poster="https://picsum.photos/seed/day04/480/270">
+    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+    <track kind="captions" src="captions.vtt" srclang="en" label="English" default>
+    Your browser does not support the <code>video</code> element.
+  </video>
+
+  <!-- ===================== YOUTUBE ===================== -->
+  <h2>YouTube embed (privacy-enhanced)</h2>
+  <p>
+    <code>youtube-nocookie.com</code> only contacts YouTube after the visitor
+    presses play. The video ID below is the classic "Me at the zoo" clip,
+    used here purely as an embed example &mdash; replace it with your own ID.
+  </p>
+  <!-- Responsive wrapper: the iframe scales with the width (see style.css) -->
+  <div class="video-embed">
+    <iframe src="https://www.youtube-nocookie.com/embed/jNQXAC9IVRw"
+            title="YouTube embed example"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+  </div>
+
+</body>
+</html>

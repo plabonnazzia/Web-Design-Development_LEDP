@@ -1,0 +1,37 @@
+/* =========================================================
+   Day 17 portfolio - small custom layer on top of Bootstrap.
+   Rule of thumb: if Bootstrap already has a class for it,
+   use the class; only add CSS Bootstrap cannot express.
+   ========================================================= */
+
+/* Hero gradient (Bootstrap has bg-* utilities, but not multi-stop gradients) */
+.hero-section {
+  background: linear-gradient(135deg, #0d1b3e 0%, #1e3a8a 55%, #2563eb 100%);
+}
+
+/* Letter-spaced eyebrow text used above the name */
+.letter-spaced {
+  letter-spacing: 0.18em;
+}
+
+/* Service cards: lift on hover (visual only — no layout change) */
+.service-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #d7dde5;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(13, 27, 62, 0.12);
+}
+
+/* Keyboard users get a clear focus ring on the cards' inner links */
+.service-card:focus-within {
+  outline: 3px solid #ffd166;
+  outline-offset: 2px;
+}
+
+/* Keep anchor jumps clear of the sticky navbar */
+section[id] {
+  scroll-margin-top: 76px;
+}

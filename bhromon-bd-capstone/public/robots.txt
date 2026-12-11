@@ -1,0 +1,18 @@
+# Bhromon BD — a learning project with sample data.
+# The same rules are described in src/Seo.php, and tests/run.php compares the two.
+User-agent: *
+Allow: /
+
+# Private or machine-only areas.
+Disallow: /admin/
+Disallow: /api/
+Disallow: /account.php
+Disallow: /my-bookings.php
+Disallow: /wishlist.php
+Disallow: /login.php
+Disallow: /register.php
+Disallow: /booking.php
+Disallow: /logout.php
+
+# Add the sitemap once the site has a domain:
+# Sitemap: https://your-domain.example/sitemap.xml

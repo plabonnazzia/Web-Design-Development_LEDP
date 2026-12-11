@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="Cox's Bazar &amp; Saint Martin — illustrated placeholder, not a photograph">
+  <defs>
+    <linearGradient id="g0" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(20 0.5 0.5)">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" fill="url(#g0)"/>
+  <circle cx="620" cy="96" r="34" fill="#5eead4" opacity="0.85"/>
+  <path d="M-20 300 Q 200 230 600 300 T 820 290 L 820 460 L -20 460 Z" fill="#5eead4" opacity="0.10"/><path d="M-20 338 Q 247 256 647 338 T 820 328 L 820 460 L -20 460 Z" fill="#5eead4" opacity="0.18"/><path d="M-20 376 Q 294 282 694 376 T 820 366 L 820 460 L -20 460 Z" fill="#5eead4" opacity="0.26"/>
+  <text x="48" y="352" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#ffffff" opacity="0.96">Cox's Bazar &amp; Saint Martin</text>
+  <text x="48" y="392" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" opacity="0.72">Chattogram Division</text>
+  <text x="48" y="424" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#ffffff" opacity="0.55">ILLUSTRATED PLACEHOLDER — ADD YOUR OWN PHOTO</text>
+</svg>

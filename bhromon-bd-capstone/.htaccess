@@ -1,0 +1,27 @@
+# Rules for Apache when the document root is the repository root instead of
+# public/. On a correct host this file is never read, and everything it does is
+# done by public/.htaccess. It exists so that a misconfigured host refuses to
+# hand out the source instead of serving it.
+#
+# These rules are for Apache only. The built-in PHP server ignores .htaccess
+# entirely, which is why `php -S … -t public` is the recommended development
+# command: it physically cannot reach src/, database/ or tests/.
+
+Options -Indexes
+
+# Source, data and tests are never public.
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+
+	RewriteRule ^(src|database|tests|bin|docs)(/|$) - [F,L]
+
+	# Anything else is served from public/, so a host that points at the wrong
+	# directory still finds index.php.
+	RewriteCond %{REQUEST_URI} !^/public/
+	RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Belt and braces for the file types that are dangerous to download.
+<FilesMatch "\.(sql|sqlite|sqlite-journal|md|log|ini|dist|example\.php)$">
+	Require all denied
+</FilesMatch>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- Day 24: jQuery plugins - Owl Carousel, Isotope, Counter-Up, Magnific Popup. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 24 - jQuery plugins</title>
+  <meta name="description" content="Day 24 exercise: jQuery plugins - Owl Carousel, Isotope grid, animated counters, Magnific Popup lightbox.">
+
+  <!-- ===== CSS: plugin stylesheets then ours (all SRI-verified) ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        integrity="sha384-kcNNzf7wI8//ZkNUaDd5JwxLoFaBgkj9Z4O4NwtuX9Lkmsz0HoITOxJsGkYxDuyG"
+        crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+        integrity="sha384-8/AzSKHReNfZT4HGFTyRyJ1jXhhx/ZMnmX08Cy6TeaKWj0Vzho0AabG06C8mh02i"
+        crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.2.0/magnific-popup.css"
+        integrity="sha384-vg8wWYcs99OnMurslyH+EENThUkFtU6ErBTs5zDuxPUUBti9k/LGc5mim0i7cmhN"
+        crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="wrap">
+    <h1>jQuery plugins in action</h1>
+    <p class="muted">
+      Four open-source plugins (linked from CDNs with SRI hashes — no paid
+      assets, nothing vendored into this repo).
+    </p>
+
+    <!-- ============ 1. OWL CAROUSEL ============ -->
+    <section aria-labelledby="owl-h">
+      <h2 id="owl-h">1. Owl Carousel — responsive slider</h2>
+      <div class="owl-carousel" id="demo-owl">
+        <div class="item"><img src="https://picsum.photos/seed/owl1/600/360" width="600" height="360" alt="Placeholder slide 1"></div>
+        <div class="item"><img src="https://picsum.photos/seed/owl2/600/360" width="600" height="360" alt="Placeholder slide 2"></div>
+        <div class="item"><img src="https://picsum.photos/seed/owl3/600/360" width="600" height="360" alt="Placeholder slide 3"></div>
+        <div class="item"><img src="https://picsum.photos/seed/owl4/600/360" width="600" height="360" alt="Placeholder slide 4"></div>
+        <div class="item"><img src="https://picsum.photos/seed/owl5/600/360" width="600" height="360" alt="Placeholder slide 5"></div>
+      </div>
+      <p class="muted">Options: <code>items:3, loop:true, nav, dots, margin:16</code> + responsive breakpoints.</p>
+    </section>
+
+    <!-- ============ 2. ISOTOPE ============ -->
+    <section aria-labelledby="iso-h">
+      <h2 id="iso-h">2. Isotope — filterable grid</h2>
+      <div class="filters" role="group" aria-label="Portfolio filters">
+        <button type="button" class="filter-btn active" data-filter="*">All</button>
+        <button type="button" class="filter-btn" data-filter=".web">Web</button>
+        <button type="button" class="filter-btn" data-filter=".design">Design</button>
+        <button type="button" class="filter-btn" data-filter=".js">JavaScript</button>
+      </div>
+      <div class="grid" id="demo-grid">
+        <div class="item web"><img src="https://picsum.photos/seed/iso1/400/300" width="400" height="300" alt="Web project placeholder 1"><span>Coaching layout</span></div>
+        <div class="item design"><img src="https://picsum.photos/seed/iso2/400/300" width="400" height="300" alt="Design project placeholder 1"><span>Poster study</span></div>
+        <div class="item js"><img src="https://picsum.photos/seed/iso3/400/300" width="400" height="300" alt="JS project placeholder 1"><span>Todo app</span></div>
+        <div class="item web"><img src="https://picsum.photos/seed/iso4/400/300" width="400" height="300" alt="Web project placeholder 2"><span>Restaurant page</span></div>
+        <div class="item design"><img src="https://picsum.photos/seed/iso5/400/300" width="400" height="300" alt="Design project placeholder 2"><span>Logo practice</span></div>
+        <div class="item js"><img src="https://picsum.photos/seed/iso6/400/300" width="400" height="300" alt="JS project placeholder 2"><span>Quiz game</span></div>
+      </div>
+      <p class="muted">Buttons call <code>$grid.isotope({ filter: '.web' })</code> etc.</p>
+    </section>
+
+    <!-- ============ 3. COUNTERS ============ -->
+    <section aria-labelledby="cnt-h">
+      <h2 id="cnt-h">3. Counter-Up + Waypoints</h2>
+      <p class="muted">Scroll these into view — the numbers animate once (course facts, not marketing claims):</p>
+      <div class="counters">
+        <div class="counter-box">
+          <span class="counter">50</span>
+          <span class="counter-label">course days in the outline</span>
+        </div>
+        <div class="counter-box">
+          <span class="counter">25</span>
+          <span class="counter-label">day exercises written so far</span>
+        </div>
+        <div class="counter-box">
+          <span class="counter">7</span>
+          <span class="counter-label">WordPress projects planned</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. MAGNIFIC POPUP ============ -->
+    <section aria-labelledby="mp-h">
+      <h2 id="mp-h">4. Magnific Popup — lightbox gallery</h2>
+      <div class="gallery">
+        <a class="popup-img" href="https://picsum.photos/seed/gal1/1200/800">
+          <img src="https://picsum.photos/seed/gal1/300/200" width="300" height="200" alt="Gallery placeholder 1 (opens large)">
+        </a>
+        <a class="popup-img" href="https://picsum.photos/seed/gal2/1200/800">
+          <img src="https://picsum.photos/seed/gal2/300/200" width="300" height="200" alt="Gallery placeholder 2 (opens large)">
+        </a>
+        <a class="popup-img" href="https://picsum.photos/seed/gal3/1200/800">
+          <img src="https://picsum.photos/seed/gal3/300/200" width="300" height="200" alt="Gallery placeholder 3 (opens large)">
+        </a>
+        <a class="popup-img" href="https://picsum.photos/seed/gal4/1200/800">
+          <img src="https://picsum.photos/seed/gal4/300/200" width="300" height="200" alt="Gallery placeholder 4 (opens large)">
+        </a>
+      </div>
+      <p class="muted">Click an image → full-screen view with gallery arrows and <kbd>Esc</kbd>.</p>
+    </section>
+
+    <hr>
+    <p class="muted">
+      Day 24 — Digital Bangladesh Web Design Course (2020). Plugin licenses:
+      jQuery/Owl/Waypoints/Magnific MIT · Isotope GPLv3 · Counter-Up GPLv2 (all
+      linked from CDNs, not copied into this MIT-licensed repo).
+    </p>
+  </main>
+
+  <!-- ===== JS: jQuery first, then plugins, then our script.js ===== -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+          integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs"
+          crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
+          integrity="sha384-l/y5WJTphApmSlx76Ev6k4G3zxu/+19CVvn9OTKI7gs4Yu5Hm8mjpdtdr5oyhnNo"
+          crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/isotope-layout@3.0.6/dist/isotope.pkgd.min.js"
+          integrity="sha384-vtH+5pZsjdWxaTWlFSCrWM6i0TIG0HKOqJbPo91LB35dvWpVzuWdJeVoNweP+eoY"
+          crossorigin="anonymous"></script>
+  <!-- Waypoints MUST load before Counter-Up (counterUp calls .waypoint()) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"
+          integrity="sha384-hKAOvu4SRkR5UhOl+rvozhqPNh0VgjTz0sydNTzye3vkV6VzpbLACSgthC2bhXeV"
+          crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"
+          integrity="sha384-qaCNPgMFLYTtqLXTZBc/EvcfIBQ4Rj5s+tq+OHrR/Xmjmc0H3AE5OrEulWcyCErH"
+          crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.2.0/jquery.magnific-popup.min.js"
+          integrity="sha384-wVVS8+k4lj6Fb6yKFyaouEHfcfn8gNPYczmlw/HomGeeIMUb3Jt2JmTpXVmOxRI+"
+          crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

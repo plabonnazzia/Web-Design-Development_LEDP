@@ -1,0 +1,402 @@
+# Copyright (C) 2026 plabonnazzia
+# This file is distributed under the GPL-2.0-or-later licence.
+msgid ""
+msgstr ""
+"Project-Id-Version: folio\n"
+"Report-Msgid-Bugs-To: https://github.com/plabonnazzia/wordpress-web-design-50-days/issues\n"
+"POT-Creation-Date: 2026-12-10 11:11+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: tools/make-pot.py (hand-rolled, not xgettext)\n"
+"X-Domain: folio\n"
+
+#: search.php:27
+msgid "%d result"
+msgstr ""
+
+#: comments.php:19
+msgid "%s comment"
+msgstr ""
+
+#: inc/template-tags.php:123
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: front-page.php:90
+msgid "A paragraph is enough: the problem, the deadline, and anything already built. I reply within two working days."
+msgstr ""
+
+#: inc/block-patterns.php:64
+msgid "A short invitation with the enquiry form."
+msgstr ""
+
+#: footer.php:48
+msgid "About"
+msgstr ""
+
+#: front-page.php:58
+msgid "All projects"
+msgstr ""
+
+#: functions.php:244
+msgid "Available for work"
+msgstr ""
+
+#: footer.php:84
+msgid "Back to top"
+msgstr ""
+
+#: functions.php:148
+msgid "Blog sidebar"
+msgstr ""
+
+#: single-folio_project.php:20
+msgid "Breadcrumb"
+msgstr ""
+
+#: front-page.php:47
+msgid "Case studies"
+msgstr ""
+
+#: inc/block-patterns.php:31
+msgid "Case study intro"
+msgstr ""
+
+#: footer.php:66
+msgid "Chattogram, Bangladesh (demo)"
+msgstr ""
+
+#: inc/template-tags.php:82
+msgid "Client"
+msgstr ""
+
+#: footer.php:49
+#: front-page.php:87
+msgid "Contact"
+msgstr ""
+
+#: inc/block-patterns.php:63
+msgid "Contact band"
+msgstr ""
+
+#: inc/customizer.php:43
+msgid "Contact email"
+msgstr ""
+
+#: footer.php:32
+msgid "Elsewhere"
+msgstr ""
+
+#: archive-folio_project.php:26
+msgid "Every project here is a demo built for this course — the clients are fictional, the code is not. Each card opens a case study with the brief, the build and what went wrong."
+msgstr ""
+
+#: front-page.php:49
+msgid "Filter by skill. Every card is a real page with the brief, the build and the mistakes."
+msgstr ""
+
+#: functions.php:223
+msgid "Folio Core is not active."
+msgstr ""
+
+#: inc/block-patterns.php:18
+msgid "Folio sections"
+msgstr ""
+
+#: functions.php:161
+msgid "Footer column %d"
+msgstr ""
+
+#: inc/customizer.php:37
+msgid "Footer line"
+msgstr ""
+
+#: functions.php:52
+msgid "Footer menu"
+msgstr ""
+
+#: inc/block-patterns.php:68
+msgid "Have a project in mind?"
+msgstr ""
+
+#: inc/customizer.php:25
+msgid "Hero heading"
+msgstr ""
+
+#: inc/customizer.php:31
+msgid "Hero paragraph"
+msgstr ""
+
+#: header.php:41
+msgid "Hire me"
+msgstr ""
+
+#: 404.php:22
+#: single-folio_project.php:21
+#: template-parts/content-none.php:22
+msgid "Home"
+msgstr ""
+
+#: front-page.php:29
+msgid "I build WordPress themes and plugins: the kind that a client can run without calling me every week. Twenty case studies below, each with what broke and what I fixed."
+msgstr ""
+
+#: functions.php:60
+msgid "Ink"
+msgstr ""
+
+#: inc/customizer.php:17
+msgid "Intro and contact"
+msgstr ""
+
+#: index.php:27
+msgid "Latest"
+msgstr ""
+
+#: inc/customizer.php:28
+msgid "Leave empty to use the site title."
+msgstr ""
+
+#: functions.php:65
+msgid "Lime"
+msgstr ""
+
+#: inc/template-tags.php:116
+msgid "Live"
+msgstr ""
+
+#: inc/customizer.php:49
+msgid "Location"
+msgstr ""
+
+#: header.php:29
+msgid "Menu"
+msgstr ""
+
+#: single-folio_project.php:70
+msgid "More projects"
+msgstr ""
+
+#: comments.php:41
+#: inc/template-tags.php:137
+msgid "Newer"
+msgstr ""
+
+#: single.php:55
+msgid "Next"
+msgstr ""
+
+#: single-folio_project.php:81
+msgid "Next project"
+msgstr ""
+
+#: 404.php:14
+msgid "No project at this address"
+msgstr ""
+
+#: front-page.php:125
+msgid "Notes"
+msgstr ""
+
+#: template-parts/content-none.php:15
+msgid "Nothing here yet."
+msgstr ""
+
+#: template-parts/content-none.php:13
+msgid "Nothing matched that."
+msgstr ""
+
+#: comments.php:40
+#: inc/template-tags.php:138
+msgid "Older"
+msgstr ""
+
+#: inc/block-patterns.php:39
+msgid "One paragraph on what the client needed and why the old site was not doing it."
+msgstr ""
+
+#: page.php:30
+#: single-folio_project.php:54
+msgid "Page navigation"
+msgstr ""
+
+#: functions.php:70
+msgid "Paper"
+msgstr ""
+
+#: archive-folio_project.php:17
+msgid "Portfolio"
+msgstr ""
+
+#: inc/template-tags.php:139
+msgid "Posts navigation"
+msgstr ""
+
+#: front-page.php:94
+msgid "Prefer email?"
+msgstr ""
+
+#: single.php:54
+msgid "Previous"
+msgstr ""
+
+#: single-folio_project.php:74
+msgid "Previous project"
+msgstr ""
+
+#: functions.php:51
+msgid "Primary menu (header)"
+msgstr ""
+
+#: header.php:32
+msgid "Primary navigation"
+msgstr ""
+
+#: template-parts/content-card.php:29
+msgid "Read%s"
+msgstr ""
+
+#: index.php:19
+msgid "Results for “%s”"
+msgstr ""
+
+#: inc/template-tags.php:89
+msgid "Role"
+msgstr ""
+
+#: footer.php:59
+msgid "Say hello"
+msgstr ""
+
+#: search.php:13
+#: searchform.php:18
+msgid "Search"
+msgstr ""
+
+#: searchform.php:17
+msgid "Search projects and posts…"
+msgstr ""
+
+#: searchform.php:13
+msgid "Search this site"
+msgstr ""
+
+#: 404.php:20
+#: front-page.php:36
+#: template-parts/content-none.php:21
+msgid "See the work"
+msgstr ""
+
+#: front-page.php:46
+msgid "Selected work"
+msgstr ""
+
+#: sidebar.php:13
+msgid "Sidebar"
+msgstr ""
+
+#: front-page.php:72
+msgid "Six disciplines, each with the projects that prove it. The number is how many case studies use that skill."
+msgstr ""
+
+#: front-page.php:70
+#: inc/template-tags.php:103
+msgid "Skills"
+msgstr ""
+
+#: header.php:21
+msgid "Skip to content"
+msgstr ""
+
+#: functions.php:75
+msgid "Slate"
+msgstr ""
+
+#: 404.php:21
+#: front-page.php:37
+msgid "Start a project"
+msgstr ""
+
+#: inc/block-patterns.php:72
+msgid "Tell me the problem and the deadline. Demo form — nothing is emailed."
+msgstr ""
+
+#: front-page.php:88
+msgid "Tell me what you are building"
+msgstr ""
+
+#: inc/block-patterns.php:35
+msgid "The brief"
+msgstr ""
+
+#: inc/block-patterns.php:32
+msgid "The brief, the constraint and the outcome, in three paragraphs."
+msgstr ""
+
+#: inc/block-patterns.php:43
+msgid "The build"
+msgstr ""
+
+#: inc/customizer.php:18
+msgid "The hero text and the contact details in the footer."
+msgstr ""
+
+#: inc/block-patterns.php:55
+msgid "The honest section. The bug you shipped and how you found it is more convincing than a perfect story."
+msgstr ""
+
+#: 404.php:16
+msgid "The link is broken or the page moved. The work index is one click away, and there is a search box below."
+msgstr ""
+
+#: functions.php:224
+msgid "The work grid, skills and enquiry form come from the Folio Core plugin. Activate it to fill the portfolio."
+msgstr ""
+
+#: template-parts/content-none.php:19
+msgid "Try the work index — it is what most visitors came for."
+msgstr ""
+
+#: inc/customizer.php:46
+msgid "Used in the footer and the "prefer email?" line."
+msgstr ""
+
+#: front-page.php:69
+msgid "What I do"
+msgstr ""
+
+#: inc/block-patterns.php:51
+msgid "What broke"
+msgstr ""
+
+#: inc/block-patterns.php:47
+msgid "What you actually made: the theme, the plugin, the data model. Name the hard part."
+msgstr ""
+
+#: footer.php:21
+msgid "WordPress themes and plugins, built carefully, documented honestly. This is a demo portfolio for a course project."
+msgstr ""
+
+#: archive-folio_project.php:21
+#: footer.php:47
+#: single-folio_project.php:25
+#: inc/template-tags.php:47
+msgid "Work"
+msgstr ""
+
+#: front-page.php:124
+msgid "Writing"
+msgstr ""
+
+#: inc/template-tags.php:96
+msgid "Year"
+msgstr ""
+
+#: footer.php:77
+msgid "© %1$s %2$s — demo content, no real client."
+msgstr ""
+
+#: search.php:18
+msgid "“%s”"
+msgstr ""

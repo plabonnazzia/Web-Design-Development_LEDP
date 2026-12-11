@@ -1,0 +1,58 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Project 03 \u2014 Folio \u2014 freelancer portfolio",
+    "description": "Projects with client, role and skill taxonomy, a filterable grid, and a contact form that writes to its own table with a spam trap. Generated with the placeholder owner PUBLISH-ME: run tools/make-blueprints.py --owner <you> --repo <repo> after publishing, and after a release has built dist/*.zip.",
+    "author": "WordPress Web Design 50 Days",
+    "categories": [
+      "wordpress",
+      "course"
+    ]
+  },
+  "landingPage": "/work/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "6.7"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "installPlugin",
+      "pluginZipFile": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/dist/folio-core.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeZipFile": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/dist/folio.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/PUBLISH-ME/wordpress-web-design-50-days/main/projects/03-freelancer-portfolio/demo-content/folio-demo.xml"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire_once '/wordpress/wp-load.php';\nrequire_once ABSPATH . 'wp-admin/includes/plugin.php';\nif ( ! is_plugin_active( 'folio-core/folio-core.php' ) && file_exists( WP_PLUGIN_DIR . '/folio-core/folio-core.php' ) ) {\n    activate_plugin( 'folio-core/folio-core.php' );\n}\nswitch_theme( 'folio' );\nupdate_option( 'permalink_structure', '/%postname%/' );\nupdate_option( 'show_on_front', 'page' );\nforeach ( array( 'home', 'find-work', 'properties', 'menu' ) as $slug ) {\n    $page = get_page_by_path( $slug );\n    if ( $page ) {\n        update_option( 'page_on_front', (int) $page->ID );\n        break;\n    }\n}\nflush_rewrite_rules( true );\n"
+    }
+  ]
+}

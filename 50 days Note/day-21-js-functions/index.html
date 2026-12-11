@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<!-- Day 21: functions, objects, dates, callbacks, popups. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 21 - Functions, objects, dates, callbacks, popups</title>
+  <meta name="description" content="Day 21 exercise: JavaScript functions, objects, dates, callbacks and popups.">
+  <style>
+    body { font-family: system-ui, "Segoe UI", Arial, sans-serif; line-height: 1.6;
+           max-width: 860px; margin: 0 auto; padding: 16px; color: #1b1b1b; }
+    h2 { color: #0b3d91; border-bottom: 1px solid #e3e8ef; padding-bottom: 4px; }
+    #output { background: #0f172a; color: #d1fae5; padding: 14px; border-radius: 8px;
+              white-space: pre-wrap; font-family: "Cascadia Code", Consolas, monospace;
+              font-size: 0.92rem; min-height: 140px; }
+    .widget { background: #eef4ff; border: 1px solid #c7d7f5; padding: 14px;
+              border-radius: 8px; margin-top: 16px; }
+    .widget h2 { border: 0; margin-top: 0; padding-bottom: 0; }
+    input, select { padding: 8px 10px; border: 1px solid #94a3b8; border-radius: 6px;
+                    font-size: 1rem; }
+    button { padding: 9px 16px; border: 0; border-radius: 6px; background: #2563eb;
+             color: #fff; font-weight: 600; cursor: pointer; font-size: 1rem; }
+    button:hover { background: #1d4ed8; }
+    button.secondary { background: #475569; }
+    button.secondary:hover { background: #334155; }
+    #fee-out, #clock-out, #popup-out { margin-top: 10px; font-weight: 600; }
+    #clock-out { font-family: "Cascadia Code", Consolas, monospace; font-size: 1.3rem; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .muted { color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <h1>Functions, objects, dates, callbacks, popups</h1>
+  <p class="muted">Day 21 — five topics, three widgets, all demo data.</p>
+
+  <h2>Logs</h2>
+  <pre id="output">Loading script.js…</pre>
+
+  <!-- ============ WIDGET 1: FEE CALCULATOR ============ -->
+  <div class="widget">
+    <h2>Widget 1 — fee calculator (functions + objects)</h2>
+    <form id="fee-form" class="row">
+      <label for="course-select">Course:</label>
+      <select id="course-select">
+        <option value="web">Web Design (demo fee 15000)</option>
+        <option value="graphic">Graphic Design (demo fee 10000)</option>
+        <option value="wp">WordPress (demo fee 12000)</option>
+      </select>
+      <label for="discount-input">Discount %:</label>
+      <input type="number" id="discount-input" min="0" max="50" value="10" style="width:90px;">
+      <button type="submit">Calculate</button>
+    </form>
+    <p id="fee-out" role="status" aria-live="polite">—</p>
+  </div>
+
+  <!-- ============ WIDGET 2: LIVE CLOCK ============ -->
+  <div class="widget">
+    <h2>Widget 2 — live clock (callbacks: setInterval)</h2>
+    <p id="clock-out" role="status" aria-live="off">—</p>
+    <button type="button" class="secondary" id="clock-toggle">Start clock</button>
+    <span class="muted" id="clock-hint"> (stopped)</span>
+  </div>
+
+  <!-- ============ WIDGET 3: POPUPS ============ -->
+  <div class="widget">
+    <h2>Widget 3 — popup playground</h2>
+    <div class="row">
+      <button type="button" id="pop-alert">alert()</button>
+      <button type="button" id="pop-confirm">confirm()</button>
+      <button type="button" id="pop-prompt">prompt()</button>
+    </div>
+    <p id="popup-out" role="status" aria-live="polite">—</p>
+    <p class="muted">Popups block the page — that's why real apps use modals (Day 15).</p>
+  </div>
+
+  <p class="muted">Same logs in DevTools → Console.</p>
+
+  <script src="script.js"></script>
+</body>
+</html>

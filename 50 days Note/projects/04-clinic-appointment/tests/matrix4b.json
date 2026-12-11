@@ -1,0 +1,62 @@
+[
+ [
+  "E1 book 10:00",
+  "PASS",
+  "SHB-J2NQ6H"
+ ],
+ [
+  "E2 AJAX feed marks booked slot taken",
+  "PASS",
+  "1 taken, 16 total"
+ ],
+ [
+  "E3 AJAX bad date -> 400",
+  "PASS",
+  "400 {\"slots\":[],\"message\":\"Choose a doctor a"
+ ],
+ [
+  "E4 AJAX beyond window -> message, no slots",
+  "PASS",
+  "Appointments can be booked between 2026-12-10 and "
+ ],
+ [
+  "E5 filter ?sheba_status=pending shows row",
+  "PASS",
+  ""
+ ],
+ [
+  "E6 filter completed hides pending row",
+  "PASS",
+  ""
+ ],
+ [
+  "E7 date filter shows row",
+  "PASS",
+  ""
+ ],
+ [
+  "E8 date filter excludes it",
+  "PASS",
+  ""
+ ],
+ [
+  "E9 no_show frees the slot too",
+  "PASS",
+  "status=no_show slot_key=None"
+ ],
+ [
+  "E10 freed slot bookable again",
+  "PASS",
+  "SHB-GBLCGZ"
+ ],
+ [
+  "E11 delete action removes the row",
+  "PASS",
+  "[]"
+ ],
+ [
+  "E12 appointments screen while logged out -> redirect",
+  "PASS",
+  "302 -> http://127.0.0.1:8899/wp-login.php?redirect_to=http%3A%2F%2F"
+ ]
+]

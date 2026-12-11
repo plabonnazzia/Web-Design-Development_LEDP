@@ -1,0 +1,62 @@
+name: Release zips
+
+# A tag like v1.0.0 builds fourteen installable archives: seven themes and seven
+# plugins, each zipped with the slug as its top-level folder so WordPress's
+# "Upload Plugin" / "Upload Theme" screens accept them as they are.
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Syntax check before packaging
+        run: |
+          fail=0
+          while IFS= read -r file; do
+            php -l "$file" >/dev/null || fail=$((fail + 1))
+          done < <(git ls-files '*.php')
+          test "$fail" -eq 0
+
+      - name: Build the fourteen zips
+        run: |
+          mkdir -p dist
+          for kind in theme plugin; do
+            for dir in projects/*/"$kind"/*/; do
+              slug=$(basename "$dir")
+              parent=$(dirname "${dir%/}")
+              ( cd "$parent" && zip -qr "$GITHUB_WORKSPACE/dist/$slug.zip" "$slug" -x '*.DS_Store' -x '*/node_modules/*' )
+              echo "built dist/$slug.zip"
+            done
+          done
+          ls -1 dist
+
+      - name: Count them
+        run: |
+          themes=$(find projects -maxdepth 3 -type d -path '*/theme/*' | wc -l)
+          plugins=$(find projects -maxdepth 3 -type d -path '*/plugin/*' | wc -l)
+          zips=$(find dist -name '*.zip' | wc -l)
+          echo "themes=$themes plugins=$plugins zips=$zips"
+          test "$zips" -eq $((themes + plugins))
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installable-zips
+          path: dist/*.zip
+          if-no-files-found: error
+
+      - name: Attach them to the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*.zip
+          body: |
+            Seven themes and seven plugins, one zip each, for a real WordPress
+            install. Every project's README says what was and was not tested.

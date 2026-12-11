@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<!-- Day 06: CSS syntax, selectors, ids, classes, div/span. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 06 - CSS basics</title>
+  <meta name="description" content="Day 06 exercise: CSS syntax and selectors.">
+
+  <!-- The one and only link to our external stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>CSS syntax and selectors</h1>
+  <p>
+    Every colored box and font on this page comes from
+    <code>style.css</code>. Open DevTools (F12) and inspect an element to see
+    which rule styles it.
+  </p>
+
+  <!-- ============ ELEMENT SELECTOR ============ -->
+  <h2>1. Element selector</h2>
+  <p class="note">
+    The <code>h2</code> and <code>p</code> rules in the stylesheet style every
+    heading and paragraph on the page.
+  </p>
+
+  <!-- ============ CLASS SELECTOR ============ -->
+  <h2>2. Class selector (reusable)</h2>
+  <div class="box">.box first</div>
+  <div class="box">.box second</div>
+  <p class="box">A paragraph can wear the same class.</p>
+
+  <!-- ============ ID SELECTOR ============ -->
+  <h2>3. Id selector (unique)</h2>
+  <div id="main">This is <code>#main</code> — the id appears only once per page.</div>
+
+  <!-- ============ GROUPED SELECTOR ============ -->
+  <h2>4. Grouped selector</h2>
+  <p class="group-a">I am styled by the <code>.group-a, .group-b</code> rule.</p>
+  <p class="group-b">Me too — same declarations, different selector list.</p>
+
+  <!-- ============ INLINE STYLE ============ -->
+  <h2>5. Inline style (works, but avoid it)</h2>
+  <!-- Inline styles beat every other selector — that is why we keep CSS in files. -->
+  <p style="color: #b30000; font-weight: bold;">
+    This paragraph has an inline <code>style</code> attribute. It wins over
+    <code>style.css</code>, but it is hard to reuse and hard to maintain.
+  </p>
+
+  <!-- ============ DIV vs SPAN ============ -->
+  <h2>6. div (block) vs span (inline)</h2>
+  <div class="demo-div">
+    I am a <strong>div</strong>: I take the full width and start on a new line.
+    <span class="demo-span">I am a span: I only wrap these few words.</span>
+    The div continues after the span on the same line block.
+  </div>
+  <div class="demo-div">A second div box — block elements stack vertically.</div>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+# ---- local config and secrets ------------------------------------------------
+# config.php holds this machine's paths and session settings. The example is
+# committed; the real one never is.
+/config.php
+.env
+.env.*
+
+# ---- database ----------------------------------------------------------------
+# The schema and the sample data are committed. The database file is not: it is
+# rebuilt with `php bin/init-db.php --fresh`.
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/*.sqlite-wal
+/database/*.sqlite-shm
+
+# ---- uploads -----------------------------------------------------------------
+# Tour images uploaded through the admin panel are the site owner's files, not
+# the repository's. The folder and its rules are committed; the contents are not.
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/.htaccess
+
+# ---- editor and OS noise -----------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# ---- logs and caches ---------------------------------------------------------
+*.log
+.php-cs-fixer.cache
+.phpunit.result.cache
+
+# ---- dependencies (this project needs none, but just in case) ----------------
+/node_modules/
+/vendor/
+/composer.lock
+
+# ---- generated per-domain files ----------------------------------------------
+# public/sitemap.xml is written by bin/build-sitemap.php with the real domain.
+/public/sitemap.xml
+
+# ---- packaging output --------------------------------------------------------
+/dist/
+/bhromon-bd-capstone-clean.zip

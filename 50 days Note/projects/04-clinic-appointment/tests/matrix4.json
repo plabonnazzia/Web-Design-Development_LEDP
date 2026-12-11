@@ -1,0 +1,177 @@
+[
+ [
+  "A1 doctor A Monday slots = 16",
+  "PASS",
+  "16 slots"
+ ],
+ [
+  "A2 doctor B Tuesday slots = 12 (20 min step)",
+  "PASS",
+  "12 slots"
+ ],
+ [
+  "A3 Friday -> no slots (clinic closed)",
+  "PASS",
+  "This doctor does not hold a clinic on that day. Tr"
+ ],
+ [
+  "A4 unknown doctor -> no slots",
+  "PASS",
+  "ok"
+ ],
+ [
+  "B1 valid booking -> status=sent + ref",
+  "PASS",
+  "ref=SHB-XRYP3K"
+ ],
+ [
+  "C1 same slot again -> slot_taken",
+  "PASS",
+  "http://127.0.0.1:8899/appointments/?sheba_errors=slot_taken#book"
+ ],
+ [
+  "C2 concurrent same-slot race: exactly one wins",
+  "PASS",
+  "{\"a\": \"http://127.0.0.1:8899/appointments/?sheba_status=sent&sheba_\", \"b\": \"http://127.0.0.1:8899/appointments/?sheba_errors=slot_taken#\"}"
+ ],
+ [
+  "D1 junk phone -> fields",
+  "PASS",
+  "sheba_errors=fields#book"
+ ],
+ [
+  "E1 missing name -> fields",
+  "PASS",
+  "sheba_errors=fields#book"
+ ],
+ [
+  "F1 bad email -> fields",
+  "PASS",
+  "sheba_errors=fields#book"
+ ],
+ [
+  "I1 Friday date -> fields",
+  "PASS",
+  "sheba_errors=fields#book"
+ ],
+ [
+  "J1 46 days ahead -> fields",
+  "PASS",
+  "sheba_errors=fields#book"
+ ],
+ [
+  "G1 honeypot -> fake success, no ref",
+  "PASS",
+  "sheba_status=sent#book"
+ ],
+ [
+  "H1 forged nonce -> nonce error, nothing stored",
+  "PASS",
+  "sheba_errors=nonce#book"
+ ],
+ [
+  "K1 lookup ref+phone finds ticket",
+  "PASS",
+  "SHB-XRYP3K"
+ ],
+ [
+  "L1 wrong phone -> not found",
+  "PASS",
+  "notfound shown"
+ ],
+ [
+  "M0 admin login",
+  "PASS",
+  ""
+ ],
+ [
+  "M1 appointments screen loads with the row",
+  "PASS",
+  "row id=21"
+ ],
+ [
+  "M2 pending -> confirmed",
+  "PASS",
+  "status=confirmed code=302"
+ ],
+ [
+  "M3 confirmed -> completed",
+  "PASS",
+  "completed"
+ ],
+ [
+  "N1 forged admin nonce -> 403",
+  "PASS",
+  "code=403"
+ ],
+ [
+  "O1 slot 09:00 still held by completed appt",
+  "PASS",
+  "held"
+ ],
+ [
+  "O2 cancel sets status + clears slot_key",
+  "PASS",
+  "status=cancelled slot_key=None"
+ ],
+ [
+  "O3 slot bookable again after cancel",
+  "PASS",
+  "SHB-UYJQGD"
+ ],
+ [
+  "P1 topbar",
+  "PASS",
+  ""
+ ],
+ [
+  "P2 dept chips = 6",
+  "PASS",
+  ""
+ ],
+ [
+  "P3 doctor cards = 6",
+  "PASS",
+  ""
+ ],
+ [
+  "P4 booking form present",
+  "PASS",
+  ""
+ ],
+ [
+  "P5 lookup present",
+  "PASS",
+  ""
+ ],
+ [
+  "P6 footer 3 cols",
+  "PASS",
+  ""
+ ],
+ [
+  "P7 /doctors/ lists 8 doctors",
+  "PASS",
+  "8 cards"
+ ],
+ [
+  "P8 doctor single has facts + booking link",
+  "PASS",
+  ""
+ ],
+ [
+  "P9 department archive shows 2 cardiologists",
+  "PASS",
+  "2 cards"
+ ],
+ [
+  "P10 404 keeps status 404",
+  "PASS",
+  "code=404"
+ ],
+ [
+  "P11 search page renders",
+  "PASS",
+  ""
+ ]
+]

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-label="Tanguar Haor Wetland — illustrated placeholder, not a photograph">
+  <defs>
+    <linearGradient id="g7" x1="0" y1="0" x2="1" y2="1" gradientTransform="rotate(39 0.5 0.5)">
+      <stop offset="0%" stop-color="#a16207"/>
+      <stop offset="100%" stop-color="#3f2d0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="460" fill="url(#g7)"/>
+  <circle cx="537" cy="135" r="41" fill="#fde68a" opacity="0.85"/>
+  <path d="M-20 300 Q 291 230 691 300 T 820 290 L 820 460 L -20 460 Z" fill="#fde68a" opacity="0.10"/><path d="M-20 338 Q 338 256 738 338 T 820 328 L 820 460 L -20 460 Z" fill="#fde68a" opacity="0.18"/><path d="M-20 376 Q 225 282 625 376 T 820 366 L 820 460 L -20 460 Z" fill="#fde68a" opacity="0.26"/>
+  <text x="48" y="352" font-family="Georgia, 'Times New Roman', serif" font-size="40" fill="#ffffff" opacity="0.96">Tanguar Haor Wetland</text>
+  <text x="48" y="392" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#ffffff" opacity="0.72">Sylhet Division</text>
+  <text x="48" y="424" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="2" fill="#ffffff" opacity="0.55">ILLUSTRATED PLACEHOLDER — ADD YOUR OWN PHOTO</text>
+</svg>

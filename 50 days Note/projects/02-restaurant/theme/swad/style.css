@@ -1,0 +1,23 @@
+/*
+Theme Name:   Swad
+Theme URI:    https://github.com/plabonnazzia/Web-design-Course
+Description:  An editorial restaurant theme: warm paper palette, a serif menu face, dotted price leaders and a booking form. Pairs with the Swad Core plugin for the menu, opening hours and reservations. No CSS framework — the layout is CSS Grid with custom properties.
+Version:      1.0.0
+Requires at least: 6.0
+Tested up to: 7.2
+Requires PHP: 8.0
+Author:       plabonnazzia
+Author URI:   https://github.com/plabonnazzia
+License:      GPL-2.0-or-later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  swad
+Tags:         restaurant, food, two-columns, custom-menu, custom-logo, featured-images, translation-ready, block-patterns, accessibility-ready
+*/
+
+/*
+ * This file exists because WordPress requires it, and for the header above.
+ * The actual styles live in assets/css/theme.css and are enqueued from
+ * functions.php — one place to look, one file to cache-bust.
+ *
+ * Do not add rules here. If you are tempted, add them to theme.css.
+ */

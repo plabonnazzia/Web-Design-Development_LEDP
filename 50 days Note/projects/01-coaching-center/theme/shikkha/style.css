@@ -1,0 +1,27 @@
+/*
+Theme Name:        Shikkha
+Theme URI:         https://github.com/plabonnazzia/Web-design-Course
+Author:            plabonnazzia
+Author URI:        https://github.com/plabonnazzia
+Description:       A bilingual (English / বাংলা) coaching-centre theme with a dark-mode toggle, Bootstrap 5 layout, three block patterns and Customizer options. Built for the Digital Bangladesh Web Design Course (2020) as project 01. Demo content only — no real institution is represented.
+Version:           1.0.0
+Requires at least: 6.0
+Tested up to:      7.2
+Requires PHP:      8.0
+License:      GPL-2.0-or-later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       shikkha
+Domain Path:       /languages
+Tags:              education, blog, one-column, two-columns, right-sidebar, custom-menu, custom-logo, featured-images, footer-widgets, translation-ready, block-patterns, custom-colors
+*/
+
+/*
+ * This file exists to declare the theme. The real stylesheet is
+ * assets/css/theme.css, enqueued in functions.php with a filemtime() version
+ * so every edit busts the cache without a manual bump.
+ *
+ * Why keep styles here at all? WordPress requires a style.css with a valid
+ * header to recognise a theme. Keeping it nearly empty means the design tokens
+ * and component rules live in one place (theme.css) that a child theme can
+ * override cleanly.
+ */

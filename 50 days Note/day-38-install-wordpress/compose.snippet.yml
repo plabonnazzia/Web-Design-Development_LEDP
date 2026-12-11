@@ -1,0 +1,59 @@
+# Day-local Docker Compose: WordPress + MySQL for this course demo.
+#
+# This is NOT the repo-root docker-compose.yml (that arrives in phase 8 with a
+# shared PHP + MySQL service). This file is the minimal pair used on day 38 so
+# the install steps can be reproduced from this folder alone.
+#
+# Usage:
+#   docker compose -f compose.snippet.yml up -d
+#   docker compose -f compose.snippet.yml logs -f wordpress
+#   docker compose -f compose.snippet.yml down          # keeps the db volume
+#   docker compose -f compose.snippet.yml down -v       # destroys data
+#
+# All credentials are demo-only values for local learning.
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: wdc-day38-db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: demo
+      MYSQL_PASSWORD: demo
+      MYSQL_ROOT_PASSWORD: demo
+    command: --default-authentication-plugin=mysql_native_password
+    volumes:
+      - db_data:/var/lib/mysql
+    ports:
+      - "3307:3306"        # 3306 is often taken by a local MySQL/XAMPP
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-pdemo"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    container_name: wdc-day38-wp
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: demo
+      WORDPRESS_DB_PASSWORD: demo
+      WORDPRESS_DEBUG: "1"
+    volumes:
+      # Core files stay inside the container (throwaway, updatable)
+      - wp_core:/var/www/html
+      # Our work is mounted back into the host so the editor sees it live
+      - ../projects:/var/www/html/wp-content/plugins/web-design-course/projects
+    ports:
+      - "8080:80"
+
+volumes:
+  db_data:
+  wp_core:

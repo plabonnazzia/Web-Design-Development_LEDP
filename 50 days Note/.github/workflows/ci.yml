@@ -1,0 +1,85 @@
+name: CI
+
+# What this workflow does: syntax, coding standard, HTML validity and the
+# repository's own structural checks. It does NOT run tests/matrix*.py — those
+# need a live WordPress with the project's demo content imported, which is what
+# scripts/verify.sh --runtime and docker-compose.yml are for. Saying so here is
+# cheaper than a green tick that means less than it looks like.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  php-syntax:
+    name: php -l (PHP ${{ matrix.php }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.1', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Lint every PHP file
+        run: |
+          fail=0
+          count=0
+          while IFS= read -r file; do
+            count=$((count + 1))
+            if ! out=$(php -l "$file" 2>&1); then
+              echo "::error file=$file::$out"
+              fail=$((fail + 1))
+            fi
+          done < <(git ls-files '*.php')
+          echo "Linted $count PHP files, $fail failure(s)."
+          test "$fail" -eq 0
+
+  phpcs:
+    name: phpcs (WordPress-Extra)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          tools: composer
+          coverage: none
+      - name: Install the coding standard
+        run: composer install --no-interaction --no-progress --prefer-dist
+      - name: Run phpcs
+        run: vendor/bin/phpcs --standard=phpcs.xml.dist --report=full
+
+  html:
+    name: html-validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+      - run: npm ci
+      - name: Validate the day pages
+        run: npx html-validate "day-*/**/*.html"
+
+  repository-checks:
+    name: structure, JSON, WXR, blueprints, .pot
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the YAML extra the checks use
+        run: python3 -m pip install --quiet pyyaml
+      - name: Run the static half of verify.sh
+        run: bash scripts/verify.sh --static

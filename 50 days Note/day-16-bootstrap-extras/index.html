@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!-- Day 16: carousel, tabs, accordion, pagination, alerts, progress, list group, breadcrumbs. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 16 - Bootstrap components</title>
+  <meta name="description" content="Day 16 exercise: Bootstrap carousel, tabs, accordion, pagination, alerts, progress, list group, breadcrumbs.">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+</head>
+<body>
+
+  <main class="container my-4">
+    <h1 class="mb-4">Eight Bootstrap components</h1>
+
+    <!-- ============ 1. CAROUSEL ============ -->
+    <section aria-labelledby="carousel-h">
+      <h2 id="carousel-h">1. Carousel</h2>
+      <div id="demoCarousel" class="carousel slide" data-bs-ride="carousel">
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="0"
+                  class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="1"
+                  aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#demoCarousel" data-bs-slide-to="2"
+                  aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner rounded-3">
+          <div class="carousel-item active">
+            <img src="https://picsum.photos/seed/car1/1100/420" class="d-block w-100"
+                 width="1100" height="420" alt="Placeholder slide 1: abstract pattern">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+              <h5>Slide one</h5>
+              <p>Captions sit in <code>.carousel-caption</code>; hidden on phones by default.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/seed/car2/1100/420" class="d-block w-100"
+                 width="1100" height="420" alt="Placeholder slide 2: city view">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+              <h5>Slide two</h5>
+              <p>Controls: prev/next buttons + indicators below.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://picsum.photos/seed/car3/1100/420" class="d-block w-100"
+                 width="1100" height="420" alt="Placeholder slide 3: forest">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+              <h5>Slide three</h5>
+              <p>Auto-rotation pauses on hover and keyboard focus.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#demoCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#demoCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ 2. TABS ============ -->
+    <section class="mt-5" aria-labelledby="tabs-h">
+      <h2 id="tabs-h">2. Tabs</h2>
+      <ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-html" data-bs-toggle="tab"
+                  data-bs-target="#pane-html" type="button" role="tab"
+                  aria-controls="pane-html" aria-selected="true">HTML</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-css" data-bs-toggle="tab"
+                  data-bs-target="#pane-css" type="button" role="tab"
+                  aria-controls="pane-css" aria-selected="false">CSS</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-js" data-bs-toggle="tab"
+                  data-bs-target="#pane-js" type="button" role="tab"
+                  aria-controls="pane-js" aria-selected="false">JavaScript</button>
+        </li>
+      </ul>
+      <div class="tab-content border border-top-0 rounded-bottom p-3">
+        <div class="tab-pane fade show active" id="pane-html" role="tabpanel"
+             aria-labelledby="tab-html" tabindex="0">
+          HTML gives the page its structure and meaning — headings, lists, forms.
+        </div>
+        <div class="tab-pane fade" id="pane-css" role="tabpanel"
+             aria-labelledby="tab-css" tabindex="0">
+          CSS controls presentation: layout, color, typography, responsive rules.
+        </div>
+        <div class="tab-pane fade" id="pane-js" role="tabpanel"
+             aria-labelledby="tab-js" tabindex="0">
+          JavaScript adds behaviour: events, state, data, DOM updates.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ACCORDION ============ -->
+    <section class="mt-5" aria-labelledby="accordion-h">
+      <h2 id="accordion-h">3. Accordion (FAQ)</h2>
+      <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+              How long is the web design course?
+            </button>
+          </h3>
+          <div id="faq1" class="accordion-collapse collapse show"
+               data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              The demo outline spans <strong>50 days</strong> — HTML, CSS,
+              Bootstrap, JavaScript/jQuery, PHP/MySQL and WordPress. (Demo text.)
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+              Do I need my own laptop?
+            </button>
+          </h3>
+          <div id="faq2" class="accordion-collapse collapse"
+               data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              Any computer that can run a modern browser is enough; the Docker
+              setup (later in the repo) needs 4 GB RAM minimum. (Demo text.)
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+              Is this a real institution's FAQ?
+            </button>
+          </h3>
+          <div id="faq3" class="accordion-collapse collapse"
+               data-bs-parent="#faqAccordion">
+            <div class="accordion-body">
+              No — every answer on this page is dummy demo content written for
+              the Day 16 exercise.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="row mt-5 g-4">
+
+      <!-- ============ 4. PAGINATION ============ -->
+      <div class="col-lg-6">
+        <h2>4. Pagination</h2>
+        <nav aria-label="Demo blog pagination">
+          <ul class="pagination">
+            <li class="page-item disabled">
+              <a class="page-link" href="#" aria-disabled="true">&laquo; Prev</a>
+            </li>
+            <li class="page-item active" aria-current="page">
+              <a class="page-link" href="#">1</a>
+            </li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item">
+              <a class="page-link" href="#">Next &raquo;</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- ============ 5. ALERTS ============ -->
+      <div class="col-lg-6">
+        <h2>5. Alerts</h2>
+        <div class="alert alert-success" role="alert">
+          ✅ Saved successfully (demo).
+        </div>
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+          ⚠️ Your trial expires in 3 days (demo).
+          <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+      </div>
+
+      <!-- ============ 6. PROGRESS ============ -->
+      <div class="col-lg-6">
+        <h2>6. Progress</h2>
+        <span class="form-label">HTML/CSS — 70%</span>
+        <div class="progress mb-2" role="progressbar" aria-label="HTML CSS progress"
+             aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+          <div id="p1" class="progress-bar" style="width: 70%">70%</div>
+        </div>
+        <span class="form-label">Bootstrap — 45% (striped, animated)</span>
+        <div class="progress mb-2" role="progressbar" aria-label="Bootstrap progress"
+             aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">
+          <div id="p2" class="progress-bar progress-bar-striped progress-bar-animated"
+               style="width: 45%">45%</div>
+        </div>
+        <!-- stacked multi-bar: HTML order = fill order -->
+        <span class="form-label">Course completion (demo): 50% done, 30% in progress</span>
+        <div class="progress" role="progressbar" aria-label="Stacked course progress"
+             aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+          <div class="progress-bar" style="width: 50%">50%</div>
+          <div class="progress-bar bg-success" style="width: 30%">30%</div>
+        </div>
+      </div>
+
+      <!-- ============ 7. LIST GROUP ============ -->
+      <div class="col-lg-6">
+        <h2>7. List group</h2>
+        <div class="list-group">
+          <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+            All posts <span class="badge bg-light text-dark rounded-pill">24</span>
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            HTML notes <span class="badge bg-secondary rounded-pill">8</span>
+          </a>
+          <a href="#" class="list-group-item list-group-item-action">
+            CSS notes <span class="badge bg-secondary rounded-pill">10</span>
+          </a>
+          <a href="#" class="list-group-item list-group-item-action disabled" aria-disabled="true">
+            Video lessons (coming soon)
+          </a>
+        </div>
+      </div>
+
+      <!-- ============ 8. BREADCRUMBS ============ -->
+      <div class="col-12 mt-4">
+        <h2>8. Breadcrumbs</h2>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+            <li class="breadcrumb-item"><a href="#">Courses</a></li>
+            <li class="breadcrumb-item"><a href="#">Web design</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Day 16</li>
+          </ol>
+        </nav>
+      </div>
+
+    </div>
+
+    <hr class="my-5">
+    <p class="text-center text-muted small">
+      Day 16 demo — all content is dummy data. Bootstrap 5.3.3 (MIT) via cdnjs.
+    </p>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# Serving rules for Apache. The built-in PHP server ignores this file, which is
+# fine: it is here for the host this might be uploaded to.
+#
+# The security headers below match src/Security.php for everything PHP sends.
+# The Content-Security-Policy is deliberately not repeated here: it contains a
+# per-request nonce that only PHP can produce, and a static copy set by Apache
+# would overwrite PHP's header and break the one inline script on the page.
+
+<IfModule mod_rewrite.c>
+	# A readable URL for a tour: /tour/sundarbans-mangrove-cruise
+	# → /tour.php?slug=sundarbans-mangrove-cruise
+	# The canonical form everywhere in the site is tour.php?slug=…; this is a
+	# convenience for a host that can rewrite, not the address the pages link to.
+	RewriteEngine On
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteRule ^tour/([a-z0-9-]+)/?$ tour.php?slug=$1 [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+	Header set X-Content-Type-Options "nosniff"
+	Header set X-Frame-Options "DENY"
+	Header set Referrer-Policy "strict-origin-when-cross-origin"
+	Header set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()"
+	Header always unset X-Powered-By
+</IfModule>
+
+ErrorDocument 404 /404.php
+
+# Never list a directory.
+Options -Indexes

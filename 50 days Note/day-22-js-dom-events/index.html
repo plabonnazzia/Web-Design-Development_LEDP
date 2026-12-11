@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- Day 22: DOM manipulation and events. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day 22 - DOM and events</title>
+  <meta name="description" content="Day 22 exercise: JavaScript DOM selection, element creation and event handling.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ THEME TOGGLE ============ -->
+  <header class="page-header">
+    <h1>DOM and events playground</h1>
+    <button type="button" class="btn" id="theme-toggle" aria-pressed="false">
+      Toggle dark theme
+    </button>
+  </header>
+
+  <main class="container">
+
+    <p class="lead">
+      Every interaction below is plain JavaScript — no frameworks. Watch the
+      console for the same logs.
+    </p>
+
+    <!-- ============ TASK LIST (create + delegation) ============ -->
+    <section class="panel" aria-labelledby="tasks-h">
+      <h2 id="tasks-h">1. Build nodes &amp; delete by delegation</h2>
+      <form id="task-form">
+        <label for="task-input">New task</label>
+        <div class="row">
+          <input type="text" id="task-input" placeholder="e.g. practise flexbox"
+                 autocomplete="off" maxlength="60" required>
+          <button type="submit" class="btn">Add task</button>
+        </div>
+      </form>
+      <!--
+        One listener on this <ul> handles every future × button —
+        that is event delegation (new items work without extra code).
+      -->
+      <ul id="task-list" class="task-list">
+        <li>
+          <span class="task-text">Read Day 22 notes</span>
+          <button type="button" class="del" aria-label="Delete task: Read Day 22 notes">×</button>
+        </li>
+        <li>
+          <span class="task-text">Rebuild Day 12 landing page</span>
+          <button type="button" class="del" aria-label="Delete task: Rebuild Day 12 landing page">×</button>
+        </li>
+      </ul>
+      <p class="muted">Tasks: <strong id="task-count">2</strong> (live count via DOM)</p>
+    </section>
+
+    <!-- ============ LIVE PREVIEW (input event) ============ -->
+    <section class="panel" aria-labelledby="preview-h">
+      <h2 id="preview-h">2. Live preview (input event)</h2>
+      <label for="preview-input">Type a heading…</label>
+      <div class="row">
+        <input type="text" id="preview-input" value="Hello, DOM!" maxlength="50">
+        <span class="muted" id="char-count">12 characters</span>
+      </div>
+      <!-- textContent, not innerHTML: the preview is safe even with &lt; tags typed in -->
+      <h3 id="preview-output" class="preview">Hello, DOM!</h3>
+    </section>
+
+    <!-- ============ CARD EDITOR (attributes + classList) ============ -->
+    <section class="panel" aria-labelledby="card-h">
+      <h2 id="card-h">3. Class list &amp; attributes</h2>
+      <div class="row">
+        <button type="button" class="btn secondary" id="highlight-btn">Toggle highlight</button>
+        <button type="button" class="btn secondary" id="badge-btn">Toggle "NEW" badge</button>
+        <button type="button" class="btn secondary" id="once-btn">Click me once ({ once: true })</button>
+      </div>
+      <div class="card" id="demo-card">
+        <p class="card-text" id="card-text">
+          This card's classes and <code>data-state</code> attribute are managed
+          with <code>classList</code> and <code>dataset</code>.
+        </p>
+        <span class="muted">data-state: <code id="card-state">normal</code></span>
+      </div>
+    </section>
+
+    <!-- ============ KEYBOARD ============ -->
+    <section class="panel" aria-labelledby="key-h">
+      <h2 id="key-h">4. Keyboard events</h2>
+      <label for="key-input">Press keys here (watch <code>event.key</code>):</label>
+      <input type="text" id="key-input" placeholder="type something…"
+             aria-describedby="key-out">
+      <p id="key-out" class="muted" role="status" aria-live="polite">—</p>
+    </section>
+
+    <p class="muted">
+      Day 22 — Digital Bangladesh Web Design Course (2020). Demo page.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
