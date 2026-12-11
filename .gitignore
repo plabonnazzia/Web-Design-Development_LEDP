@@ -1,31 +1,16 @@
-# ---- shared junk -------------------------------------------------------------
+node_modules/
+.dart_tool/
+build/
+dist/
+*.zip
+*.sqlite
+*.db
+uploads/*
+!uploads/.gitkeep
+config.php
+.env
+*.jks
+*.keystore
+google-services.json
 .DS_Store
 Thumbs.db
-*.swp
-*~
-.idea/
-.vscode/
-*.log
-
-# ---- project 1: Bhromon BD ---------------------------------------------------
-# config.php holds local paths and session settings. The example is committed.
-bhromon-bd-capstone/config.php
-bhromon-bd-capstone/database/*.sqlite
-bhromon-bd-capstone/database/*.sqlite-journal
-bhromon-bd-capstone/database/*.sqlite-wal
-bhromon-bd-capstone/database/*.sqlite-shm
-# Uploaded tour images belong to whoever runs the site, not to the repository.
-bhromon-bd-capstone/public/uploads/*
-!bhromon-bd-capstone/public/uploads/.gitkeep
-!bhromon-bd-capstone/public/uploads/.htaccess
-# Written by bin/build-sitemap.php for one domain.
-bhromon-bd-capstone/public/sitemap.xml
-
-# ---- project 2: 50 days ------------------------------------------------------
-# Its own .gitignore already covers these; repeated so a fresh clone at the root
-# behaves the same way.
-wordpress-web-design-50-days/node_modules/
-wordpress-web-design-50-days/vendor/
-wordpress-web-design-50-days/dist/
-wordpress-web-design-50-days/.env
-wordpress-web-design-50-days/.env.local
